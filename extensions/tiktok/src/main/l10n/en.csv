@@ -99,6 +99,7 @@ source,target
 %1$s was rejected. %2$s,%1$s was rejected. %2$s
 %1$s watched video added.,%1$s watched video added.
 %1$s watched videos added.,%1$s watched videos added.
+%1$s watching,%1$s watching
 %1$s were already saved,%1$s were already saved
 %1$s you saved before are left out,%1$s you saved before are left out
 %1$s · Hushfeed's list only,%1$s · Hushfeed's list only
@@ -308,6 +309,7 @@ Always show the publish date in video author information. Restart TikTok to appl
 Always upload in HD,Always upload in HD
 Amazon Appstore,Amazon Appstore
 An @username in a profile's bio opens that profile when you tap it. A full name typed after an @ opens a search for that name. The rest of the bio still translates on a tap.,An @username in a profile's bio opens that profile when you tap it. A full name typed after an @ opens a search for that name. The rest of the bio still translates on a tap.
+An earlier recording is waiting. Retry or delete it.,An earlier recording is waiting. Retry or delete it.
 "An exception names one creator, so a pattern can't be one: %1$s","An exception names one creator, so a pattern can't be one: %1$s"
 "An exception takes a handle or id, not a display name: %1$s","An exception takes a handle or id, not a display name: %1$s"
 "An operator code is five or six digits, like 310260","An operator code is five or six digits, like 310260"
@@ -728,10 +730,12 @@ Don't show again,Don't show again
 Don't start the feed on returning,Don't start the feed on returning
 Don't start the first video,Don't start the first video
 Done,Done
+"Done. %1$d removed, %2$d skipped.","Done. %1$d removed, %2$d skipped."
 Done. %1$d removed.,Done. %1$d removed.
 Done. %1$d unfollowed.,Done. %1$d unfollowed.
 Double tap,Double tap
 Double tap by corner,Double tap by corner
+Double tap seeks by,Double tap seeks by
 Double tap to let the host see you,Double tap to let the host see you
 "Download lists the qualities this video comes in, with the size TikTok gives for each, and saves the one you pick. The quality above stays as it is for the next save.","Download lists the qualities this video comes in, with the size TikTok gives for each, and saves the one you pick. The quality above stays as it is for the next save."
 Download original photos,Download original photos
@@ -1203,6 +1207,7 @@ Home screen shortcuts,Home screen shortcuts
 Home tab name,Home tab name
 Hook status,Hook status
 "How big the bubble is drawn, from %1$d to %2$d. 100 is the normal size, which already grows with your phone's font size.","How big the bubble is drawn, from %1$d to %2$d. 100 is the normal size, which already grows with your phone's font size."
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.,How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.
 How far each edge press moves the video.,How far each edge press moves the video.
 How long each photo stays on screen in a video made from a photo post. A post with just one photo runs as long as its sound. A story's video runs as long as the story does.,How long each photo stays on screen in a video made from a photo post. A post with just one photo runs as long as its sound. A story's video runs as long as the story does.
 How many lines of a long comment show before more.,How many lines of a long comment show before more.
@@ -1535,6 +1540,7 @@ Name copied,Name copied
 Names to listen for,Names to listen for
 Nearby,Nearby
 Needs Android 13 or newer.,Needs Android 13 or newer.
+"Network error. %1$d removed, %2$d skipped.","Network error. %1$d removed, %2$d skipped."
 Network error. %1$d removed.,Network error. %1$d removed.
 Network error. %1$d unfollowed.,Network error. %1$d unfollowed.
 Network proxy,Network proxy
@@ -1699,6 +1705,7 @@ Only the first %1$s are in the file.,Only the first %1$s are in the file.
 Only the first %1$s characters of the sample were checked.,Only the first %1$s characters of the sample were checked.
 Only these caption languages,Only these caption languages
 Open,Open
+Open %1$s's profile,Open %1$s's profile
 Open Hushfeed settings,Open Hushfeed settings
 Open TikTok on,Open TikTok on
 "Open a share sheet once, then return here to choose its actions.","Open a share sheet once, then return here to choose its actions."
@@ -2196,6 +2203,7 @@ Security & permissions,Security & permissions
 See the saved videos that went away after Hushfeed remembered them,See the saved videos that went away after Hushfeed remembered them
 See-through bottom bar,See-through bottom bar
 See-through status bar,See-through status bar
+Seek back / forward,Seek back / forward
 Seek bar on sound previews,Seek bar on sound previews
 Seek bar on video stories,Seek bar on video stories
 Seek by,Seek by
@@ -2512,6 +2520,7 @@ Stopped waiting for the file app. It hasn't said yet whether the export was save
 Stopped waiting for the file app. Nothing was changed.,Stopped waiting for the file app. Nothing was changed.
 Stopped waiting for the file app. Nothing was exported.,Stopped waiting for the file app. Nothing was exported.
 Stopped waiting for the file app. Nothing was imported.,Stopped waiting for the file app. Nothing was imported.
+"Stopped. %1$d removed, %2$d skipped.","Stopped. %1$d removed, %2$d skipped."
 Stopped. %1$d removed.,Stopped. %1$d removed.
 Stopped. %1$d unfollowed.,Stopped. %1$d unfollowed.
 Stopped. Search carries on later.,Stopped. Search carries on later.
@@ -2709,6 +2718,7 @@ The publication state of these older recording files is unknown. Export a copy o
 The quality choice is still open,The quality choice is still open
 The quality you picked last,The quality you picked last
 The recording couldn't be saved. Try again.,The recording couldn't be saved. Try again.
+The recording couldn't start. Try again.,The recording couldn't start. Try again.
 The recovery record is damaged. Export a copy of the recording files or delete them.,The recovery record is damaged. Export a copy of the recording files or delete them.
 The report couldn't be saved. Try again.,The report couldn't be saved. Try again.
 The request timed out. The list may be incomplete.,The request timed out. The list may be incomplete.
@@ -2816,6 +2826,7 @@ TikTok refused the like with code %1$s,TikTok refused the like with code %1$s
 TikTok refused the like: %1$s,TikTok refused the like: %1$s
 TikTok refused this request (%1$s).,TikTok refused this request (%1$s).
 TikTok refused to list your comments,TikTok refused to list your comments
+"TikTok refused. %1$d removed, %2$d skipped.","TikTok refused. %1$d removed, %2$d skipped."
 TikTok refused. %1$d removed.,TikTok refused. %1$d removed.
 TikTok refused. %1$d unfollowed.,TikTok refused. %1$d unfollowed.
 "TikTok removes videos saved for offline viewing after a set time, sometimes only two days, watched or not. With this on they stay until you delete them in TikTok's Offline videos settings. TikTok can still clear watched ones when your phone is low on space.","TikTok removes videos saved for offline viewing after a set time, sometimes only two days, watched or not. With this on they stay until you delete them in TikTok's Offline videos settings. TikTok can still clear watched ones when your phone is low on space."

@@ -1049,6 +1049,9 @@ Search by name or gate key	Cerca per nome o chiave del gate
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	Secondi. Zero mantiene ogni durata. Se tutto quello che il feed ha appena inviato verrebbe filtrato, viene mantenuto il video più vicino al tuo limite, così il feed non resta vuoto.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	Secondi. Zero mantiene ogni durata. I post di foto e i video senza una durata nota restano. Se tutto quello che il feed ha appena inviato verrebbe filtrato, viene mantenuto il video più vicino al tuo limite.
 Seek by	Intervallo di salto
+Seek back / forward	Indietro / avanti
+Double tap seeks by	Salto con doppio tocco
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	Quanto sposta il video un doppio tocco nel terzo sinistro o destro. Un doppio tocco al centro mette ancora Mi piace.
 Seek from the edges	Salta dai margini
 Seen	Visto
 Seen this session	Visto in questa sessione
@@ -2310,6 +2313,8 @@ This LIVE's stream can't be saved	Lo stream di questo LIVE non può essere salva
 There isn't enough room on the phone to record	Non c'è abbastanza spazio sul telefono per registrare
 Nothing was recorded	Non è stato registrato nulla
 The recording couldn't be saved. Try again.	Registrazione non salvata. Riprova.
+An earlier recording is waiting. Retry or delete it.	Registrazione in attesa. Riprova o eliminala.
+The recording couldn't start. Try again.	Impossibile avviare la registrazione. Riprova.
 Can't retry those photos. Save the post again.	Impossibile riprovare. Salva di nuovo il post.
 Show the time zone	Mostra il fuso orario
 Puts your time zone after the time to the second, like EDT.	Mette il tuo fuso orario dopo l'ora al secondo, come EDT.
@@ -2746,6 +2751,10 @@ Done. %1$d removed.	Fatto. Rimossi: %1$d.
 Stopped. %1$d removed.	Interrotto. Rimossi: %1$d.
 TikTok refused. %1$d removed.	TikTok ha rifiutato. Rimossi: %1$d.
 Network error. %1$d removed.	Errore di rete. Rimossi: %1$d.
+Done. %1$d removed, %2$d skipped.	Fatto. %1$d rimossi, %2$d saltati.
+Stopped. %1$d removed, %2$d skipped.	Interrotto. %1$d rimossi, %2$d saltati.
+TikTok refused. %1$d removed, %2$d skipped.	TikTok ha rifiutato. %1$d rimossi, %2$d saltati.
+Network error. %1$d removed, %2$d skipped.	Errore di rete. %1$d rimossi, %2$d saltati.
 Not available on this TikTok version	Non disponibile in questa versione di TikTok
 Sign in to TikTok first	Prima accedi a TikTok
 A removal is already running	Una rimozione è già in corso
@@ -3214,6 +3223,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	Mostra da quanto dura una LIVE
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	Aggiunge una piccola riga alle stanze LIVE con da quanto tempo l'host è in diretta, contato da quando è iniziata la stanza. Se è attivo anche l'ID della stanza, sta sotto quello. Tocca la riga per ridurla a un punto.
 LIVE for %1$s	In LIVE da %1$s
+%1$s watching	%1$s spettatori
+Open %1$s's profile	Apri il profilo di %1$s
 Show exact LIVE battle scores	Mostra i punteggi esatti delle sfide LIVE
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	In una sfida LIVE, TikTok limita i punteggi alti che vedono gli spettatori, mentre l'host vede il numero intero. Questo mostra il punteggio intero nella barra della sfida e nelle finestre dei co-host.
 Start LIVEs at	Avvia le LIVE in

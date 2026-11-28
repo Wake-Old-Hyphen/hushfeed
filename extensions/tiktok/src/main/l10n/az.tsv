@@ -1068,6 +1068,9 @@ Search within comments	Şərhlər daxilində axtarın
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	Saniyə. Sıfır bütün uzunluqları saxlayır. Lentin göndərdiyi hər şey süzüləcəksə, lent boş qalmasın deyə limitinizə ən yaxın video saxlanılır.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	Saniyə. Sıfır bütün uzunluqları saxlayır. Foto paylaşımlar və uzunluğu bilinməyən videolar qalır. Lentin göndərdiyi hər şey süzüləcəksə, limitinizə ən yaxın video saxlanılır.
 Seek by	İrəli-geri çəkmə addımı
+Seek back / forward	Geri / irəli çək
+Double tap seeks by	İki dəfə toxunma ilə çəkmə addımı
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	Sol və ya sağ üçdə birə iki dəfə toxunmanın videonu nə qədər çəkdiyi. Ortada iki dəfə toxunma yenə bəyənir.
 Seek from the edges	Kənarlardan irəli-geri çəkmə
 Seen	İzlənib
 Seen this session	Bu sessiyada izlənib
@@ -2310,6 +2313,8 @@ This LIVE's stream can't be saved	Bu LIVE-ın yayımını saxlamaq mümkün deyi
 There isn't enough room on the phone to record	Yazmaq üçün telefonda kifayət qədər yer yoxdur
 Nothing was recorded	Heç nə yazılmadı
 The recording couldn't be saved. Try again.	Yazı saxlanıla bilmədi. Yenidən cəhd et.
+An earlier recording is waiting. Retry or delete it.	Əvvəlki yazı gözləyir. Yenidən cəhd et və ya sil.
+The recording couldn't start. Try again.	Yazı başlaya bilmədi. Yenidən cəhd et.
 Can't retry those photos. Save the post again.	Fotoları təkrarlamaq olmur. Paylaşımı yenidən saxlayın.
 Show the time zone	Saat qurşağını göstərin
 Puts your time zone after the time to the second, like EDT.	Saniyəsinə qədər göstərilən vaxtın ardından saat qurşağınızı yazır, məsələn EDT.
@@ -2746,6 +2751,10 @@ Done. %1$d removed.	Hazırdır. Silindi: %1$d.
 Stopped. %1$d removed.	Dayandırıldı. Silindi: %1$d.
 TikTok refused. %1$d removed.	TikTok rədd etdi. Silindi: %1$d.
 Network error. %1$d removed.	Şəbəkə xətası. Silindi: %1$d.
+Done. %1$d removed, %2$d skipped.	Hazırdır. Silindi: %1$d, ötürüldü: %2$d.
+Stopped. %1$d removed, %2$d skipped.	Dayandırıldı. Silindi: %1$d, ötürüldü: %2$d.
+TikTok refused. %1$d removed, %2$d skipped.	TikTok rədd etdi. Silindi: %1$d, ötürüldü: %2$d.
+Network error. %1$d removed, %2$d skipped.	Şəbəkə xətası. Silindi: %1$d, ötürüldü: %2$d.
 Not available on this TikTok version	Bu TikTok versiyasında mövcud deyil
 Sign in to TikTok first	Əvvəlcə TikTok-a daxil olun
 A removal is already running	Silmə artıq gedir
@@ -3214,6 +3223,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	LIVE-ın nə qədər davam etdiyini göstər
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	LIVE otaqlarına aparıcının nə qədər vaxtdır canlı yayımda olduğunu göstərən kiçik bir sətir əlavə edir, otağın başladığı andan hesablanır. Otaq ID-si də açıqdırsa, onun altında görünür. Sətri nöqtəyə kiçiltmək üçün ona toxunun.
 LIVE for %1$s	LIVE müddəti %1$s
+%1$s watching	%1$s izləyir
+Open %1$s's profile	%1$s profilini aç
 Show exact LIVE battle scores	Dəqiq LIVE döyüş xallarını göstər
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	LIVE döyüşündə TikTok izləyicilərin gördüyü böyük xalları məhdudlaşdırır, aparıcı isə tam rəqəmi görür. Bu, döyüş panelində və birgə aparıcı pəncərələrində tam xalı göstərir.
 Start LIVEs at	LIVE-ları bu keyfiyyətdə başlat

@@ -1124,6 +1124,9 @@ Search by name or gate key	Поиск по названию или ключу п
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	Секунды. Ноль сохраняет любую длину. Если бы всё, что лента только что прислала, оказалось отфильтровано, остаётся видео, ближе всего подходящее к вашему лимиту, чтобы лента не была пустой.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	Секунды. Ноль сохраняет любую длину. Фотопосты и видео с неизвестной длительностью остаются. Если бы всё, что лента только что прислала, оказалось отфильтровано, остаётся видео, ближе всего подходящее к вашему лимиту.
 Seek by	Перемотка на
+Seek back / forward	Перемотка назад / вперёд
+Double tap seeks by	Перемотка двойным нажатием на
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	На сколько двойное нажатие в левой или правой трети сдвигает видео. Двойное нажатие в середине по-прежнему ставит лайк.
 Seek from the edges	Перематывать от краёв экрана
 Seen	Просмотрено
 Seen this session	Просмотрено в этом сеансе
@@ -2490,6 +2493,8 @@ This LIVE's stream can't be saved	Трансляцию этого LIVE нель�
 There isn't enough room on the phone to record	На телефоне не хватает места для записи
 Nothing was recorded	Ничего не записано
 The recording couldn't be saved. Try again.	Не удалось сохранить запись. Попробуйте ещё раз.
+An earlier recording is waiting. Retry or delete it.	Предыдущая запись ждёт. Повторите или удалите её.
+The recording couldn't start. Try again.	Не удалось начать запись. Попробуйте ещё раз.
 Can't retry those photos. Save the post again.	Эти фото нельзя повторить. Сохраните публикацию снова.
 Show the time zone	Показывать часовой пояс
 Puts your time zone after the time to the second, like EDT.	Добавляет ваш часовой пояс после времени до секунды, например EDT.
@@ -2932,6 +2937,10 @@ Done. %1$d removed.	Готово. Удалено: %1$d.
 Stopped. %1$d removed.	Остановлено. Удалено: %1$d.
 TikTok refused. %1$d removed.	TikTok отказал. Удалено: %1$d.
 Network error. %1$d removed.	Ошибка сети. Удалено: %1$d.
+Done. %1$d removed, %2$d skipped.	Готово. Удалено: %1$d, пропущено: %2$d.
+Stopped. %1$d removed, %2$d skipped.	Остановлено. Удалено: %1$d, пропущено: %2$d.
+TikTok refused. %1$d removed, %2$d skipped.	TikTok отказал. Удалено: %1$d, пропущено: %2$d.
+Network error. %1$d removed, %2$d skipped.	Ошибка сети. Удалено: %1$d, пропущено: %2$d.
 Not available on this TikTok version	Недоступно в этой версии TikTok
 Sign in to TikTok first	Сначала войдите в TikTok
 A removal is already running	Удаление уже идёт
@@ -3415,6 +3424,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	Показывать, сколько длится LIVE
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	Добавляет в комнаты LIVE небольшую строку с тем, сколько ведущий уже в эфире, с момента начала комнаты. Если ID комнаты тоже включён, строка идёт под ним. Нажмите на строку, чтобы свернуть её в точку.
 LIVE for %1$s	В эфире %1$s
+%1$s watching	%1$s смотрят
+Open %1$s's profile	Открыть профиль %1$s
 Show exact LIVE battle scores	Показывать точные очки в битвах LIVE
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	В битве LIVE TikTok ограничивает большие очки, которые видят зрители, а ведущий видит полное число. Этот переключатель показывает полный счёт на полосе битвы и в окнах соведущих.
 Start LIVEs at	Начинать LIVE в качестве

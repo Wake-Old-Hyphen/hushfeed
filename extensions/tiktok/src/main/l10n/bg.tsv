@@ -1049,6 +1049,9 @@ Search by name or gate key	Търси по име или ключ на гейт
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	Секунди. Нула запазва всяка дължина. Ако всичко, което лентата току-що е изпратила, би било филтрирано, остава видеото, най-близко до лимита ти, за да не е празна лентата.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	Секунди. Нула запазва всяка дължина. Публикациите със снимки и видеата без известна дължина остават. Ако всичко, което лентата току-що е изпратила, би било филтрирано, остава видеото, най-близко до лимита ти.
 Seek by	Превъртане с
+Seek back / forward	Превъртане назад / напред
+Double tap seeks by	Стъпка при двойно докосване
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	Колко се превърта видеото при двойно докосване в лявата или дясната третина. Двойно докосване в средата пак харесва видеото.
 Seek from the edges	Превъртане от краищата
 Seen	Гледано
 Seen this session	Гледано в тази сесия
@@ -2313,6 +2316,8 @@ This LIVE's stream can't be saved	Потокът на този LIVE не мож�
 There isn't enough room on the phone to record	На телефона няма достатъчно място за запис
 Nothing was recorded	Нищо не беше записано
 The recording couldn't be saved. Try again.	Записът не можа да се запази. Опитай пак.
+An earlier recording is waiting. Retry or delete it.	Предишен запис чака. Опитай пак или го изтрий.
+The recording couldn't start. Try again.	Записът не можа да започне. Опитай пак.
 Can't retry those photos. Save the post again.	Без нов опит за тези снимки. Запази публикацията пак.
 Show the time zone	Показване на часовата зона
 Puts your time zone after the time to the second, like EDT.	Добавя часовата ти зона след часа до секундата, например EET.
@@ -2749,6 +2754,10 @@ Done. %1$d removed.	Готово. Премахнати: %1$d.
 Stopped. %1$d removed.	Прекъснато. Премахнати: %1$d.
 TikTok refused. %1$d removed.	TikTok отказа. Премахнати: %1$d.
 Network error. %1$d removed.	Грешка в мрежата. Премахнати: %1$d.
+Done. %1$d removed, %2$d skipped.	Готово. Премахнати: %1$d, пропуснати: %2$d.
+Stopped. %1$d removed, %2$d skipped.	Прекъснато. Премахнати: %1$d, пропуснати: %2$d.
+TikTok refused. %1$d removed, %2$d skipped.	TikTok отказа. Премахнати: %1$d, пропуснати: %2$d.
+Network error. %1$d removed, %2$d skipped.	Мрежова грешка. Премахнати: %1$d, пропуснати: %2$d.
 Not available on this TikTok version	Не е налично в тази версия на TikTok
 Sign in to TikTok first	Първо влез в TikTok
 A removal is already running	Вече тече премахване
@@ -3217,6 +3226,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	Показване от колко време тече LIVE
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	Добавя малък ред в LIVE стаите с това от колко време водещият е на живо, броено от началото на стаята. Ако и ID на стаята е включено, редът е под него. Докосни реда, за да го смалиш до точка.
 LIVE for %1$s	На живо от %1$s
+%1$s watching	%1$s гледат
+Open %1$s's profile	Отвори профила на %1$s
 Show exact LIVE battle scores	Показване на точните резултати в LIVE битките
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	В LIVE битка TikTok съкращава големите резултати, които зрителите виждат, а водещият вижда цялото число. Това показва целия резултат в лентата на битката и в прозорците на съводещите.
 Start LIVEs at	Пускане на LIVE в качество

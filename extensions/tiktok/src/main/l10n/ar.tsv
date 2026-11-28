@@ -1149,6 +1149,9 @@ Search by name or gate key	البحث بالاسم أو مفتاح البواب�
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	بالثواني. صفر يبقي أي طول. إذا كان سيتم تصفية كل ما أرسلته الخلاصة للتو، فسيتم الاحتفاظ بالفيديو الأقرب إلى حدك حتى لا تصبح الخلاصة فارغة.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	بالثواني. الصفر يحافظ على كل طول. تبقى منشورات الصور ومقاطع الفيديو ذات الطول غير المعروف. إذا كان سيتم تصفية كل ما أرسلته الخلاصة للتو، يتم الاحتفاظ بالفيديو الأقرب إلى الحد الخاص بك.
 Seek by	التخطي بمقدار
+Seek back / forward	التخطي للخلف / للأمام
+Double tap seeks by	مقدار التخطي بالنقر المزدوج
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	مدى تحريك الفيديو عند النقر المزدوج على الثلث الأيسر أو الأيمن. النقر المزدوج في المنتصف لا يزال يسجّل إعجابًا.
 Seek from the edges	التمرير من الحواف
 Seen	شوهد
 Seen this session	شوهد في هذه الجلسة
@@ -2553,6 +2556,8 @@ This LIVE's stream can't be saved	لا يمكن حفظ بث هذا LIVE
 There isn't enough room on the phone to record	لا توجد مساحة كافية على الهاتف للتسجيل
 Nothing was recorded	لم يتم تسجيل أي شيء
 The recording couldn't be saved. Try again.	تعذر حفظ التسجيل. حاول مرة أخرى.
+An earlier recording is waiting. Retry or delete it.	تسجيل سابق ينتظر. أعد المحاولة أو احذفه.
+The recording couldn't start. Try again.	تعذر بدء التسجيل. حاول مرة أخرى.
 Can't retry those photos. Save the post again.	لا يمكن إعادة محاولة تلك الصور. احفظ المنشور مجددًا.
 Show the time zone	إظهار المنطقة الزمنية
 Puts your time zone after the time to the second, like EDT.	يضع منطقتك الزمنية بعد الوقت بالثانية، مثل EDT.
@@ -2997,6 +3002,10 @@ Done. %1$d removed.	تم. تمت إزالة %1$d.
 Stopped. %1$d removed.	تم الإيقاف. تمت إزالة %1$d.
 TikTok refused. %1$d removed.	رفض TikTok. تمت إزالة %1$d.
 Network error. %1$d removed.	خطأ في الشبكة. تمت إزالة %1$d.
+Done. %1$d removed, %2$d skipped.	تم. تمت إزالة %1$d، وتم تخطي %2$d.
+Stopped. %1$d removed, %2$d skipped.	تم الإيقاف. تمت إزالة %1$d، وتم تخطي %2$d.
+TikTok refused. %1$d removed, %2$d skipped.	رفض TikTok. تمت إزالة %1$d، وتم تخطي %2$d.
+Network error. %1$d removed, %2$d skipped.	خطأ في الشبكة. تمت إزالة %1$d، وتم تخطي %2$d.
 Not available on this TikTok version	غير متاح في إصدار TikTok هذا
 Sign in to TikTok first	سجل الدخول إلى TikTok أولا
 A removal is already running	عملية الإزالة قيد التشغيل بالفعل
@@ -3485,6 +3494,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	إظهار مدة بث LIVE
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	يضيف سطرًا صغيرًا إلى غرف LIVE يبيّن منذ متى والمضيف في بث مباشر، محسوبًا من بدء الغرفة. وإذا كان معرّف الغرفة مفعّلًا أيضًا، يظهر تحته. اضغط على السطر لتصغيره إلى نقطة.
 LIVE for %1$s	مدة LIVE %1$s
+%1$s watching	%1$s يشاهدون
+Open %1$s's profile	فتح الملف الشخصي لـ %1$s
 Show exact LIVE battle scores	إظهار نتائج معارك LIVE الدقيقة
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	في معركة LIVE، يقيّد TikTok النتائج الكبيرة التي يراها المشاهدون بينما يرى المضيف الرقم كاملًا. يعرض هذا النتيجة كاملة في شريط المعركة ونوافذ المضيفين المشاركين.
 Start LIVEs at	بدء LIVE بجودة

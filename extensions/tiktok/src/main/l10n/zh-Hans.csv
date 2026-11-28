@@ -1592,6 +1592,9 @@ See-through bottom bar,透明底栏
 See-through status bar,透视状态栏
 Seek bar on video stories,在视频故事中搜索栏
 Seek by,寻找依据
+Seek back / forward,后退 / 快进
+Double tap seeks by,双击跳转时长
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.,双击左侧或右侧三分之一区域时视频跳转的距离。双击中间仍会点赞.
 Seek from the edges,从边缘拖动
 Seen,见过
 Seen this session,看过这个会话
@@ -2018,6 +2021,8 @@ The profile picture couldn't be saved. Try again.,无法保存个人资料图片
 The quality choice is still open,品质选择依然开放
 Couldn't read an interrupted change. Check your settings.,无法读取中断的更改。请检查你的设置.
 The recording couldn't be saved. Try again.,录音无法保存。再试一次.
+An earlier recording is waiting. Retry or delete it.,之前的录音还在等待。请重试或删除.
+The recording couldn't start. Try again.,录音无法开始。再试一次.
 Size limit reached. Recording saved to %1$s,已达大小上限，录制已保存到 %1$s
 2 GB reached. Recording goes on in a new video.,已达 2 GB，录制将在新视频中继续.
 The report couldn't be saved. Try again.,无法保存报告。再试一次.
@@ -2685,6 +2690,10 @@ Done. %1$d removed.,完成。已移除 %1$d 项.
 Stopped. %1$d removed.,已停止。已移除 %1$d 项.
 TikTok refused. %1$d removed.,TikTok 拒绝了请求。已移除 %1$d 项.
 Network error. %1$d removed.,网络错误。已移除 %1$d 项.
+"Done. %1$d removed, %2$d skipped.",完成。已移除 %1$d 项，跳过 %2$d 项.
+"Stopped. %1$d removed, %2$d skipped.",已停止。已移除 %1$d 项，跳过 %2$d 项.
+"TikTok refused. %1$d removed, %2$d skipped.",TikTok 拒绝了请求。已移除 %1$d 项，跳过 %2$d 项.
+"Network error. %1$d removed, %2$d skipped.",网络错误。已移除 %1$d 项，跳过 %2$d 项.
 Not available on this TikTok version,此 TikTok 版本不支持
 Sign in to TikTok first,请先登录 TikTok
 A removal is already running,已有移除任务在进行
@@ -3046,6 +3055,8 @@ UI size,界面大小
 Show how long a LIVE has been on,显示 LIVE 已开播多久
 "Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.",在直播间加一行小字，显示主播已经直播了多久，从直播间开始时算起。如果也开着直播间 ID，这一行在它下面。点按这一行可把它缩成一个小点.
 LIVE for %1$s,已直播 %1$s
+%1$s watching,%1$s 人在看
+Open %1$s's profile,打开 %1$s 的主页
 Show exact LIVE battle scores,显示准确的 LIVE PK 分数
 "In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.",在 LIVE PK 中，TikTok 会限制观众看到的高分，而主播能看到完整数字。开启后，PK 进度条和连麦窗口都会显示完整分数.
 Start LIVEs at,LIVE 起始画质

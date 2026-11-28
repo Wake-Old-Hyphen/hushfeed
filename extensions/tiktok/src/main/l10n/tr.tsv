@@ -1068,6 +1068,9 @@ Search within comments	Yorumların içinde ara
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	Saniye. Sıfır, her uzunluğu tutar. Akışın az önce gönderdiği her şey filtrelenecekse akış boş kalmasın diye sınırına en yakın video tutulur.
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	Saniye. Sıfır, her uzunluğu tutar. Fotoğraf gönderileri ve uzunluğu bilinmeyen videolar kalır. Akışın az önce gönderdiği her şey filtrelenecekse sınırına en yakın video tutulur.
 Seek by	Sarma miktarı
+Seek back / forward	Geri / ileri sar
+Double tap seeks by	Çift dokunma sarma miktarı
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	Sol veya sağ üçte bire çift dokunmanın videoyu ne kadar sardığı. Ortada çift dokunma yine beğenir.
 Seek from the edges	Kenarlardan sar
 Seen	Görüldü
 Seen this session	Bu oturumda görüldü
@@ -2310,6 +2313,8 @@ This LIVE's stream can't be saved	Bu LIVE'ın yayını kaydedilemiyor
 There isn't enough room on the phone to record	Kayıt için telefonda yeterli yer yok
 Nothing was recorded	Hiçbir şey kaydedilmedi
 The recording couldn't be saved. Try again.	Kayıt kaydedilemedi. Tekrar dene.
+An earlier recording is waiting. Retry or delete it.	Önceki bir kayıt bekliyor. Tekrar dene ya da sil.
+The recording couldn't start. Try again.	Kayıt başlatılamadı. Tekrar dene.
 Can't retry those photos. Save the post again.	Fotoğraflar denenemez. Gönderiyi tekrar kaydet.
 Show the time zone	Saat dilimini göster
 Puts your time zone after the time to the second, like EDT.	Saniyesine kadar gösterilen saatin ardına saat dilimini ekler, örneğin EDT.
@@ -2746,6 +2751,10 @@ Done. %1$d removed.	Bitti. %1$d kaldırıldı.
 Stopped. %1$d removed.	Durduruldu. %1$d kaldırıldı.
 TikTok refused. %1$d removed.	TikTok reddetti. %1$d kaldırıldı.
 Network error. %1$d removed.	Ağ hatası. %1$d kaldırıldı.
+Done. %1$d removed, %2$d skipped.	Bitti. %1$d kaldırıldı, %2$d atlandı.
+Stopped. %1$d removed, %2$d skipped.	Durduruldu. %1$d kaldırıldı, %2$d atlandı.
+TikTok refused. %1$d removed, %2$d skipped.	TikTok reddetti. %1$d kaldırıldı, %2$d atlandı.
+Network error. %1$d removed, %2$d skipped.	Ağ hatası. %1$d kaldırıldı, %2$d atlandı.
 Not available on this TikTok version	Bu TikTok sürümünde kullanılamıyor
 Sign in to TikTok first	Önce TikTok'ta oturum aç
 A removal is already running	Bir kaldırma işlemi zaten sürüyor
@@ -3214,6 +3223,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	Bir LIVE'ın ne kadardır yayında olduğunu göster
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	LIVE odalarına, sunucunun ne kadardır canlı yayında olduğunu odanın başladığı andan itibaren sayan küçük bir satır ekler. Oda kimliği de açıksa onun altında durur. Satırı bir noktaya küçültmek için ona dokun.
 LIVE for %1$s	%1$s süredir LIVE
+%1$s watching	%1$s izliyor
+Open %1$s's profile	%1$s profilini aç
 Show exact LIVE battle scores	Tam LIVE savaş puanlarını göster
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	Bir LIVE savaşında TikTok, izleyicilerin gördüğü yüksek puanları sınırlar, sunucu ise sayının tamamını görür. Bu, tam puanı savaş çubuğunda ve ortak sunucu pencerelerinde gösterir.
 Start LIVEs at	LIVE'ları şu kalitede başlat

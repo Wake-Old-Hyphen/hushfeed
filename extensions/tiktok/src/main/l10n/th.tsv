@@ -1049,6 +1049,9 @@ Search by name or gate key	ค้นหาตามชื่อหรือค�
 Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.	วินาที ค่าศูนย์จะเก็บความยาวทุกระดับไว้ หากทุกอย่างที่ฟีดเพิ่งส่งมาถูกกรองออก วิดีโอที่มีความยาวใกล้เคียงกับขีดจำกัดของคุณมากที่สุดจะถูกเก็บไว้เพื่อไม่ให้ฟีดว่างเปล่า
 Seconds. Zero keeps every length. Photo posts and videos without a known length stay. If everything the feed just sent would be filtered out, the video closest to your limit is kept.	วินาที ค่าศูนย์จะเก็บความยาวทุกระดับไว้ โพสต์รูปภาพและวิดีโอที่ไม่ทราบความยาวจะยังคงอยู่ หากทุกอย่างที่ฟีดเพิ่งส่งมาถูกกรองออก วิดีโอที่มีความยาวใกล้เคียงกับขีดจำกัดของคุณมากที่สุดจะถูกเก็บไว้
 Seek by	ข้ามทีละ
+Seek back / forward	ข้ามถอยหลัง / ไปข้างหน้า
+Double tap seeks by	ข้ามทีละเมื่อแตะสองครั้ง
+How far a double tap on the left or right third moves the video. A double tap in the middle still likes it.	ระยะที่วิดีโอจะเลื่อนเมื่อแตะสองครั้งที่หนึ่งในสามด้านซ้ายหรือขวา การแตะสองครั้งตรงกลางยังคงเป็นการถูกใจ
 Seek from the edges	ข้ามจากขอบจอ
 Seen	ดูแล้ว
 Seen this session	ดูแล้วในเซสชันนี้
@@ -2313,6 +2316,8 @@ This LIVE's stream can't be saved	ไม่สามารถบันทึก�
 There isn't enough room on the phone to record	โทรศัพท์มีพื้นที่ว่างไม่เพียงพอสำหรับการบันทึก
 Nothing was recorded	ไม่ได้บันทึกอะไรไว้
 The recording couldn't be saved. Try again.	ไม่สามารถบันทึกได้ โปรดลองอีกครั้ง
+An earlier recording is waiting. Retry or delete it.	มีไฟล์ที่อัดไว้ก่อนหน้ารออยู่ ลองอีกครั้งหรือลบทิ้ง
+The recording couldn't start. Try again.	เริ่มอัดไม่ได้ โปรดลองอีกครั้ง
 Can't retry those photos. Save the post again.	ไม่สามารถลองรูปภาพเหล่านั้นซ้ำได้ โปรดบันทึกโพสต์อีกครั้ง
 Show the time zone	แสดงเขตเวลา
 Puts your time zone after the time to the second, like EDT.	แสดงเขตเวลาของคุณต่อท้ายเวลาแบบระบุวินาที เช่น EDT
@@ -2749,6 +2754,10 @@ Done. %1$d removed.	เสร็จสิ้น ลบแล้ว %1$d รา�
 Stopped. %1$d removed.	หยุดแล้ว ลบแล้ว %1$d รายการ
 TikTok refused. %1$d removed.	TikTok ปฏิเสธ ลบแล้ว %1$d รายการ
 Network error. %1$d removed.	ข้อผิดพลาดเครือข่าย ลบแล้ว %1$d รายการ
+Done. %1$d removed, %2$d skipped.	เสร็จสิ้น ลบแล้ว %1$d รายการ ข้าม %2$d รายการ
+Stopped. %1$d removed, %2$d skipped.	หยุดแล้ว ลบแล้ว %1$d รายการ ข้าม %2$d รายการ
+TikTok refused. %1$d removed, %2$d skipped.	TikTok ปฏิเสธ ลบแล้ว %1$d รายการ ข้าม %2$d รายการ
+Network error. %1$d removed, %2$d skipped.	ข้อผิดพลาดเครือข่าย ลบแล้ว %1$d รายการ ข้าม %2$d รายการ
 Not available on this TikTok version	ไม่พร้อมใช้งานในเวอร์ชัน TikTok นี้
 Sign in to TikTok first	โปรดลงชื่อเข้าใช้ TikTok ก่อน
 A removal is already running	การลบกำลังดำเนินการอยู่แล้ว
@@ -3217,6 +3226,8 @@ Makes TikTok's whole interface smaller, text and buttons alike, so more fits on 
 Show how long a LIVE has been on	แสดงว่า LIVE ออกอากาศมานานเท่าไร
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	เพิ่มบรรทัดเล็กๆ ในห้อง LIVE ที่แสดงว่าโฮสต์ไลฟ์มานานเท่าไรแล้ว นับตั้งแต่ห้องเริ่ม ถ้าเปิด ID ห้องไว้ด้วย บรรทัดนี้จะอยู่ใต้ ID ห้อง แตะที่บรรทัดเพื่อย่อให้เหลือจุด
 LIVE for %1$s	LIVE มาแล้ว %1$s
+%1$s watching	กำลังดู %1$s คน
+Open %1$s's profile	เปิดโปรไฟล์ของ %1$s
 Show exact LIVE battle scores	แสดงคะแนนแบทเทิล LIVE ที่แน่นอน
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	ในแบทเทิล LIVE นั้น TikTok จำกัดคะแนนสูงที่ผู้ชมเห็น ขณะที่โฮสต์เห็นตัวเลขเต็ม การตั้งค่านี้จะแสดงคะแนนเต็มในแถบแบทเทิลและหน้าต่างโฮสต์ร่วม
 Start LIVEs at	เริ่ม LIVE ที่คุณภาพ
