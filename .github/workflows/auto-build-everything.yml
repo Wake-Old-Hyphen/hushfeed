@@ -132,7 +132,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: ['47.9.3']
+        version: ['48.0.2']
     steps:
       - uses: actions/checkout@v4
 
