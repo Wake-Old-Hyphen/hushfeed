@@ -1859,6 +1859,8 @@ Play videos and mini dramas in their own language instead of TikTok's AI dub in 
 Match region fields in requests,Samakan kolom wilayah dalam permintaan
 Keep the For You feed on your real SIM,Biarkan Untuk Kamu memakai SIM asli
 "With the SIM changed, TikTok can keep showing videos you've already watched. Turn this on to stop that. Sticker search and the rest of TikTok still see the SIM above, while For You asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.","Dengan SIM yang diganti, TikTok bisa terus menampilkan video yang sudah kamu tonton. Aktifkan ini untuk menghentikannya. Pencarian stiker dan bagian TikTok lainnya tetap melihat SIM di atas, sedangkan Untuk Kamu meminta video dengan negara dan operator SIM ponselmu sendiri. Alamat IP dan riwayat akunmu tetap berpengaruh."
+Use the preset for TikTok's servers,Pakai praset untuk server TikTok
+"TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.","Server TikTok memilih TikTok negara mana yang kamu dapat berdasarkan SIM yang diberitahukan kepada mereka. Hushfeed memberi tahu SIM aslimu agar gambar termuat di tempatmu berada, kecuali di negara tempat TikTok diblokir atau dibatasi. Aktifkan ini jika wilayahmu tidak berubah atau kamu tidak bisa memposting. Tanpa VPN, gambar mungkin tidak termuat."
 Show exact LIVE viewer counts,Tampilkan jumlah penonton LIVE yang tepat
 A LIVE room shows how many people are watching as a rounded number like 1.2K. This shows the exact count instead.,"Ruang LIVE menampilkan jumlah penonton sebagai angka dibulatkan seperti 1,2K. Ini menampilkan jumlah yang tepat."
 Offer LIVE quality in more rooms,Tawarkan kualitas LIVE di lebih banyak ruang
@@ -2651,6 +2653,7 @@ Auto tap,Ketuk otomatis
 Start tapping this LIVE,Mulai mengetuk LIVE ini
 Stop tapping this LIVE,Berhenti mengetuk LIVE ini
 Auto tap stopped,Ketuk otomatis berhenti
+Auto tap stopped. No safe spot to tap.,Ketuk otomatis berhenti. Tidak ada tempat aman.
 Clean up your account,Bersihkan akun Anda
 Remove all reposts,Hapus semua repost
 Removes every repost from your account one after another.,Menghapus semua repost dari akun Anda satu per satu.
@@ -3227,3 +3230,10 @@ Stopped. Something opened over the list.,Berhenti. Ada yang terbuka di atas daft
 Stopped because you left the list,Berhenti karena kamu keluar dari daftar
 Stopped. TikTok asked for a check.,Berhenti. TikTok meminta verifikasi.
 Stopped. TikTok showed an error.,Berhenti. TikTok menampilkan galat.
+Community in the bottom bar,Komunitas di bilah bawah
+"Community leaves the tabs at the top of the feed and gets a button in the bottom bar, with TikTok's own icon for it. TikTok only lets it sit in the second spot, so it takes the place of Friends or Discover there.","Komunitas keluar dari tab di bagian atas feed dan mendapat tombol di bilah bawah, dengan ikon TikTok sendiri. TikTok hanya mengizinkannya di posisi kedua, jadi di sana Komunitas mengambil tempat Teman atau Temukan."
+Leave out of the Inbox badge,Jangan hitung di lencana Kotak Masuk
+Pick which notifications the Inbox badge and the bubble over it don't count. They still show in your Inbox. This applies the next time a count comes in.,Pilih notifikasi yang tidak dihitung oleh lencana Kotak Masuk dan gelembung di atasnya. Notifikasi itu tetap muncul di Kotak Masuk. Ini berlaku saat hitungan berikutnya masuk.
+System and other notices,Notifikasi sistem dan lainnya
+Keep out of the Inbox,Jauhkan dari Kotak Masuk
+"Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them.","Pilih notifikasi yang tidak pernah muncul di Kotak Masuk. Barisnya hilang dari Kotak Masuk, halaman Aktivitas tidak menampilkannya di daftar mana pun kecuali tabnya sendiri, dan lencana Kotak Masuk berhenti menghitungnya."

@@ -2009,6 +2009,8 @@ Sticker added to Saved,Đã thêm nhãn dán vào mục Đã lưu
 Sticker destination,Thư mục lưu nhãn dán
 Sticker saved to %1$s,Đã lưu nhãn dán vào %1$s
 "With the SIM changed, TikTok can keep showing videos you've already watched. Turn this on to stop that. Sticker search and the rest of TikTok still see the SIM above, while For You asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.","Khi đổi SIM, TikTok có thể liên tục hiện lại các video bạn đã xem. Bật mục này để ngăn điều đó. Tìm kiếm nhãn dán và các phần còn lại của TikTok vẫn sẽ thấy SIM ở trên, trong khi mục Dành cho bạn sẽ yêu cầu các video theo quốc gia và nhà mạng trên SIM thực của điện thoại. Địa chỉ IP và lịch sử tài khoản vẫn được tính."
+Use the preset for TikTok's servers,Dùng cấu hình sẵn cho máy chủ TikTok
+"TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.","Máy chủ TikTok chọn TikTok của quốc gia nào cho bạn dựa trên SIM mà chúng được báo. Hushfeed báo cho chúng SIM thực của bạn để hình ảnh tải được ở nơi bạn đang ở, trừ ở những quốc gia mà TikTok bị chặn hoặc bị hạn chế. Bật mục này nếu khu vực của bạn không đổi hoặc bạn không đăng bài được. Khi đó, không có VPN thì hình ảnh có thể không tải được."
 "Stickers can't be saved to the folder in that file, so your sticker folder was kept","Không thể lưu nhãn dán vào thư mục trong tệp đó, do đó thư mục nhãn dán của bạn được giữ nguyên"
 Stickers: %1$s,Nhãn dán: %1$s
 Still here. Nothing is waiting.,Vẫn ở đây. Không có tác vụ nào đang chờ.
@@ -2649,6 +2651,7 @@ Auto tap,Tự động chạm
 Start tapping this LIVE,Bắt đầu chạm vào LIVE này
 Stop tapping this LIVE,Dừng chạm vào LIVE này
 Auto tap stopped,Đã dừng tự động chạm
+Auto tap stopped. No safe spot to tap.,Đã dừng tự động chạm. Không có chỗ an toàn.
 Clean up your account,Dọn dẹp tài khoản
 Remove all reposts,Xóa tất cả bài đăng lại
 Removes every repost from your account one after another.,Lần lượt xóa mọi bài đăng lại khỏi tài khoản của bạn.
@@ -3225,3 +3228,10 @@ Stopped. Something opened over the list.,Đã dừng. Có thứ gì đó mở ra
 Stopped because you left the list,Đã dừng vì bạn rời khỏi danh sách
 Stopped. TikTok asked for a check.,Đã dừng. TikTok yêu cầu xác minh.
 Stopped. TikTok showed an error.,Đã dừng. TikTok hiển thị lỗi.
+Community in the bottom bar,Cộng đồng ở thanh dưới cùng
+"Community leaves the tabs at the top of the feed and gets a button in the bottom bar, with TikTok's own icon for it. TikTok only lets it sit in the second spot, so it takes the place of Friends or Discover there.","Cộng đồng rời khỏi các thẻ ở đầu bảng tin và có một nút ở thanh dưới cùng, với biểu tượng riêng của TikTok. TikTok chỉ cho nó nằm ở vị trí thứ hai, nên ở đó nó thay chỗ Bạn bè hoặc Khám phá."
+Leave out of the Inbox badge,Không tính vào huy hiệu Hộp thư đến
+Pick which notifications the Inbox badge and the bubble over it don't count. They still show in your Inbox. This applies the next time a count comes in.,Chọn những thông báo mà huy hiệu Hộp thư đến và bong bóng phía trên không đếm. Chúng vẫn hiển thị trong Hộp thư đến. Thay đổi có hiệu lực ở lần đếm tiếp theo.
+System and other notices,Thông báo hệ thống và thông báo khác
+Keep out of the Inbox,Không cho vào Hộp thư đến
+"Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them.","Chọn những thông báo không bao giờ hiện trong Hộp thư đến. Các hàng của chúng rời khỏi Hộp thư đến, trang Hoạt động bỏ chúng khỏi mọi danh sách trừ tab riêng của chúng, và huy hiệu Hộp thư đến không đếm chúng nữa."

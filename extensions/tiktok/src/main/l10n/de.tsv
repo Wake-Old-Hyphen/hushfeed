@@ -1891,6 +1891,8 @@ Play videos and mini dramas in their own language instead of TikTok's AI dub in 
 Match region fields in requests	Regionsfelder in Anfragen angleichen
 Keep the For You feed on your real SIM	„Für dich“ bei der echten SIM lassen
 With the SIM changed, TikTok can keep showing videos you've already watched. Turn this on to stop that. Sticker search and the rest of TikTok still see the SIM above, while For You asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.	Mit geänderter SIM kann TikTok dir immer wieder Videos zeigen, die du schon gesehen hast. Schalte das ein, um es zu stoppen. Stickersuche und der Rest von TikTok sehen weiter die SIM oben, während „Für dich“ Videos mit dem SIM-Land und Anbieter deines Handys anfragt. Deine IP-Adresse und dein Kontoverlauf zählen weiterhin.
+Use the preset for TikTok's servers	Vorgabe auch für TikToks Server verwenden
+TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.	TikToks Server entscheiden anhand der SIM, die ihnen gemeldet wird, welches Landes-TikTok du bekommst. Hushfeed meldet ihnen deine echte SIM, damit Bilder dort laden, wo du bist, außer in Ländern, in denen TikTok gesperrt oder eingeschränkt ist. Schalte das ein, wenn sich deine Region nicht ändert oder du nichts posten kannst. Ohne VPN laden Bilder dann eventuell nicht.
 Show exact LIVE viewer counts	Genaue LIVE-Zuschauerzahl anzeigen
 A LIVE room shows how many people are watching as a rounded number like 1.2K. This shows the exact count instead.	Ein LIVE-Raum zeigt die Zuschauerzahl als gerundete Zahl wie 1,2K. Damit siehst du stattdessen die genaue Zahl.
 Offer LIVE quality in more rooms	LIVE-Qualität in mehr Räumen anbieten
@@ -2713,6 +2715,8 @@ Auto tap	Auto-Tippen
 Start tapping this LIVE	Auf dieses LIVE tippen
 Stop tapping this LIVE	Tippen auf dieses LIVE beenden
 Auto tap stopped	Auto-Tippen gestoppt
+# context: Toast when Auto tap in a LIVE room stops on its own because every place it could tap on the host's side is covered by something that would open when tapped
+Auto tap stopped. No safe spot to tap.	Auto-Tippen gestoppt. Keine sichere Stelle zum Tippen.
 Clean up your account	Konto aufräumen
 Remove all reposts	Alle Reposts entfernen
 Removes every repost from your account one after another.	Löscht alle Reposts deines Kontos nacheinander.
@@ -3498,3 +3502,17 @@ Stopped because you left the list	Gestoppt, weil du die Liste verlassen hast
 Stopped. TikTok asked for a check.	Gestoppt. TikTok wollte eine Prüfung.
 # context: Toast when the list's error page came up while it loaded; what loaded is still saved
 Stopped. TikTok showed an error.	Gestoppt. TikTok hat einen Fehler gezeigt.
+# context: Feed tabs row title: TikTok's Community top tab moves to the bottom bar
+Community in the bottom bar	Community in der unteren Leiste
+# context: Summary of the row above; Friends and Discover are TikTok's names for the bottom tabs that usually sit in that second spot
+Community leaves the tabs at the top of the feed and gets a button in the bottom bar, with TikTok's own icon for it. TikTok only lets it sit in the second spot, so it takes the place of Friends or Discover there.	Community verschwindet aus den Tabs oben im Feed und bekommt einen Button in der unteren Leiste, mit TikToks eigenem Symbol dafür. TikTok lässt ihn nur an der zweiten Stelle zu, also nimmt er dort den Platz von Freunde oder Entdecken ein.
+# context: Inbox settings row title; opens a checklist of notification kinds the red count or dot on TikTok's Inbox tab, and the bubble over it, don't count
+Leave out of the Inbox badge	Aus dem Posteingang-Zähler auslassen
+# context: Summary of the row above; the badge is the red count or dot on TikTok's Inbox tab, the bubble the one that pops up over it when TikTok opens
+Pick which notifications the Inbox badge and the bubble over it don't count. They still show in your Inbox. This applies the next time a count comes in.	Wähle, welche Benachrichtigungen der Zähler am Posteingang und die Blase darüber nicht mitzählen. Sie erscheinen weiterhin in deinem Posteingang. Das gilt ab der nächsten Zählung.
+# context: Choice in the notification kind checklists: every notification that isn't likes, comments, mentions, followers, direct messages or LIVE
+System and other notices	System- und sonstige Mitteilungen
+# context: Inbox settings row title; opens a checklist of notification kinds that never show in TikTok's Inbox
+Keep out of the Inbox	Aus dem Posteingang fernhalten
+# context: Summary of the row above; the Activity page is the one TikTok's Activity row in the Inbox opens, with a tab per kind, and the badge is the red count or dot on the Inbox tab
+Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them.	Wähle, welche Benachrichtigungen nie in deinem Posteingang erscheinen. Ihre Zeilen verschwinden aus dem Posteingang, die Aktivitätsseite lässt sie in jeder Liste außer ihrem eigenen Tab weg, und der Zähler am Posteingang zählt sie nicht mehr.

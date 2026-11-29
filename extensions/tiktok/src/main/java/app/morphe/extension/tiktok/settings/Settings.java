@@ -739,8 +739,16 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting DISCOVER_BOTTOM_TAB = new BooleanSetting("discover_bottom_tab", FALSE, true);
     /** Friends in the row of tabs along the top of the feed; TikTok reads the layout once at launch. */
     public static final BooleanSetting FRIENDS_TOP_TAB = new BooleanSetting("friends_top_tab", FALSE, true);
+    /** Community in the second spot of the bottom bar and off the top tabs; TikTok reads the layout once at launch. */
+    public static final BooleanSetting COMMUNITY_BOTTOM_TAB = new BooleanSetting("community_bottom_tab", FALSE, true);
     /** The red count on Inbox and the dot on Profile, the pull that reopens the app. */
     public static final BooleanSetting HIDE_TAB_BADGES = new BooleanSetting("hide_tab_badges", FALSE, true);
+    /**
+     * Kinds of notification left out of the Inbox count, its dot and the bubble over Inbox
+     * (#558), as NoticeKinds keys ("live, other"). Empty counts every kind, as TikTok does. Read
+     * each time a count comes in.
+     */
+    public static final StringSetting BADGE_HIDDEN_KINDS = new StringSetting("badge_hidden_kinds", "");
     /** The names under the bottom tab icons, and a name of the user's own for each; empty keeps TikTok's. Read before each frame. */
     public static final BooleanSetting HIDE_BOTTOM_TAB_LABELS = new BooleanSetting("hide_bottom_tab_labels", FALSE);
     public static final StringSetting BOTTOM_TAB_NAME_HOME = new StringSetting("bottom_tab_name_home", "");
@@ -1743,6 +1751,11 @@ public class Settings extends BaseSettings {
             new BooleanSetting("keep_chat_place", FALSE);
     public static final StringSetting HIDE_INBOX_CUSTOM_TITLES =
             new StringSetting("hide_inbox_custom_titles", "");
+    /**
+     * #558: the kinds of notification kept out of the Inbox, as NoticeKinds keys separated by
+     * commas. Read at each row bind and Activity page load. See InboxKinds.
+     */
+    public static final StringSetting INBOX_HIDDEN_KINDS = new StringSetting("inbox_hidden_kinds", "");
     // Feed filter additions. The list based ones are read live, so a sound blocked from
     // the player takes effect on the next feed page without a restart.
     public static final BooleanSetting HIDE_BLOCKED_SOUNDS = new BooleanSetting("hide_blocked_sounds", TRUE);
@@ -2196,6 +2209,10 @@ public class Settings extends BaseSettings {
     // Read by the region patch's request hooks as each For You request is built, so no restart.
     public static final BooleanSetting SIM_SPOOF_FEED_REAL =
             new BooleanSetting("simspoof_feed_real", FALSE, false, Setting.parent(SIM_SPOOF));
+    // Leaves TikTok's network stack on the preset, as before 0.85.0 (#560). TTNet reads its
+    // carrier region and init-region header as it starts, so a restart.
+    public static final BooleanSetting SIM_SPOOF_KEEP_NETWORK =
+            new BooleanSetting("simspoof_keep_network", FALSE, true, Setting.parent(SIM_SPOOF));
     // Network proxy. Off by default, and every value is read once as TikTok starts, before its
     // network stack is built, so each one takes a restart. The user name and password stay out
     // of backups: a backup file is easy to pass around.

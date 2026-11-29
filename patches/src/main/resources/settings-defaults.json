@@ -367,9 +367,11 @@
       "bottom_navigation_block_new_tabs",
       "discover_bottom_tab",
       "friends_top_tab",
+      "community_bottom_tab",
       "bottom_tab_icon_style",
       "bottom_bar_height",
       "hide_tab_badges",
+      "badge_hidden_kinds",
       "hide_bottom_tab_labels",
       "bottom_tab_name_home",
       "bottom_tab_name_friends",
@@ -486,6 +488,7 @@
       "turn_off_chat_double_tap",
       "turn_off_chat_swipe_reply",
       "hide_inbox_custom_titles",
+      "inbox_hidden_kinds",
       "show_inbox_filters",
       "pin_more_chats",
       "show_message_times",
@@ -826,7 +829,8 @@
       "simspoof_mccmnc",
       "simspoof_op_name",
       "simspoof_presets",
-      "simspoof_feed_real"
+      "simspoof_feed_real",
+      "simspoof_keep_network"
     ],
     "Sanitize sharing links": [
       "custom_share_domain",
@@ -1267,6 +1271,12 @@
       "type": "boolean",
       "default": false
     },
+    "badge_hidden_kinds": {
+      "field": "BADGE_HIDDEN_KINDS",
+      "key": "badge_hidden_kinds",
+      "type": "string",
+      "default": ""
+    },
     "bio_mention_links": {
       "field": "BIO_MENTION_LINKS",
       "key": "bio_mention_links",
@@ -1652,6 +1662,12 @@
     "comments_full_height": {
       "field": "COMMENTS_FULL_HEIGHT",
       "key": "comments_full_height",
+      "type": "boolean",
+      "default": false
+    },
+    "community_bottom_tab": {
+      "field": "COMMUNITY_BOTTOM_TAB",
+      "key": "community_bottom_tab",
       "type": "boolean",
       "default": false
     },
@@ -3565,6 +3581,12 @@
       "type": "boolean",
       "default": false
     },
+    "inbox_hidden_kinds": {
+      "field": "INBOX_HIDDEN_KINDS",
+      "key": "inbox_hidden_kinds",
+      "type": "string",
+      "default": ""
+    },
     "inbox_loaded_search": {
       "field": "INBOX_LOADED_SEARCH",
       "key": "inbox_loaded_search",
@@ -5070,6 +5092,12 @@
       "key": "simspoof_iso",
       "type": "string",
       "default": "us"
+    },
+    "simspoof_keep_network": {
+      "field": "SIM_SPOOF_KEEP_NETWORK",
+      "key": "simspoof_keep_network",
+      "type": "boolean",
+      "default": false
     },
     "simspoof_mccmnc": {
       "field": "SIMSPOOF_MCCMNC",
