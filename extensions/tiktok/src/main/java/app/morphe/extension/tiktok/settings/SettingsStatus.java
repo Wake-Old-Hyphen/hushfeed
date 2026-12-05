@@ -857,6 +857,13 @@ public class SettingsStatus {
         ghostModeLocalLikesEnabled = true;
     }
 
+    /** Ghost mode opens shared links privately (#613). TikTok Lite takes its links elsewhere. */
+    public static boolean ghostModePrivateLinksEnabled = false;
+
+    public static void enableGhostModePrivateLinks() {
+        ghostModePrivateLinksEnabled = true;
+    }
+
     public static void enableDisableTelemetry() {
         disableTelemetryEnabled = true;
     }
@@ -1205,6 +1212,13 @@ public class SettingsStatus {
 
     public static void enableCreatorPlaylists() {
         creatorPlaylistsEnabled = true;
+    }
+
+    /** Schedule posts put its switch in front of the post page's non-shop schedule check. */
+    public static boolean schedulePostsEnabled = false;
+
+    public static void enableSchedulePosts() {
+        schedulePostsEnabled = true;
     }
 
     /** Show commenter handle and region hooked the comment cell's name, reply label and time. */

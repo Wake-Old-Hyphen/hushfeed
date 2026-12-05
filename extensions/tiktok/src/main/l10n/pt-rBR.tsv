@@ -3236,7 +3236,6 @@ Show how long a LIVE has been on	Mostrar há quanto tempo uma LIVE está no ar
 Adds a small line to LIVE rooms with how long the host has been live, counted from when the room started. With the room ID on too, it goes under that. Tap the line to shrink it to a dot.	Adiciona uma linha pequena às salas LIVE com há quanto tempo o anfitrião está ao vivo, contado a partir do início da sala. Com o ID da sala também ativado, ela fica embaixo dele. Toque na linha para reduzi-la a um ponto.
 LIVE for %1$s	LIVE há %1$s
 %1$s watching	%1$s assistindo
-Open %1$s's profile	Abrir o perfil de %1$s
 Show exact LIVE battle scores	Mostrar pontuações exatas das batalhas LIVE
 In a LIVE battle, TikTok caps the big scores viewers see while the host sees the whole number. This shows the whole score in the battle bar and the co-host windows.	Em uma batalha LIVE, o TikTok limita as pontuações altas que os espectadores veem, enquanto o anfitrião vê o número inteiro. Isso mostra a pontuação inteira na barra da batalha e nas janelas dos coanfitriões.
 Start LIVEs at	Iniciar as LIVEs em
@@ -3844,3 +3843,17 @@ Open the ban notice in TikTok and tap Appeal. If it's gone, go to Settings and p
 TikTok's help page for banned accounts	Página de ajuda do TikTok sobre contas banidas
 # context: Settings, About: the summary of the row that shows the risk notice (About your TikTok account) again, in a dialog, after Got it took it off the top of Hushfeed settings
 Read the warning from the top of these settings again	Leia de novo o aviso do topo destas configurações
+# context: Settings, App page, Posting: the title of the switch that shows TikTok's own Schedule row on the post page (D#364)
+Schedule posts	Agendar publicações
+# context: Settings, App page, Posting: the description of Schedule posts. Schedule is the name of TikTok's own row on the post page
+Shows TikTok's own Schedule option on the post page, so you can pick a date and time for a post. TikTok's servers still decide whether a scheduled post goes up.	Mostra a opção Agendar do próprio TikTok na página de publicação, para você escolher data e hora para um post. Os servidores do TikTok ainda decidem se um post agendado é publicado.
+# context: Settings, Privacy page, Ghost mode: the title of the switch that takes who shared a TikTok link off it before TikTok opens it (#613)
+Open shared links privately	Abrir links compartilhados com privacidade
+# context: Settings, Privacy page, Ghost mode: the description of Open shared links privately. Short links are vm.tiktok.com, vt.tiktok.com and tiktok.com/t/ links
+A TikTok link you open from another app loses the parts that say who shared it, so TikTok isn't told whose share you opened. Short links are opened on this phone first, without your account. Needs Ghost mode on.	Um link do TikTok que você abre de outro app perde as partes que dizem quem compartilhou, então o TikTok não fica sabendo de quem é o compartilhamento que você abriu. Links curtos são abertos primeiro neste celular, sem a sua conta. Precisa do modo fantasma ligado.
+# context: Toast, Open shared links privately: a short TikTok link couldn't be opened on the phone, so TikTok opened it itself, the way it does without the switch (#613)
+Link opened the usual way	Link aberto do jeito normal
+# context: LIVE host card (a LIVE watched unseen, the host's picture tapped): the button that opens the host's profile page in TikTok (#554)
+Open profile	Abrir perfil
+# context: LIVE watched unseen: what a screen reader says for the host's picture and name at the top left, which open Hushfeed's card for the host; %1$s is the host's name (#554)
+Show %1$s's profile card	Mostrar o cartão de perfil de %1$s

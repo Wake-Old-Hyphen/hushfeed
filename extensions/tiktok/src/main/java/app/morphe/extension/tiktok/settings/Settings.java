@@ -2008,6 +2008,11 @@ public class Settings extends BaseSettings {
     // default, and read at each like, so no restart.
     public static final BooleanSetting GHOST_LOCAL_LIKES =
             new BooleanSetting("ghost_local_likes", FALSE, false, Setting.parent(GHOST_MODE));
+    // Takes who shared it and the share tracking off a TikTok link before TikTok opens it, and
+    // opens a short link's target here instead of asking TikTok's servers (#613). Off by default,
+    // and read at each link, so no restart.
+    public static final BooleanSetting GHOST_PRIVATE_LINKS =
+            new BooleanSetting("ghost_private_links", FALSE, false, Setting.parent(GHOST_MODE));
     public static final BooleanSetting DISABLE_ANALYTICS = new BooleanSetting("disable_analytics", FALSE);
     // Stop on-device AI profiling, in the default selection with this off. TikTok starts the
     // engine during launch, so a restart applies it.
@@ -2149,6 +2154,11 @@ public class Settings extends BaseSettings {
      * post is prepared, so no restart.
      */
     public static final BooleanSetting ALWAYS_UPLOAD_HD = new BooleanSetting("always_upload_hd", FALSE);
+    /**
+     * Has the post page offer TikTok's own Schedule row on an account that isn't a shop creator;
+     * the Schedule posts patch (D#364). The page asks each time it builds the row, so no restart.
+     */
+    public static final BooleanSetting SCHEDULE_POSTS = new BooleanSetting("schedule_posts", FALSE);
     /**
      * Takes the AI Cast button (AI Self, AI Theater inside TikTok) off the camera's side toolbar;
      * the Feed filter patch. TikTok asks as the camera builds its toolbar, so the next camera

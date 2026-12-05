@@ -445,7 +445,8 @@
       "ghost_hide_typing",
       "ghost_hide_live_views",
       "ghost_live_double_tap",
-      "ghost_local_likes"
+      "ghost_local_likes",
+      "ghost_private_links"
     ],
     "Group likes per comment": [
       "bundle_activity_likes"
@@ -870,6 +871,9 @@
       "custom_share_domain",
       "expand_short_share_links",
       "morphe_sanitize_sharing_links"
+    ],
+    "Schedule posts": [
+      "schedule_posts"
     ],
     "Settings": [
       "morphe_language",
@@ -2583,6 +2587,12 @@
     "ghost_mode": {
       "field": "GHOST_MODE",
       "key": "ghost_mode",
+      "type": "boolean",
+      "default": false
+    },
+    "ghost_private_links": {
+      "field": "GHOST_PRIVATE_LINKS",
+      "key": "ghost_private_links",
       "type": "boolean",
       "default": false
     },
@@ -4957,6 +4967,12 @@
     "save_whole_profile": {
       "field": "SAVE_WHOLE_PROFILE",
       "key": "save_whole_profile",
+      "type": "boolean",
+      "default": false
+    },
+    "schedule_posts": {
+      "field": "SCHEDULE_POSTS",
+      "key": "schedule_posts",
       "type": "boolean",
       "default": false
     },
