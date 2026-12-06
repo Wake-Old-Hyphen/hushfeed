@@ -663,6 +663,15 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting CONFIRM_LIKE = new BooleanSetting("confirm_like", FALSE);
     public static final BooleanSetting CONFIRM_COMMENT_LIKE = new BooleanSetting("confirm_comment_like", FALSE);
     public static final BooleanSetting CONFIRM_STORY_LIKE = new BooleanSetting("confirm_story_like", FALSE);
+    /** Likes and follows sent in the last 24 hours, kept on the phone and said after each (#619). */
+    public static final BooleanSetting COUNT_LIKES_FOLLOWS = new BooleanSetting("count_likes_follows", FALSE);
+    /** The reader's own reminders, "0" for none; the count's note says when one is near or reached. */
+    public static final StringSetting DAILY_LIKE_LIMIT = new StringSetting("daily_like_limit", "0", false,
+            Setting.parent(COUNT_LIKES_FOLLOWS));
+    public static final StringSetting DAILY_FOLLOW_LIMIT = new StringSetting("daily_follow_limit", "0", false,
+            Setting.parent(COUNT_LIKES_FOLLOWS));
+    /** Seconds a like or follow tap waits after the last one, "0" for no wait. */
+    public static final StringSetting LIKE_FOLLOW_WAIT = new StringSetting("like_follow_wait", "0");
     public static final BooleanSetting CONFIRM_QUICK_REPOST = new BooleanSetting("confirm_quick_repost", FALSE);
     public static final StringSetting BLOCKED_CAPTION_WORDS =
             new FeedRuleStringSetting("blocked_caption_words", false);
@@ -1837,6 +1846,15 @@ public class Settings extends BaseSettings {
     /** The Widget circle at the end of the Inbox's stories tray (#449). */
     public static final BooleanSetting HIDE_INBOX_WIDGET_GUIDE =
             new BooleanSetting("hide_inbox_widget_guide", FALSE);
+    /** Thoughts circles in the Inbox's stories tray, the note bubbles accounts post (#449). */
+    public static final BooleanSetting HIDE_INBOX_THOUGHTS =
+            new BooleanSetting("hide_inbox_thoughts", FALSE);
+    /** What the Inbox and Following stories trays show: stories and LIVEs, stories only or LIVEs only (#449). */
+    public static final StringSetting STORY_TRAY_SHOWS = new StringSetting("story_tray_shows", "all");
+    /** How big the circles in the Inbox and Following stories trays are: TikTok's, small or large (#449). */
+    public static final StringSetting STORY_CIRCLE_SIZE = new StringSetting("story_circle_size", "tiktok");
+    /** The ring around an unseen story: TikTok's own or a preset color, read once per start (#449). */
+    public static final StringSetting STORY_RING_COLOR = new StringSetting("story_ring_color", "stock", true);
     public static final BooleanSetting HIDE_INBOX_NEW_FOLLOWERS = new BooleanSetting("hide_inbox_new_followers", FALSE);
     public static final BooleanSetting HIDE_INBOX_ACTIVITY = new BooleanSetting("hide_inbox_activity", FALSE);
     public static final BooleanSetting HIDE_INBOX_ARCHIVE = new BooleanSetting("hide_inbox_archive", FALSE);
