@@ -104,7 +104,7 @@ jobs:
         if: steps.sync.outputs.UPSTREAM_CHANGED == 'true'
         id: nai64
         env:
-          NAI64_META_URL: https://gitlab.com/api/v4/projects/kmru%2Fnai64extrapatches/repository/files/patches-bundle.json/raw?ref=main
+          NAI64_META_URL: https://github.com/Nai64/Nai64ExtraPatches/blob/main/patches-bundle.json
         run: |
           set -euo pipefail
           mkdir -p nai64-meta
