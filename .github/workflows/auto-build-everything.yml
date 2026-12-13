@@ -100,11 +100,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Fetch Nai64 metadata (GitLab)
+      - name: Fetch Nai64 metadata (GitHub)
         if: steps.sync.outputs.UPSTREAM_CHANGED == 'true'
         id: nai64
         env:
-          NAI64_META_URL: https://github.com/Nai64/Nai64ExtraPatches/blob/main/patches-bundle.json
+          NAI64_META_URL: https://raw.githubusercontent.com/Nai64/Nai64ExtraPatches/main/patches-bundle.json
         run: |
           set -euo pipefail
           mkdir -p nai64-meta
