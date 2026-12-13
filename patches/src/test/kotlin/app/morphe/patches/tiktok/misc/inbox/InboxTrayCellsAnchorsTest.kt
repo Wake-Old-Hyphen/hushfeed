@@ -367,7 +367,8 @@ class InboxTrayCellsAnchorsTest {
             val body = after.subList(1, stock.size + 1)
             assertEquals(
                 "$version: TikTok's body, each return now a jump",
-                stock.map { if (it.opcode == Opcode.RETURN_OBJECT) Opcode.GOTO else it.opcode },
+                // 48.2.1's body already holds a goto/16 of its own.
+                stock.map { if (it.opcode == Opcode.RETURN_OBJECT) Opcode.GOTO else kind(it.opcode) },
                 body.map { kind(it.opcode) },
             )
             for (index in returns) {
@@ -410,7 +411,7 @@ class InboxTrayCellsAnchorsTest {
                 method.reportTrayLiveBind("Hide inbox items")
                 val after = method.implementation!!.instructions.filter { it.opcode != Opcode.NOP }
                 // A bind whose frame is too big for a plain call to name the cell (one of them on
-                // 48.1.3) copies it into a local first, which nothing holds yet at the top.
+                // 48.2.1) copies it into a local first, which nothing holds yet at the top.
                 val call = after.indexOfFirst { it.opcode == Opcode.INVOKE_STATIC }
                 assertTrue("$version: $type's call comes first, after at most one copy", call in 0..1)
                 assertEquals("$version: $type's bind follows untouched",
