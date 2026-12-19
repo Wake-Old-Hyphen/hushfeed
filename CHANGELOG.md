@@ -43,7 +43,25 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
-* Hushfeed moves to TikTok 48.2.3, and only that one. 48.2.1 isn't supported anymore. Get the 48.2.3 bundle or APK from APKMirror and patch it with your usual signing key so your login and settings come along.
+* **Tooling:** Compressed settings text and release notes cut the extension from 11,196,968 to 7,641,948 bytes in local tests. The test bundle went from 11,168,191 to 10,630,732 bytes. The first Thai lookup took 5.32 ms in Robolectric. Hushfeed now reuses each language table (#441).
+* Browser protection keeps TikTok's controls off outside pages even when the browser is slow to switch pages.
+* Restoring a backup tells you which privacy switches it turned off and where shared links and downloads now go.
+* The network proxy closes idle connections after five minutes. A download in progress keeps its connection.
+* Long filenames keep their extensions and album numbers. Videos leave room for the subtitle language, and downloads reject names that lead outside the folder.
+* If Android can't open the screen lock, TikTok stays covered. Tap Unlock to try again. Time spent in picture-in-picture now counts toward the lock delay.
+* The Feature Gate Lab waits for a known type before applying a saved rule. It also checks fields inside a rule for paid features.
+* The extension no longer carries an unused account management screen or its translations.
+* The register check reads each DEX entry once per APK.
+* Resuming a release after a code change reruns the affected tests and device checks. A timed-out device lease stays in place until its holder checks it.
+* The app walk and audit share the list of buttons they leave alone. An audit stores each build once and can still open older reports.
+* Repeated patch checks reuse the same decoded APK without reading the whole file again for every lookup.
+* Device checks now look for the same TikTok build as the patches. Two report checks still expected the previous version.
+* Grid controls and gestures reuse the methods they find instead of looking them up on every use.
+* The Lab looks up a structured setting's constructor and fields once per class.
+* Writing a diagnostic entry no longer counts every line in the log first.
+* Dark LIVE panels reuse their color sample and look up each type of view's paint fields once.
+* Hushfeed checks the TikTok Lite file before patching. If the file has the right version but a different build, the message tells you which APK to use.
+* Hushfeed moves to TikTok 48.3.2, and only that one. 48.2.1 isn't supported anymore. Get the 48.3.2 bundle or APK from APKMirror and patch it with your usual signing key so your login and settings come along.
 * `Pick videos to save from profile grids` takes up to 5,000 posts in one run now, where it stopped at 50. `Pick all` picks that many of the posts TikTok has loaded, so scroll down to load more before you tap it again. Picking stories or drama episodes still stops at 50. pbzin sent it in a pull request (#702).
 * A Live Photo in a photo post you save from a grid, or with a whole profile save, comes out as its own MP4 next to the other photos, the way a single save does. Only its still picture was kept before. When its video can't be found, the post counts as skipped instead of going out as a still. pbzin sent it in a pull request (#701).
 * `Hide playable games` also hides videos that link to a TikTok Minis game, the ones with a game's icon and name over the caption. Marking them Not interested didn't stop them (#697).
@@ -68,6 +86,16 @@ Every Hushfeed release, newest first.
 
 ### Bug Fixes
 
+* App lock keeps track of dialogs that open as the lock comes on. On phones that hide the window lock, it checks for dialogs when the screen lays out.
+* Background work sees the current screen when you switch activities.
+* The network report keeps request counts and sizes together when different kinds of requests arrive at once.
+* If several connections through Network proxy fail at once, Hushfeed checks the proxy once for the whole group.
+* When a download finishes, the next save waiting for Wi-Fi can take its place even if another thread just added it to the queue.
+* The feed filter log shows the count for the pass that wrote the entry, even when another pass starts on the same list.
+* Opening a section or the Lab frees the previous settings screen's views. The page rebuilds them when you go back.
+* With Dark LIVE panels on, a closed panel no longer keeps its room in memory or redraws on every layout. Reopening a page still brings back its dark theme.
+* The comment sorting preset works on TikTok 48.3.2. One retired animation setting kept the whole preset from applying.
+* The Excluded accounts picker under Ghost mode can list friends on Android 6 again. It tried to sort them with a method that arrived in Android 7.
 * With the floating bottom bar on, the playlist, search and shop bars under a video's caption don't sit on the progress bar anymore. The pill takes the progress bar up, and the caption went up less than that, or not at all on the Following tab, so the bar along its bottom ran into the line. The caption now goes up as far as the progress bar and keeps TikTok's usual gap over it (#680).
 * Hushfeed's settings draw a lot less while they sit open. The colors drifting through the page titles kept the screen drawing about 60 frames a second even when nothing else moved. Between the white sweeps that drift now draws half as often, and it looks the same.
 * With `Best quality for Offline videos` on, the `Offline videos limit` row's storage estimate counts the bigger files it saves. It used to read as if every video were saved in TikTok's lighter quality, so it came out low. It scales TikTok's own 2 MB a video by how much sharper your recent saves were than what TikTok would have picked (#563).
@@ -123,6 +151,8 @@ Every Hushfeed release, newest first.
 * With `Hide the comment bar on opened videos` on, a post opened from a sound's page keeps the dark strip under its "Use CapCut template with this sound" bar. The strip went from under that bar, so the progress bar ran right through it. The plain "Use sound" bar was fine.
 
 ### Build
+
+* **Tooling:** Updating TikTok now moves the build number in diagnostics and the bundle description even when the same line names TikTok Lite. The update also checks resource IDs against both builds and flags uncertain method changes for review.
 
 * **Tooling:** a release's index step writes the README's other patch counts from `patches-list.json` too: the Browse link, and how many patches Simple mode picks for TikTok and how many wait for Expert mode. They were typed by hand and had drifted to 151, 158 and 141 against a 163-patch bundle.
 * **Tooling:** dependency verification knows the Linux aapt2 jar and the kotlinx-coroutines-bom 1.8.0 pom, so the project builds on Linux. pbzin found both, and their hashes match the ones Google's Maven and Maven Central publish (#701, #702).
