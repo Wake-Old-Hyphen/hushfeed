@@ -1140,6 +1140,7 @@ public final class GestureActions {
     static final String SWIPE_FAMILY = "swipe left";
 
     private static boolean swipeBound;
+    private static long swipeDownTime;
     private static float swipeDownX;
     private static float swipeDownY;
     /** Where the gesture is now, for the direction {@link #allowProfileSwipe} holds. */
@@ -1166,6 +1167,7 @@ public final class GestureActions {
         if (event == null) return;
         swipeLastX = event.getX();
         if (event.getActionMasked() != MotionEvent.ACTION_DOWN) return;
+        swipeDownTime = event.getDownTime();
         swipeDownX = event.getX();
         swipeDownY = event.getY();
         swipePagingOn = false;
@@ -1183,6 +1185,14 @@ public final class GestureActions {
             if (taker != null && !FEED_PAGER.equals(taker.getClass().getName())) swipeChild = new WeakReference<>(taker);
         }
         if (swipeTracking && swipeOpener == swipeCollectionOpener) noteFavoritesPlace();
+    }
+
+    /** TikTok extends its seek target above the visible bar, including in Clear display (#445). */
+    public static void onSeekBarDown(MotionEvent event) {
+        if (swipeTracking && event != null && event.getActionMasked() == MotionEvent.ACTION_DOWN
+                && event.getDownTime() == swipeDownTime) {
+            swipeTracking = false;
+        }
     }
 
     /** Map a touch into the child's coordinates the same way ViewGroup delivers it. */
@@ -1414,6 +1424,12 @@ public final class GestureActions {
         Object aweme = onScreenAweme();
         Activity activity = Utils.getVisibleActivity();
         if (aweme == null || activity == null) return false;
+        OnScreen screen = onScreen(Reflect.string(CurrentVideoAuthor.getAweme(), "getAid", "aid"));
+        String from = screen.control == null ? null : screen.control.eventType;
+        return openCollections(activity, aweme, from, screen.view);
+    }
+
+    static boolean openCollections(Activity activity, Object aweme, String from, View button) {
         Class<?> manager = Reflect.requiredClass(SERVICE_MANAGER, COLLECTION_FAMILY);
         Class<?> favorites = Reflect.requiredClass(FAVORITE_SERVICE, COLLECTION_FAMILY);
         Class<?> accounts = Reflect.requiredClass(ACCOUNT_SERVICE, COLLECTION_FAMILY);
@@ -1424,16 +1440,14 @@ public final class GestureActions {
         if (!Boolean.TRUE.equals(Reflect.invokeRequired(isLogin, account, COLLECTION_FAMILY))) return false;
         Object service = service(manager, favorites);
         if (service == null) return false;
-        OnScreen screen = onScreen(Reflect.string(CurrentVideoAuthor.getAweme(), "getAid", "aid"));
-        String from = screen.control == null ? null : screen.control.eventType;
         if (from == null || from.isEmpty()) from = FEED_ENTER_FROM;
         android.util.DisplayMetrics metrics = activity.getResources().getDisplayMetrics();
-        int[] place = anchorOf(screen.view, metrics.widthPixels, metrics.heightPixels);
+        int[] place = anchorOf(button, metrics.widthPixels, metrics.heightPixels);
         try {
             open.invoke(service, activity, aweme, from, place);
             return true;
         } catch (ReflectiveOperationException | RuntimeException exception) {
-            Logger.printException(() -> "Could not open the collections popup from the swipe", exception);
+            Logger.printException(() -> "Could not open the collections popup", exception);
             return false;
         }
     }

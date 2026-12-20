@@ -1717,7 +1717,7 @@ Glass opacity,玻璃不透明度
 Most see-through,最透明
 More see-through,更透明
 Frosted,磨砂
-How much of the video shows through the glass pill on the main feed. Most see-through shows the most and Frosted the least.,在主信息流上透过玻璃药丸能看到多少视频。最透明露出的最多，磨砂最少.
+Choose how much shows through glass sheets and the bottom bar.,选择玻璃面板和底栏的透明度.
 "On the main feed, a raised bubble of glass sits behind the tab you're on and slides to the next tab you pick. Works on any bottom bar, with or without Liquid glass look.",在主信息流上，一个凸起的玻璃气泡位于你所在的选项卡后面，并滑到你选择的下一个选项卡。适用于任何底部栏，无论是否开启液态玻璃外观.
 Slide across the tabs,在选项卡上滑动
 "On the main feed, slide a finger along the tabs and the lens follows it. Let go and that tab opens. Taps and long presses work as before. Needs Glass lens on the current tab.",在主信息流上，手指沿选项卡滑动，透镜会跟着手指移动。松开手指就会打开那个选项卡。点按和长按照常使用。需要当前选项卡上的玻璃透镜.
@@ -2677,7 +2677,9 @@ Pick comments from your comment history to delete.,从你的评论记录中挑�
 Removing all comments in %1$d,%1$d 秒后删除所有评论
 Removing the picked comments in %1$d,%1$d 秒后删除所选评论
 Unfollow accounts that don't follow you back,取消关注没有回关你的账号
-"Checks your followers first and says how many it found, then unfollows them one after another. Accounts that follow you back stay.",先检查你的粉丝并告诉你找到多少个，然后逐个取消关注。回关你的账号会保留.
+"Check who doesn't follow you back, then pick who to unfollow.",查看谁没有回关你，再选择要取消关注的账号.
+Pick who to unfollow,选择要取消关注的账号
+Unfollow (%1$d),取消关注 (%1$d)
 Checking who you follow: %1$d,正在检查你关注的人：%1$d
 Checking your followers: %1$d,正在检查你的粉丝：%1$d
 Everyone you follow follows you back,你关注的人都回关了你
@@ -3091,10 +3093,10 @@ Promo words,推广词
 "Separate words or phrases with commas, like casino, promo code. Capital letters don't matter, and ""a"" & ""b"" or ""a"" !& ""b"" work as they do for Blocked caption words.","用逗号分隔词语或短语，例如 casino, promo code。不区分大小写，""a"" & ""b"" 或 ""a"" !& ""b"" 的用法与“屏蔽的标题文字”相同."
 Skipped a promo line,已跳过一行推广内容
 Country and date text size,国家和日期文字大小
-"Use 0 to match the post date's size, or %1$d to %2$d. Sizes only the line under the caption and keeps Android's font scaling.",设为 0 则与发布日期大小相同，或设为 %1$d 到 %2$d。只调整说明文字下方那一行，并保留 Android 的字体缩放.
+"Use 0 for the usual size or %1$d to %2$d for the country and date, beside the name or under the caption.",输入 0 使用默认大小，或输入 %1$d 到 %2$d 之间的数字，调整名称旁或文案下方国家或地区和日期的文字大小.
 Post date's size,发布日期大小
 Country and date opacity,国家和日期不透明度
-"How solid the line under the caption is drawn, from 10 to 100. Lower lets more of the video show through.",说明文字下方那一行的不透明程度，从 10 到 100。数值越低，视频透出越多.
+Choose 10 to 100 for the country and date. Lower values let more of the video show through.,为国家或地区和日期选择 10 到 100 之间的数值。数值越低，文字后面的视频越清晰.
 Shadow under the country and date,国家和日期下方的阴影
 Draws a dark shadow under the line's letters so it stays readable on bright videos.,在这一行文字下方绘制深色阴影，让它在明亮的视频上也清晰可读.
 Tap brings the controls back,点按恢复控件
@@ -3196,7 +3198,7 @@ Show notices at the top,在顶部显示通知
 Blur behind notices,模糊通知后面的视频
 Blur the video behind Hushfeed's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.,模糊 Hushfeed 通知后面的视频，让它们看起来像磨砂玻璃。需要 Android 12 及以上版本。不在视频上时，它们保持普通的深色外观.
 Glass sheets and menus,玻璃面板和菜单
-"Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",把评论面板、分享面板、视频长按菜单、个人主页侧边菜单以及 Hushfeed 自己的窗口显示为各自颜色的玻璃，并带有一圈细细的亮边。在 Android 12 及以上版本，它们后面的内容会被模糊。玻璃不透明度和药丸圆角决定它们有多不透明、有多圆。LIVE 直播间自己的面板保持原样.
+"Use glass for sheets, long-press menus, message alerts and block warnings. Android 12 and up can blur the background. LIVE panels stay as they are.",为面板、长按菜单、消息通知和拉黑提示启用玻璃效果。Android 12 及更高版本可模糊背景。LIVE 直播面板保持原样.
 Local edits on other profiles,在别人的主页上做本机修改
 "Adds an Edit on this phone button under the @username on someone else's profile. Set their follower, following and likes counts, and pick a profile picture and a cover for them. The cover shows as a banner at the top of their profile, even if they never set one. It's all kept on this phone, nothing is sent to TikTok, and Use TikTok's in the editor puts a profile back.",在别人主页的 @用户名 下方加一个“在本机编辑”按钮。可以设置对方的粉丝、关注和获赞数，并为该账号挑选头像和封面。封面会作为横幅显示在对方主页顶部，即使对方从未设置过。所有内容都只保存在这部手机上，不会发送给 TikTok，编辑器里的“用 TikTok 的”可以让这个主页恢复原样.
 Edit on this phone,在本机编辑
@@ -3742,3 +3744,110 @@ Separate download buttons,分开显示下载按钮
 Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.,将分享菜单中的下载按钮换成此视频的两个下载选项。原有的水印设置保持不变.
 Download with watermark,下载带水印视频
 Download without watermark,下载无水印视频
+Create a streak card,制作连续聊天卡片
+Make a video for your gallery. You can also hold More in a private chat to open the editor.,制作视频并保存到相册。你也可以在私聊中长按“更多”来打开编辑器.
+Streak days,连续聊天天数
+Days as friends,好友天数
+Messages,消息数
+Your handle,你的用户名
+Friend's handle,好友用户名
+Streak Pet,火花宠物
+Replay,重播
+Use the video from your gallery to add it to your Story. Only streak days are required.,从相册中选择视频并添加到你的动态。只需填写连续聊天天数.
+Your photo,你的照片
+Friend's photo,好友照片
+Block stickers from comments,从评论中屏蔽贴纸
+Press and hold a comment to block its sticker. Other comments by that person stay.,长按评论即可屏蔽其中的贴纸。该用户的其他评论仍会显示.
+Blocked sticker IDs,已屏蔽的贴纸 ID
+Remove an ID to unblock a sticker. Separate IDs with commas.,删除对应的 ID 即可取消屏蔽。多个 ID 用英文逗号分隔.
+Hide the Trending stickers tab,隐藏热门贴纸标签页
+Remove Trending from the sticker panel in comments and chats.,从评论和聊天的贴纸面板中移除“热门”标签页.
+Hide comments with trending stickers,隐藏带有热门贴纸的评论
+Hide comments and replies with stickers TikTok marks as trending or loads in Trending. Your own stay.,隐藏带有 TikTok 标为热门或在“热门”标签页加载的贴纸的评论和回复。你自己的评论和回复仍会显示.
+Block this sticker,屏蔽此贴纸
+Sticker blocked,已屏蔽贴纸
+Sticker unblocked,已取消屏蔽贴纸
+Replies per tap,每次点击加载的回复数
+TikTok may show fewer replies.,TikTok 显示的回复可能会更少.
+Newest stories first in Following,在关注页优先显示最新故事
+Sort the circles by each account's latest story. Your circle and LIVEs stay in place.,按各账号最新故事的发布时间排列圆圈。你的圆圈和直播位置不变.
+Classic comment emoji,评论中的经典表情
+Hold the emoji button while writing a comment to pick a face. Codes like [proud] show as emoji on your phone. Other people may see the code.,写评论时，长按表情按钮即可选择表情。[proud] 等代码会在你的手机上显示为表情，别人可能会看到代码.
+That emoji won't fit in this comment,这条评论没有足够的空间插入该表情
+Landscape,横屏模式
+Full screen button on vertical videos,竖屏视频的全屏按钮
+"Open a vertical video in landscape. On For You, swipe up for wide videos.",横屏播放竖屏视频。在“为你”中向上滑动即可观看宽屏视频.
+Clear display in landscape,横屏时清屏
+Hide controls right away. Tap the video and use the three-dot menu to turn this off.,立即隐藏控件。轻点视频后，打开三点菜单即可关闭此选项.
+Choose a collection in landscape,横屏时选择收藏夹
+Pick a collection when you add a video to Favorites.,收藏视频时选择收藏夹.
+Black landscape menu,横屏黑色菜单
+Give the three-dot menu a solid black background.,为三点菜单使用不透明的纯黑背景.
+Exit clear display,退出清屏
+Hide the creator's name,隐藏创作者名称
+Hide the name or @username above the caption. The date stays visible.,隐藏文案上方的名称或 @username。日期仍然可见.
+Show shared posts separately,分开显示分享的帖子
+"Reopen a private chat to see each shared post on its own, so you can tell which one a reply goes with.",重新打开私聊后，每个分享的帖子都会单独显示，方便你看出对方回复的是哪个帖子.
+Translate LIVE chat,翻译 LIVE 聊天
+Manual only,仅手动翻译
+Reopen the LIVE to apply. Automatic uses TikTok's translator for new comments in supported languages. You can still translate individual comments.,重新打开 LIVE 后生效。自动模式会使用 TikTok 翻译支持的语言中的新评论。你仍可手动翻译单条评论.
+Keep the original frame rate on upload,上传时保留原始帧率
+Keep up to 120 fps on supported phones. TikTok may still lower it after upload.,在支持的手机上最高可保留 120 帧/秒。上传后 TikTok 仍可能降低帧率.
+Profile text size,个人主页文字大小
+"Use 0 for the usual size, or %1$d to %2$d for bios, counts and details under the @username.",输入 0 使用默认大小，或输入 %1$d 到 %2$d 之间的数字，调整简介、各项计数和 @username 下方信息的文字大小.
+Hide profile counts or tabs,隐藏个人主页的计数或标签页
+Hide just the number to keep the list available. Hiding a tab removes its number too.,只隐藏数字时仍能打开列表。隐藏标签页也会隐藏对应的数字.
+Follower count,粉丝数
+Following count,关注数
+Followers tab,粉丝标签页
+Following tab,关注标签页
+"Show the country under the @username. If TikTok only gives a posting location, you'll see that instead. You can also check in the share sheet.",在 @username 下方显示国家或地区。如果 TikTok 只提供视频发布地点，就会显示该地点。你也可以在分享菜单中查看.
+Hide the floating Inbox count,隐藏收件箱上方的悬浮计数
+Hide the bubble above Inbox and keep the count on the tab.,隐藏收件箱上方的气泡，保留标签上的数字.
+Show full Activity text,显示动态全文
+Read long notifications in Activity without opening them.,无需打开长通知，即可在动态中阅读全文.
+Move video buttons to the bottom,将视频按钮移到底部
+"Put Like, Comments, Save and Share below the caption on the main feed.",在主页信息流中将点赞、评论、收藏和分享按钮放在文案下方.
+Delay video covers,延迟显示视频封面
+Stop cover images from flashing as you swipe. They still appear if a video takes a while to load.,滑动时避免封面闪现。视频加载较慢时仍会显示封面.
+Saved collections,已保存的收藏夹
+Saved collections on the app icon,应用图标上的已保存收藏夹
+Replace Start recording with Saved collections. Hold TikTok's icon and tap the shortcut to open all your collections. Hidden shortcuts stay hidden.,将“开始录制”替换为“已保存的收藏夹”。长按 TikTok 图标，点按快捷方式即可打开所有收藏夹。已隐藏的快捷方式仍会隐藏.
+Open all collections directly,直接打开所有收藏夹
+Hold Favorites to open the full list without tapping More.,长按收藏即可打开完整列表，无需点按更多.
+Quick collection count,快捷列表中的收藏夹数量
+How many collections to show before More.,更多按钮前显示的收藏夹数量.
+Collection order,收藏夹顺序
+Separate names with | to show them first in both lists. Other collections keep their order.,用 | 分隔名称，让它们在两个列表中都排在前面。其余收藏夹保持原有顺序.
+Hide Create new collection,隐藏新建收藏夹
+Remove the create button from the full list.,从完整列表中移除新建按钮.
+Glass feed tabs,信息流玻璃标签栏
+"Show glass behind Following, For You and the other tabs at the top of the feed.",为信息流顶部的关注、推荐和其他标签添加玻璃背景.
+Choose streak friends,选择续火花的好友
+"Pick from your message contacts, recent chats first.",从消息联系人中选择，最近的聊天排在前面.
+Saved sticker,已收藏的贴纸
+Choose a saved sticker for your streaks.,选择一张已收藏的贴纸来续火花.
+Your sticker replaces the message while sparks are off.,关闭发送火花后，将用贴纸代替消息.
+Use message instead,改用消息
+Open your Inbox first,请先打开收件箱
+Couldn't load the list. Try again.,无法加载列表。请重试.
+Sticker %1$d,贴纸 %1$d
+Chat is off while you watch unseen.,隐身观看时无法聊天.
+"Following: %1$d reported, %2$d scanned.",关注数显示为 %1$d，已检查 %2$d 个账号.
+Following scanned: %1$d,已检查的关注账号数：%1$d
+"Followers: %1$d on your profile, %2$d scanned. %3$d missing.",个人主页显示有 %1$d 位粉丝，已检查 %2$d 位，缺少 %3$d 位.
+No one to unfollow in the scanned list.,已检查的列表中没有可取消关注的账号.
+Show inactive or restricted accounts (%1$d),显示不活跃或受限的账号 (%1$d)
+Inactive or restricted (%1$s),不活跃或受限 (%1$s)
+Allow hardware decoding at startup,启动时允许硬件解码
+Lets TikTok use your phone's video decoder from the first video. It can still switch to software when needed.,TikTok 可从第一个视频开始使用手机的硬件解码器，必要时仍可切换到软件解码.
+Disable QUIC,停用 QUIC
+Asks TikTok to use TCP. Works with or without a proxy.,让 TikTok 使用 TCP。无论是否使用代理都能生效.
+Feed videos to preload,预加载的视频数量
+Choose how many upcoming videos to preload (1 to 20). Use 0 for TikTok's default. Higher counts use more data. Restart TikTok to apply this.,选择提前加载接下来的几个视频（1 到 20）。输入 0 即可使用 TikTok 的默认设置。加载的视频越多，消耗的流量越多。重启 TikTok 后生效.
+All accounts share a limit of %1$s videos. A lower limit removes older videos from this account. You can undo right away.,所有账号合计最多保留 %1$s 个视频。调低上限会移除此账号较早的观看记录，可以立即撤销.
+Couldn't change the seen history limit. Try again.,无法更改观看记录上限，请重试.
+Days to remember a video. Zero removes the age limit.,记住视频的天数。设为零可取消时间限制.
+Seen history is full. Lower a limit.,记录已满。请调低上限.
+Seen history limit (experimental),观看记录上限（实验功能）
+Larger limits need more app memory.,提高上限需要更多应用内存.

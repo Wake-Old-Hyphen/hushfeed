@@ -103,6 +103,7 @@ public class SettingsStatus {
     public static boolean originalAudioEnabled = false;
     public static boolean pictureInPictureEnabled = false;
     public static boolean resumeVideoAfterScrollEnabled = false;
+    public static boolean videoCoverDelayEnabled = false;
     public static boolean externalBrowserEnabled = false;
     public static boolean alwaysShowPublishDateEnabled = false;
     public static boolean systemFontEnabled = false;
@@ -196,6 +197,7 @@ public class SettingsStatus {
     public static boolean hideInboxStoriesEnabled = false;
     public static boolean chatDeclutterEnabled = false;
     public static boolean expandActivityListEnabled = false;
+    public static boolean fullActivityTextEnabled = false;
     public static boolean bundleActivityLikesEnabled = false;
     public static boolean splitActivityListEnabled = false;
     public static boolean commentToolsEnabled = false;
@@ -437,6 +439,12 @@ public class SettingsStatus {
         offlineFeedReplayEnabled = true;
     }
 
+    public static boolean feedPrefetchEnabled = false;
+
+    public static void enableFeedPrefetch() {
+        feedPrefetchEnabled = true;
+    }
+
     public static void enableSimSpoof() {
         simSpoofEnabled = true;
     }
@@ -618,6 +626,10 @@ public class SettingsStatus {
         resumeVideoAfterScrollEnabled = true;
     }
 
+    public static void enableVideoCoverDelay() {
+        videoCoverDelayEnabled = true;
+    }
+
     public static void enableExternalBrowser() {
         externalBrowserEnabled = true;
     }
@@ -774,6 +786,10 @@ public class SettingsStatus {
 
     public static void enableExpandActivityList() {
         expandActivityListEnabled = true;
+    }
+
+    public static void enableFullActivityText() {
+        fullActivityTextEnabled = true;
     }
 
     public static void enableBundleActivityLikes() {
@@ -1181,6 +1197,12 @@ public class SettingsStatus {
 
     public static void enableStoryTrayLayout() {
         storyTrayLayoutEnabled = true;
+    }
+
+    public static boolean followingStoryOrderEnabled = false;
+
+    public static void enableFollowingStoryOrder() {
+        followingStoryOrderEnabled = true;
     }
 
     /** Hide inbox items found the story ring's colors and their resolver on this build and hooked both. */

@@ -2378,7 +2378,7 @@ Glass opacity	Şüşənin qeyri-şəffaflığı
 Most see-through	Ən şəffaf
 More see-through	Daha şəffaf
 Frosted	Buzlu
-How much of the video shows through the glass pill on the main feed. Most see-through shows the most and Frosted the least.	Əsas lentdə şüşə kapsulun arxasından videonun nə qədərinin göründüyü. Ən şəffaf ən çoxunu, Buzlu isə ən azını göstərir.
+Choose how much shows through glass sheets and the bottom bar.	Şüşə panellərin və alt panelin şəffaflığını seçin.
 On the main feed, a raised bubble of glass sits behind the tab you're on and slides to the next tab you pick. Works on any bottom bar, with or without Liquid glass look.	Əsas lentdə olduğunuz tabın arxasında qabarıq şüşə qabarcığı durur və seçdiyiniz növbəti taba sürüşür. Maye şüşə görünüşü ilə və ya onsuz, istənilən alt paneldə işləyir.
 Slide across the tabs	Tablar boyunca sürüşdür
 On the main feed, slide a finger along the tabs and the lens follows it. Let go and that tab opens. Taps and long presses work as before. Needs Glass lens on the current tab.	Əsas lentdə barmağınızı tablar boyunca sürüşdürün və linza onu izləyir. Buraxın və həmin tab açılır. Toxunuşlar və uzun basmalar əvvəlki kimi işləyir. Cari tabda şüşə linza açıq olmalıdır.
@@ -2749,7 +2749,9 @@ Pick comments from your comment history to delete.	Şərh tarixçənizdən silin
 Removing all comments in %1$d	Şərhlər silinir: %1$d
 Removing the picked comments in %1$d	Seçilmiş şərhlər silinir: %1$d
 Unfollow accounts that don't follow you back	Sizi izləməyən hesabları izləmədən çıxar
-Checks your followers first and says how many it found, then unfollows them one after another. Accounts that follow you back stay.	Əvvəlcə izləyicilərinizi yoxlayır və neçəsini tapdığını deyir, sonra onları bir-bir izləmədən çıxarır. Sizi izləyən hesablar qalır.
+Check who doesn't follow you back, then pick who to unfollow.	Sizi kimlərin izləmədiyini yoxlayın, sonra kimi izləmədən çıxaracağınızı seçin.
+Pick who to unfollow	İzləmədən çıxaracağınız hesabları seçin
+Unfollow (%1$d)	İzləmədən çıxar (%1$d)
 Checking who you follow: %1$d	İzlədikləriniz yoxlanılır: %1$d
 Checking your followers: %1$d	İzləyiciləriniz yoxlanılır: %1$d
 Everyone you follow follows you back	İzlədiyiniz hər kəs sizi izləyir
@@ -3273,10 +3275,10 @@ Promo words	Reklam sözləri
 Separate words or phrases with commas, like casino, promo code. Capital letters don't matter, and "a" & "b" or "a" !& "b" work as they do for Blocked caption words.	Sözləri və ya ifadələri vergüllə ayırın, məsələn casino, promo code. Böyük hərflərin fərqi yoxdur, "a" & "b" və ya "a" !& "b" isə Bloklanmış başlıq sözlərindəki kimi işləyir.
 Skipped a promo line	Reklam sətri keçildi
 Country and date text size	Ölkə və tarix mətn ölçüsü
-Use 0 to match the post date's size, or %1$d to %2$d. Sizes only the line under the caption and keeps Android's font scaling.	Paylaşım tarixinin ölçüsünə uyğunlaşdırmaq üçün 0, ya da %1$d ilə %2$d arası istifadə edin. Yalnız başlığın altındakı sətrin ölçüsünü dəyişir və Android-in şrift miqyasını saxlayır.
+Use 0 for the usual size or %1$d to %2$d for the country and date, beside the name or under the caption.	Adi ölçü üçün 0 seçin. Adın yanında və ya açıqlamanın altında ölkə və tarix üçün %1$d ilə %2$d arasında dəyər seçə bilərsiniz.
 Post date's size	Paylaşım tarixinin ölçüsü
 Country and date opacity	Ölkə və tarixin qeyri-şəffaflığı
-How solid the line under the caption is drawn, from 10 to 100. Lower lets more of the video show through.	Başlığın altındakı sətrin nə qədər tutqun çəkildiyi, 10-dan 100-ə qədər. Aşağı dəyər videonun daha çox görünməsinə imkan verir.
+Choose 10 to 100 for the country and date. Lower values let more of the video show through.	Ölkə və tarix üçün 10 ilə 100 arasında dəyər seçin. Dəyər azaldıqca video daha aydın görünür.
 Shadow under the country and date	Ölkə və tarixin altında kölgə
 Draws a dark shadow under the line's letters so it stays readable on bright videos.	Sətrin hərflərinin altına tünd kölgə çəkir ki, parlaq videolarda oxunaqlı qalsın.
 Tap brings the controls back	Toxunuş idarəetmələri geri qaytarır
@@ -3430,7 +3432,7 @@ Blur the video behind Hushfeed's notices so they look like frosted glass. Needs 
 # context: Settings toggle title: draws TikTok's comment, share and long-press sheets, the profile's side menu and Hushfeed's dialogs as see-through frosted glass
 Glass sheets and menus	Şüşə panellər və menyular
 # context: Settings toggle summary for Glass sheets and menus; Glass opacity and Pill corners are the names of two rows just above it, LIVE stays as written
-Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.	Şərh panelini, paylaşma panelini, videoya uzun basanda açılan menyunu, profilin yan menyusunu və Hushfeed-in öz pəncərələrini öz rənglərində, nazik açıq kənarla şüşə kimi göstərir. Android 12 və sonrakı versiyalarda arxalarında qalan bulanıqlaşır. Şüşənin qeyri-şəffaflığı və Kapsulun küncləri onların nə qədər sıx və nə qədər yumru olduğunu təyin edir. LIVE otağının öz panelləri olduğu kimi qalır.
+Use glass for sheets, long-press menus, message alerts and block warnings. Android 12 and up can blur the background. LIVE panels stay as they are.	Panellər, basılı saxlayanda açılan menyular, mesaj bildirişləri və bloklama xəbərdarlıqları üçün şüşə görünüşündən istifadə edin. Android 12 və daha yeni versiyalarda fon bulanıqlaşdırıla bilər. LIVE panelləri olduğu kimi qalır.
 # context: Settings toggle title under Show follow status: edit counts and pictures of someone else's profile, shown only on this phone
 Local edits on other profiles	Digər profillərdə yerli düzəlişlər
 # context: Settings toggle summary for Local edits on other profiles; Edit on this phone and Use TikTok's are button labels and must match their own rows
@@ -4319,3 +4321,110 @@ Separate download buttons	Ayrı endirmə düymələri
 Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.	Paylaş menyusunda Endir düyməsini bu video üçün iki seçimlə əvəz edin. Su nişanı ayarınız dəyişmir.
 Download with watermark	Su nişanı ilə endir
 Download without watermark	Su nişanı olmadan endir
+Create a streak card	Seriya kartı yarat
+Make a video for your gallery. You can also hold More in a private chat to open the editor.	Qalereya üçün video yarat. Redaktoru açmaq üçün şəxsi söhbətdə Daha çox düyməsini də basıb saxlaya bilərsən.
+Streak days	Seriya günləri
+Days as friends	Dostluq günləri
+Messages	Mesajlar
+Your handle	İstifadəçi adın
+Friend's handle	Dostunun istifadəçi adı
+Streak Pet	Seriya heyvanı
+Replay	Yenidən oynat
+Use the video from your gallery to add it to your Story. Only streak days are required.	Qalereyadakı videonu hekayənə əlavə et. Yalnız seriya günlərini qeyd etmək lazımdır.
+Your photo	Şəklin
+Friend's photo	Dostunun şəkli
+Block stickers from comments	Şərhlərdən stikerləri blokla
+Press and hold a comment to block its sticker. Other comments by that person stay.	Stikeri bloklamaq üçün şərhə basıb saxlayın. Həmin şəxsin digər şərhləri görünəcək.
+Blocked sticker IDs	Bloklanmış stikerlərin ID-ləri
+Remove an ID to unblock a sticker. Separate IDs with commas.	Stikeri blokdan çıxarmaq üçün ID-ni silin. ID-ləri vergüllə ayırın.
+Hide the Trending stickers tab	Populyar stikerlər bölməsini gizlət
+Remove Trending from the sticker panel in comments and chats.	Şərhlərdə və söhbətlərdə stiker panelindən Populyar bölməsini çıxarın.
+Hide comments with trending stickers	Populyar stikerli şərhləri gizlət
+Hide comments and replies with stickers TikTok marks as trending or loads in Trending. Your own stay.	TikTok-un populyar kimi işarələdiyi və ya Populyar bölməsinə yüklədiyi stikerləri olan şərhləri və cavabları gizlədin. Sizinkilər görünəcək.
+Block this sticker	Bu stikeri blokla
+Sticker blocked	Stiker bloklandı
+Sticker unblocked	Stiker blokdan çıxarıldı
+Replies per tap	Hər toxunuşda cavab sayı
+TikTok may show fewer replies.	TikTok daha az cavab göstərə bilər.
+Newest stories first in Following	İzlənilənlərdə ən yeni hekayələr əvvəl
+Sort the circles by each account's latest story. Your circle and LIVEs stay in place.	Dairələri hər hesabın son hekayəsinə görə sırala. Öz dairəniz və CANLI yayımlar yerində qalır.
+Classic comment emoji	Şərhlərdə klassik emojilər
+Hold the emoji button while writing a comment to pick a face. Codes like [proud] show as emoji on your phone. Other people may see the code.	Şərh yazarkən üz seçmək üçün emoji düyməsini basıb saxlayın. [proud] kimi kodlar telefonunuzda emoji kimi görünür. Başqaları kodu görə bilər.
+That emoji won't fit in this comment	Bu emoji şərhə sığmır
+Landscape	Üfüqi rejim
+Full screen button on vertical videos	Şaquli videolarda tam ekran düyməsi
+Open a vertical video in landscape. On For You, swipe up for wide videos.	Şaquli videonu üfüqi rejimdə açın. «Sənin üçün» bölməsində geniş videolar üçün yuxarı sürüşdürün.
+Clear display in landscape	Üfüqi rejimdə təmiz ekran
+Hide controls right away. Tap the video and use the three-dot menu to turn this off.	İdarəetmə düymələrini dərhal gizlədin. Söndürmək üçün videoya toxunun və üç nöqtəli menyudan istifadə edin.
+Choose a collection in landscape	Üfüqi rejimdə kolleksiya seçimi
+Pick a collection when you add a video to Favorites.	Videonu Sevimlilərə əlavə edəndə kolleksiya seçin.
+Black landscape menu	Üfüqi rejimdə qara menyu
+Give the three-dot menu a solid black background.	Üç nöqtəli menyunun fonunu tam qara edin.
+Exit clear display	Təmiz ekrandan çıx
+Hide the creator's name	Müəllifin adını gizlət
+Hide the name or @username above the caption. The date stays visible.	Açıqlamanın üstündəki adı və ya @username adını gizlədin. Tarix görünür.
+Show shared posts separately	Paylaşılan postları ayrı göstər
+Reopen a private chat to see each shared post on its own, so you can tell which one a reply goes with.	Hər paylaşımı ayrıca görmək və cavabın hansı paylaşım üçün yazıldığını bilmək üçün şəxsi söhbəti yenidən açın.
+Translate LIVE chat	LIVE söhbətini tərcümə et
+Manual only	Yalnız əl ilə
+Reopen the LIVE to apply. Automatic uses TikTok's translator for new comments in supported languages. You can still translate individual comments.	Tətbiq etmək üçün LIVE yayımını yenidən açın. Avtomatik rejimdə TikTok yeni şərhləri dəstəklənən dillərdə tərcümə edir. Ayrı-ayrı şərhləri yenə də tərcümə edə bilərsiniz.
+Keep the original frame rate on upload	Yükləmə zamanı ilkin kadr tezliyini saxla
+Keep up to 120 fps on supported phones. TikTok may still lower it after upload.	Uyğun telefonlarda saniyədə 120 kadradək saxla. TikTok yükləmədən sonra kadr tezliyini azalda bilər.
+Profile text size	Profil mətninin ölçüsü
+Use 0 for the usual size, or %1$d to %2$d for bios, counts and details under the @username.	Adi ölçü üçün 0, bio, saylar və @username altındakı məlumatlar üçün %1$d ilə %2$d arasında dəyər seçin.
+Hide profile counts or tabs	Profildəki sayları və ya bölmələri gizlət
+Hide just the number to keep the list available. Hiding a tab removes its number too.	Siyahını aça bilmək üçün yalnız sayı gizlədin. Bölməni gizlədəndə sayı da gizlənir.
+Follower count	İzləyicilərin sayı
+Following count	İzlənilənlərin sayı
+Followers tab	İzləyicilər bölməsi
+Following tab	İzlənilənlər bölməsi
+Show the country under the @username. If TikTok only gives a posting location, you'll see that instead. You can also check in the share sheet.	Ölkəni @username altında göstər. TikTok yalnız paylaşım yerini bildirirsə, onun əvəzinə həmin yeri görəcəksiniz. Paylaşım menyusundan da yoxlaya bilərsiniz.
+Hide the floating Inbox count	Gələnlərdə üzən sayğacı gizlət
+Hide the bubble above Inbox and keep the count on the tab.	Gələnlərin üstündəki qabarcığı gizlət, sayğac isə vərəqdə qalsın.
+Show full Activity text	Fəaliyyətdə tam mətni göstər
+Read long notifications in Activity without opening them.	Fəaliyyətdə uzun bildirişləri açmadan oxu.
+Move video buttons to the bottom	Video düymələrini aşağı köçür
+Put Like, Comments, Save and Share below the caption on the main feed.	Əsas lentdə Bəyən, Şərhlər, Yadda saxla və Paylaş düymələrini təsvirin altında göstər.
+Delay video covers	Video üzlüklərini gec göstər
+Stop cover images from flashing as you swipe. They still appear if a video takes a while to load.	Sürüşdürərkən üzlük şəkilləri yanıb-sönməsin. Video gec yüklənərsə, üzlük yenə görünəcək.
+Saved collections	Saxlanmış kolleksiyalar
+Saved collections on the app icon	Tətbiq ikonunda saxlanmış kolleksiyalar
+Replace Start recording with Saved collections. Hold TikTok's icon and tap the shortcut to open all your collections. Hidden shortcuts stay hidden.	Çəkilişə başla əvəzinə saxlanmış kolleksiyaları göstər. Bütün kolleksiyalarını açmaq üçün TikTok ikonunu basıb saxla və qısayola toxun. Gizli qısayollar gizli qalır.
+Open all collections directly	Bütün kolleksiyaları birbaşa aç
+Hold Favorites to open the full list without tapping More.	Daha çox düyməsinə toxunmadan tam siyahını açmaq üçün Seçilmişlər düyməsini basıb saxla.
+Quick collection count	Sürətli siyahıdakı kolleksiyaların sayı
+How many collections to show before More.	Daha çox düyməsindən əvvəl göstərilən kolleksiyaların sayı.
+Collection order	Kolleksiyaların sırası
+Separate names with | to show them first in both lists. Other collections keep their order.	Hər iki siyahıda əvvəlcə göstəriləcək adları | işarəsi ilə ayır. Digər kolleksiyaların sırası dəyişmir.
+Hide Create new collection	Yeni kolleksiya yarat düyməsini gizlət
+Remove the create button from the full list.	Tam siyahıdan yaratma düyməsini sil.
+Glass feed tabs	Şüşə lent nişanları
+Show glass behind Following, For You and the other tabs at the top of the feed.	Lentin yuxarısında İzlənilənlər, Sizin üçün və digər nişanların fonunu şüşə kimi göstər.
+Choose streak friends	Seriya üçün dost seç
+Pick from your message contacts, recent chats first.	Mesaj kontaktlarından seç. Son söhbətlər əvvəl göstərilir.
+Saved sticker	Yadda saxlanmış stiker
+Choose a saved sticker for your streaks.	Seriyalar üçün yadda saxlanmış stiker seç.
+Your sticker replaces the message while sparks are off.	Qığılcımlar söndürüldükdə stiker mesajı əvəz edir.
+Use message instead	Əvəzində mesajdan istifadə et
+Open your Inbox first	Əvvəlcə gələnlər qutusunu aç
+Couldn't load the list. Try again.	Siyahı yüklənmədi. Yenidən cəhd et.
+Sticker %1$d	Stiker %1$d
+Chat is off while you watch unseen.	Gizli izləyərkən söhbət bağlıdır.
+Following: %1$d reported, %2$d scanned.	İzlədiklərin: göstərilən %1$d, yoxlanılan %2$d.
+Following scanned: %1$d	Yoxlanılan izlədiklərin: %1$d
+Followers: %1$d on your profile, %2$d scanned. %3$d missing.	İzləyicilər: profilində %1$d, yoxlanılan %2$d. %3$d nəfər siyahıda yoxdur.
+No one to unfollow in the scanned list.	Yoxlanılan siyahıda izləmədən çıxarılacaq hesab yoxdur.
+Show inactive or restricted accounts (%1$d)	Qeyri-aktiv və ya məhdudlaşdırılmış hesabları göstər (%1$d)
+Inactive or restricted (%1$s)	Qeyri-aktiv və ya məhdudlaşdırılıb (%1$s)
+Allow hardware decoding at startup	Başlanğıcda aparatla dekodlaşdırmaya icazə ver
+Lets TikTok use your phone's video decoder from the first video. It can still switch to software when needed.	TikTok ilk videodan etibarən telefonun video dekoderindən istifadə edə bilər. Lazım gəldikdə proqramla dekodlaşdırmaya keçə bilər.
+Disable QUIC	QUIC-i söndür
+Asks TikTok to use TCP. Works with or without a proxy.	TikTok-dan TCP istifadə etməsini istəyir. Proksi ilə də, proksisiz də işləyir.
+Feed videos to preload	Lentdə əvvəlcədən yüklənəcək videolar
+Choose how many upcoming videos to preload (1 to 20). Use 0 for TikTok's default. Higher counts use more data. Restart TikTok to apply this.	Növbəti videolardan neçəsinin əvvəlcədən yüklənəcəyini seçin (1 ilə 20 arasında). TikTok ayarını saxlamaq üçün 0 daxil edin. Say artdıqca daha çox internet trafiki sərf olunur. Dəyişikliyi tətbiq etmək üçün TikTok-u yenidən başladın.
+All accounts share a limit of %1$s videos. A lower limit removes older videos from this account. You can undo right away.	Bütün hesablar birlikdə %1$s video saxlaya bilər. Həddi azaltsanız, bu hesabdan köhnə videolar silinəcək. Bunu dərhal geri ala bilərsiniz.
+Couldn't change the seen history limit. Try again.	Baxış tarixçəsinin həddini dəyişmək olmadı. Yenidən cəhd edin.
+Days to remember a video. Zero removes the age limit.	Videonun yadda saxlandığı günlərin sayı. Sıfır vaxt məhdudiyyətini aradan qaldırır.
+Seen history is full. Lower a limit.	Tarixçə doludur. Həddi azalt.
+Seen history limit (experimental)	Baxış tarixçəsinin həddi (sınaq)
+Larger limits need more app memory.	Daha yüksək hədlər üçün tətbiqə daha çox yaddaş lazımdır.
