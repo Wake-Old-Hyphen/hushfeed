@@ -4249,7 +4249,7 @@ TikTok's own sticker sets stop showing in the sticker panel in comments and chat
 # context: Inbox page: switch that hides the full-page prompt to post your own story that TikTok can add after the last story in the full-screen story viewer (#449). Not the Create circle in the tray; follow the existing 'Hide the Create circle in story rows' wording for Create
 Hide the Create a story page	إخفاء صفحة «إنشاء قصة»
 # context: Inbox page: note under 'Hide the Create a story page' (#449). The last sentence matches the existing 'Restart TikTok to apply this' entry
-The page asking you to post a story that TikTok can add after the last story when you swipe through them full screen. Restart TikTok to apply this.	الصفحة التي تطلب منك نشر قصة، والتي قد يضيفها TikTok بعد آخر قصة عندما تتصفح القصص بملء الشاشة. أعد تشغيل TikTok لتطبيق هذا.
+Hide prompts to post a story or add close friends after the last story. Restart TikTok to apply this.	أخفِ اقتراح نشر قصة أو إضافة أصدقاء مقربين بعد آخر قصة. أعد تشغيل TikTok لتطبيق التغيير.
 # context: Feed screen page, Gestures section: one switch that shows a short are-you-sure sheet before Not interested, an unfollow or a block goes through (#639). Not interested follows the existing 'Not interested in this video' wording; Block follows 'Block this creator'
 Ask before Not interested, Unfollow and Block	السؤال قبل «غير مهتم» وإلغاء المتابعة والحظر
 # context: Feed screen page: note under 'Ask before Not interested, Unfollow and Block' (#639). Cancel is the sheet's existing 'Cancel' button; Following is TikTok's own label on the follow button for an account you follow
@@ -4590,3 +4590,19 @@ Collections in the corner	المجموعات في الزاوية
 Show collections in the bottom right when you swipe left.	عرض المجموعات أسفل اليمين عند السحب لليسار.
 Keep counts on my comments	إبقاء الأعداد على تعليقاتي
 Show likes on your own comments and replies.	عرض عدد الإعجابات على تعليقاتك وردودك.
+Keep music playing alongside TikTok	متابعة تشغيل الموسيقى مع TikTok
+Let other apps keep playing even when a video has sound. This takes priority over waiting for a video to start.	اسمح للتطبيقات الأخرى بمواصلة التشغيل حتى مع صوت الفيديو. لهذا الخيار أولوية على انتظار بدء الفيديو.
+Hide Join this hashtag	إخفاء زر المشاركة في الهاشتاج
+Hide the button for posting a video on hashtag pages.	إخفاء زر نشر فيديو في صفحات الهاشتاج.
+Long-press menu actions	إجراءات قائمة الضغط المطوّل
+Actions on Share	إجراءات المشاركة
+Check actions to hide them. Use the arrows to change their order.	حدّد الإجراءات لإخفائها. استخدم الأسهم لتغيير ترتيبها.
+Open the long-press menu at full height	فتح قائمة الضغط المطوّل بارتفاع الشاشة
+Open Share at full height	فتح المشاركة بارتفاع الشاشة
+Long-press actions in view	الإجراءات الظاهرة عند الضغط المطوّل
+Share actions in view	إجراءات المشاركة الظاهرة
+Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.	اختر عدد الإجراءات التي تظهر أولاً. يحافظ الصفر على ترتيب TikTok. للارتفاع الكامل الأولوية.
+Separate download buttons	زرا تنزيل منفصلان
+Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.	استبدل زر التنزيل في قائمة المشاركة بخيارين لهذا الفيديو. يبقى إعداد العلامة المائية كما هو.
+Download with watermark	تنزيل بعلامة مائية
+Download without watermark	تنزيل بلا علامة مائية

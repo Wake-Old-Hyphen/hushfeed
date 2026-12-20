@@ -3962,7 +3962,7 @@ TikTok's own sticker sets stop showing in the sticker panel in comments and chat
 # context: Inbox page: switch that hides the full-page prompt to post your own story that TikTok can add after the last story in the full-screen story viewer (#449). Not the Create circle in the tray; follow the existing 'Hide the Create circle in story rows' wording for Create
 Hide the Create a story page	Hikaye oluştur sayfasını gizle
 # context: Inbox page: note under 'Hide the Create a story page' (#449). The last sentence matches the existing 'Restart TikTok to apply this' entry
-The page asking you to post a story that TikTok can add after the last story when you swipe through them full screen. Restart TikTok to apply this.	Hikayeleri tam ekranda kaydırırken TikTok'un son hikayeden sonra ekleyebildiği, senden hikaye paylaşmanı isteyen sayfa. Bunu uygulamak için TikTok'u yeniden başlat.
+Hide prompts to post a story or add close friends after the last story. Restart TikTok to apply this.	Son hikâyeden sonra hikâye paylaşma veya yakın arkadaş ekleme önerilerini gizle. Değişikliği uygulamak için TikTok'u yeniden başlat.
 # context: Feed screen page, Gestures section: one switch that shows a short are-you-sure sheet before Not interested, an unfollow or a block goes through (#639). Not interested follows the existing 'Not interested in this video' wording; Block follows 'Block this creator'
 Ask before Not interested, Unfollow and Block	İlgilenmiyorum, takibi bırakma ve engellemeden önce sor
 # context: Feed screen page: note under 'Ask before Not interested, Unfollow and Block' (#639). Cancel is the sheet's existing 'Cancel' button; Following is TikTok's own label on the follow button for an account you follow
@@ -4303,3 +4303,19 @@ Collections in the corner	Köşede koleksiyonlar
 Show collections in the bottom right when you swipe left.	Sola kaydırınca koleksiyonları sağ altta göster.
 Keep counts on my comments	Yorumlarımdaki sayıları göster
 Show likes on your own comments and replies.	Kendi yorum ve yanıtlarındaki beğenileri göster.
+Keep music playing alongside TikTok	TikTok ile birlikte müzik çalmaya devam et
+Let other apps keep playing even when a video has sound. This takes priority over waiting for a video to start.	Video sesli olsa bile diğer uygulamalar çalmaya devam eder. Bu seçenek videonun başlamasını beklemeye göre önceliklidir.
+Hide Join this hashtag	Bu etikete katıl düğmesini gizle
+Hide the button for posting a video on hashtag pages.	Etiket sayfalarındaki video paylaşma düğmesini gizle.
+Long-press menu actions	Uzun basma menüsü eylemleri
+Actions on Share	Paylaş menüsü eylemleri
+Check actions to hide them. Use the arrows to change their order.	Gizlemek istediğin eylemleri işaretle. Sırasını oklarla değiştir.
+Open the long-press menu at full height	Uzun basma menüsünü tam yükseklikte aç
+Open Share at full height	Paylaş menüsünü tam yükseklikte aç
+Long-press actions in view	Uzun basınca görünen eylemler
+Share actions in view	Paylaş menüsünde görünen eylemler
+Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.	İlk başta kaç eylem görüneceğini seç. Sıfır, TikTok düzenini korur. Tam yükseklik önceliklidir.
+Separate download buttons	Ayrı indirme düğmeleri
+Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.	Paylaş menüsündeki İndir düğmesi yerine bu video için iki seçenek göster. Filigran ayarın değişmez.
+Download with watermark	Filigranla indir
+Download without watermark	Filigransız indir

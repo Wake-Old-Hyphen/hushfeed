@@ -24,6 +24,7 @@
       "download_video_quality",
       "download_video_codec",
       "download_ask_quality",
+      "download_watermark_buttons",
       "download_original_photos",
       "keep_photos_as_sent",
       "download_photos_as_video",
@@ -589,7 +590,8 @@
       "discover_search_bar_only"
     ],
     "Hide sound page buttons": [
-      "hide_sound_page_buttons"
+      "hide_sound_page_buttons",
+      "hide_hashtag_button"
     ],
     "Hide suggested accounts": [
       "hide_inbox_suggested_accounts",
@@ -806,6 +808,7 @@
       "feed_mute_button",
       "feed_mute_button_position",
       "focus_waits_for_video",
+      "mix_audio",
       "video_button_size",
       "video_buttons_over_rail"
     ],
@@ -962,6 +965,12 @@
       "hide_share_channels",
       "keep_share_repost",
       "hide_share_actions",
+      "share_action_layout",
+      "long_press_action_layout",
+      "share_full_height",
+      "long_press_full_height",
+      "share_visible_actions",
+      "long_press_visible_actions",
       "hide_share_not_interested",
       "share_block_author",
       "hide_share_contacts",
@@ -2381,6 +2390,12 @@
       "type": "string",
       "default": "auto"
     },
+    "download_watermark_buttons": {
+      "field": "DOWNLOAD_WATERMARK_BUTTONS",
+      "key": "download_watermark_buttons",
+      "type": "boolean",
+      "default": false
+    },
     "download_watermark_fallback": {
       "field": "DOWNLOAD_WATERMARK_FALLBACK",
       "key": "download_watermark_fallback",
@@ -3248,6 +3263,12 @@
     "hide_grid_view_count": {
       "field": "HIDE_GRID_VIEW_COUNT",
       "key": "hide_grid_view_count",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_hashtag_button": {
+      "field": "HIDE_HASHTAG_BUTTON",
+      "key": "hide_hashtag_button",
       "type": "boolean",
       "default": false
     },
@@ -4557,9 +4578,21 @@
       "type": "string",
       "default": "default"
     },
+    "long_press_action_layout": {
+      "field": "LONG_PRESS_ACTION_LAYOUT",
+      "key": "long_press_action_layout",
+      "type": "string",
+      "default": ""
+    },
     "long_press_compact_menu": {
       "field": "LONG_PRESS_COMPACT_MENU",
       "key": "long_press_compact_menu",
+      "type": "boolean",
+      "default": false
+    },
+    "long_press_full_height": {
+      "field": "LONG_PRESS_FULL_HEIGHT",
+      "key": "long_press_full_height",
       "type": "boolean",
       "default": false
     },
@@ -4580,6 +4613,14 @@
       "key": "long_press_sides_only",
       "type": "boolean",
       "default": false
+    },
+    "long_press_visible_actions": {
+      "field": "LONG_PRESS_VISIBLE_ACTIONS",
+      "key": "long_press_visible_actions",
+      "type": "integer",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 12
     },
     "lynx_text_pick": {
       "field": "LYNX_TEXT_PICK",
@@ -4676,6 +4717,12 @@
       "default": 0,
       "minimum": 0,
       "maximum": 86400
+    },
+    "mix_audio": {
+      "field": "MIX_AUDIO",
+      "key": "mix_audio",
+      "type": "boolean",
+      "default": false
     },
     "morphe_capture_java_crashes": {
       "field": "CAPTURE_JAVA_CRASHES",
@@ -5585,6 +5632,12 @@
       "type": "string",
       "default": "tiktok"
     },
+    "share_action_layout": {
+      "field": "SHARE_ACTION_LAYOUT",
+      "key": "share_action_layout",
+      "type": "string",
+      "default": ""
+    },
     "share_added_apps": {
       "field": "SHARE_ADDED_APPS",
       "key": "share_added_apps",
@@ -5606,6 +5659,12 @@
     "share_block_author": {
       "field": "SHARE_BLOCK_AUTHOR",
       "key": "share_block_author",
+      "type": "boolean",
+      "default": false
+    },
+    "share_full_height": {
+      "field": "SHARE_FULL_HEIGHT",
+      "key": "share_full_height",
       "type": "boolean",
       "default": false
     },
@@ -5632,6 +5691,14 @@
       "key": "share_tap_copies_link",
       "type": "boolean",
       "default": false
+    },
+    "share_visible_actions": {
+      "field": "SHARE_VISIBLE_ACTIONS",
+      "key": "share_visible_actions",
+      "type": "integer",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 12
     },
     "shared_video_alone": {
       "field": "SHARED_VIDEO_ALONE",

@@ -43,6 +43,19 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* In Inbox, `Hide the Create a story page` now hides the Add close friends prompt too. Restart TikTok after changing it.
+* Updating the TikTok target keeps older build notes intact. If a name still needs checking, its version label stays put.
+* Turn on Separate download buttons in Downloads to choose a video with or without the watermark each time you open Share.
+* Turning off Remove watermark now keeps TikTok’s watermarked copy when you save photos or videos, even with a video quality selected.
+* Turn on Also filter it to keep your choices from TikTok’s Not interested sheet. Tap Submit to add the selected creator, song or hashtags to your local filters.
+* One press on Share also copies the link on stories and highlights. Press again right away to open the sheet. If the copy fails, the sheet opens on the first press.
+* On a photo with music, choosing Save video keeps the song even with Download original photos on. Save photo still gives you the image.
+* Live Photos in stories save their motion as MP4s. Regular photos in the same story stay photos.
+* At the same resolution, Highest prefers the higher frame rate for playback and downloads. The quality picker distinguishes 1080p60 from 1080p30.
+* In Share sheet settings, rearrange or hide actions separately for Share and the long-press menu. Set an opening size for each or open it at full height.
+* Hide Join this hashtag separately from Jam Sound and Use sound. The sound page switch now handles buttons without an accessibility label.
+* Turn on Keep music playing alongside TikTok under Playback to hear your music even while a video has sound.
+* The speed menu shows your saved playback speed after a swipe or restart.
 * The block icon on short comments keeps the same shade as the time beside it.
 * Hide like counts on comments takes effect before the first frame. Turn on Keep counts on my comments to see likes on your own comments and replies.
 * Long like counts on stories now fit under the heart, including when Show exact counts is on.

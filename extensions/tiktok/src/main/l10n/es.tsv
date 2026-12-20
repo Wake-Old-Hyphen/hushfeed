@@ -3962,7 +3962,7 @@ TikTok's own sticker sets stop showing in the sticker panel in comments and chat
 # context: Inbox page: switch that hides the full-page prompt to post your own story that TikTok can add after the last story in the full-screen story viewer (#449). Not the Create circle in the tray; follow the existing 'Hide the Create circle in story rows' wording for Create
 Hide the Create a story page	Ocultar la página Crear una historia
 # context: Inbox page: note under 'Hide the Create a story page' (#449). The last sentence matches the existing 'Restart TikTok to apply this' entry
-The page asking you to post a story that TikTok can add after the last story when you swipe through them full screen. Restart TikTok to apply this.	La página que te pide publicar una historia y que TikTok puede añadir después de la última cuando pasas las historias a pantalla completa. Reinicia TikTok para que se aplique.
+Hide prompts to post a story or add close friends after the last story. Restart TikTok to apply this.	Oculta las invitaciones a publicar una historia o añadir amigos cercanos después de la última historia. Reinicia TikTok para aplicar el cambio.
 # context: Feed screen page, Gestures section: one switch that shows a short are-you-sure sheet before Not interested, an unfollow or a block goes through (#639). Not interested follows the existing 'Not interested in this video' wording; Block follows 'Block this creator'
 Ask before Not interested, Unfollow and Block	Preguntar antes de No me interesa, dejar de seguir y bloquear
 # context: Feed screen page: note under 'Ask before Not interested, Unfollow and Block' (#639). Cancel is the sheet's existing 'Cancel' button; Following is TikTok's own label on the follow button for an account you follow
@@ -4303,3 +4303,19 @@ Collections in the corner	Colecciones en la esquina
 Show collections in the bottom right when you swipe left.	Muestra las colecciones abajo a la derecha al deslizar a la izquierda.
 Keep counts on my comments	Conservar las cifras en mis comentarios
 Show likes on your own comments and replies.	Muestra los Me gusta de tus propios comentarios y respuestas.
+Keep music playing alongside TikTok	Seguir escuchando música con TikTok
+Let other apps keep playing even when a video has sound. This takes priority over waiting for a video to start.	Deja que otras apps sigan sonando aunque el vídeo tenga sonido. Tiene prioridad sobre la opción de esperar a que empiece un vídeo.
+Hide Join this hashtag	Ocultar Unirse a este hashtag
+Hide the button for posting a video on hashtag pages.	Oculta el botón para publicar un vídeo en las páginas de hashtags.
+Long-press menu actions	Acciones al mantener pulsado
+Actions on Share	Acciones al compartir
+Check actions to hide them. Use the arrows to change their order.	Marca las acciones que quieras ocultar. Usa las flechas para cambiar su orden.
+Open the long-press menu at full height	Abrir el menú de pulsación larga a altura completa
+Open Share at full height	Abrir Compartir a altura completa
+Long-press actions in view	Acciones visibles al mantener pulsado
+Share actions in view	Acciones visibles al compartir
+Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.	Elige cuántas acciones se ven al principio. Cero mantiene el diseño de TikTok. La altura completa tiene prioridad.
+Separate download buttons	Botones de descarga separados
+Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.	Sustituye Descargar en el menú Compartir por dos opciones para este video. Tu ajuste de marca de agua no cambia.
+Download with watermark	Descargar con marca de agua
+Download without watermark	Descargar sin marca de agua

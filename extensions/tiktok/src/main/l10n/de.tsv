@@ -3965,7 +3965,7 @@ TikTok's own sticker sets stop showing in the sticker panel in comments and chat
 # context: Inbox page: switch that hides the full-page prompt to post your own story that TikTok can add after the last story in the full-screen story viewer (#449). Not the Create circle in the tray; follow the existing 'Hide the Create circle in story rows' wording for Create
 Hide the Create a story page	Seite „Story erstellen“ ausblenden
 # context: Inbox page: note under 'Hide the Create a story page' (#449). The last sentence matches the existing 'Restart TikTok to apply this' entry
-The page asking you to post a story that TikTok can add after the last story when you swipe through them full screen. Restart TikTok to apply this.	Die Seite, die dich zum Posten einer Story auffordert und die TikTok nach der letzten Story anhängen kann, wenn du die Storys im Vollbild durchwischst. TikTok neu starten, damit das gilt.
+Hide prompts to post a story or add close friends after the last story. Restart TikTok to apply this.	Blendet nach der letzten Story die Aufforderungen aus, eine Story zu posten oder enge Freunde hinzuzufügen. Starte TikTok dafür neu.
 # context: Feed screen page, Gestures section: one switch that shows a short are-you-sure sheet before Not interested, an unfollow or a block goes through (#639). Not interested follows the existing 'Not interested in this video' wording; Block follows 'Block this creator'
 Ask before Not interested, Unfollow and Block	Vor „Kein Interesse“, Entfolgen und Blockieren nachfragen
 # context: Feed screen page: note under 'Ask before Not interested, Unfollow and Block' (#639). Cancel is the sheet's existing 'Cancel' button; Following is TikTok's own label on the follow button for an account you follow
@@ -4306,3 +4306,19 @@ Collections in the corner	Sammlungen in der Ecke
 Show collections in the bottom right when you swipe left.	Zeige beim Wischen nach links die Sammlungen unten rechts an.
 Keep counts on my comments	Anzahl bei meinen Kommentaren zeigen
 Show likes on your own comments and replies.	Zeige die Likes für deine eigenen Kommentare und Antworten.
+Keep music playing alongside TikTok	Musik neben TikTok weiterlaufen lassen
+Let other apps keep playing even when a video has sound. This takes priority over waiting for a video to start.	Andere Apps spielen weiter, auch wenn das Video Ton hat. Das hat Vorrang vor dem Warten auf den Videostart.
+Hide Join this hashtag	Bei diesem Hashtag mitmachen ausblenden
+Hide the button for posting a video on hashtag pages.	Blende die Schaltfläche zum Posten eines Videos auf Hashtag-Seiten aus.
+Long-press menu actions	Aktionen bei langem Drücken
+Actions on Share	Aktionen beim Teilen
+Check actions to hide them. Use the arrows to change their order.	Markiere Aktionen zum Ausblenden. Ändere ihre Reihenfolge mit den Pfeilen.
+Open the long-press menu at full height	Menü bei langem Drücken in voller Höhe öffnen
+Open Share at full height	Teilen in voller Höhe öffnen
+Long-press actions in view	Sichtbare Aktionen bei langem Drücken
+Share actions in view	Sichtbare Aktionen beim Teilen
+Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.	Wähle, wie viele Aktionen zuerst sichtbar sind. Null behält TikToks Layout bei. Volle Höhe hat Vorrang.
+Separate download buttons	Getrennte Download-Schaltflächen
+Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.	Im Teilen-Menü stehen für dieses Video zwei Optionen statt Download. Deine Einstellung für das Wasserzeichen bleibt gleich.
+Download with watermark	Mit Wasserzeichen laden
+Download without watermark	Ohne Wasserzeichen laden

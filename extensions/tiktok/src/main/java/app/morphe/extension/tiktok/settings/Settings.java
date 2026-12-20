@@ -237,6 +237,7 @@ public class Settings extends BaseSettings {
     public static final StringSetting DOWNLOAD_VIDEO_CODEC = new StringSetting("download_video_codec", "auto");
     /** Download lists the video's renditions and saves the one picked, for that save alone. */
     public static final BooleanSetting DOWNLOAD_ASK_QUALITY = new BooleanSetting("download_ask_quality", FALSE);
+    public static final BooleanSetting DOWNLOAD_WATERMARK_BUTTONS = new BooleanSetting("download_watermark_buttons", FALSE);
     public static final BooleanSetting DOWNLOAD_ORIGINAL_PHOTOS = new BooleanSetting("download_original_photos", FALSE);
     /** Saved photos keep TikTok's HEIF or WebP instead of becoming a JPEG (#229). Read on each save. */
     public static final BooleanSetting KEEP_PHOTOS_AS_SENT = new BooleanSetting("keep_photos_as_sent", FALSE);
@@ -827,6 +828,14 @@ public class Settings extends BaseSettings {
     /** TikTok's Not interested action (key dislike) leaves the share sheet's actions row (#580). */
     public static final BooleanSetting HIDE_SHARE_NOT_INTERESTED = new BooleanSetting("hide_share_not_interested", FALSE);
     public static final BooleanSetting SHARE_BLOCK_AUTHOR = new BooleanSetting("share_block_author", FALSE);
+    public static final StringSetting SHARE_ACTION_LAYOUT = new StringSetting("share_action_layout", "");
+    public static final StringSetting LONG_PRESS_ACTION_LAYOUT = new StringSetting("long_press_action_layout", "");
+    public static final BooleanSetting SHARE_FULL_HEIGHT = new BooleanSetting("share_full_height", FALSE);
+    public static final BooleanSetting LONG_PRESS_FULL_HEIGHT = new BooleanSetting("long_press_full_height", FALSE);
+    public static final IntegerSetting SHARE_VISIBLE_ACTIONS =
+            new IntegerSetting("share_visible_actions", 0).withRange(0, 12);
+    public static final IntegerSetting LONG_PRESS_VISIBLE_ACTIONS =
+            new IntegerSetting("long_press_visible_actions", 0).withRange(0, 12);
     public static final BooleanSetting REMOVE_ADS = new BooleanSetting("remove_ads", TRUE, true);
     public static final BooleanSetting HIDE_LIVE = new BooleanSetting("hide_live", FALSE, true);
     public static final BooleanSetting HIDE_SHOP = new BooleanSetting("hide_shop", FALSE, true);
@@ -1679,6 +1688,7 @@ public class Settings extends BaseSettings {
             Setting.parent(HOLD_SAVE_TO_DOWNLOAD));
     /** TikTok's audio focus waits for a video to play, so opening the app or a chat leaves other apps' music alone (#283). */
     public static final BooleanSetting FOCUS_WAITS_FOR_VIDEO = new BooleanSetting("focus_waits_for_video", FALSE);
+    public static final BooleanSetting MIX_AUDIO = new BooleanSetting("mix_audio", FALSE);
     public static final BooleanSetting HIDE_FEED_CAPTION = new BooleanSetting("hide_feed_caption", FALSE);
     /** Native description and creator name, independently of spoken subtitles. Zero keeps TikTok's size. */
     public static final IntegerSetting FEED_DESCRIPTION_TEXT_SIZE =
@@ -2005,6 +2015,8 @@ public class Settings extends BaseSettings {
     /** Jam Sound and Use sound at the bottom of a sound's page (#535). */
     public static final BooleanSetting HIDE_SOUND_PAGE_BUTTONS =
             new BooleanSetting("hide_sound_page_buttons", FALSE);
+    public static final BooleanSetting HIDE_HASHTAG_BUTTON =
+            new BooleanSetting("hide_hashtag_button", FALSE);
     public static final StringSetting BLOCK_AUTHOR_BUTTON_POSITION =
             new StringSetting("block_author_button_position", "");
     public static final StringSetting LOCAL_HIDE_BUTTON_POSITION =
@@ -2033,7 +2045,7 @@ public class Settings extends BaseSettings {
     /** Thoughts circles in the Inbox's stories tray, the note bubbles accounts post (#449). */
     public static final BooleanSetting HIDE_INBOX_THOUGHTS =
             new BooleanSetting("hide_inbox_thoughts", FALSE);
-    /** The "Create a story" page the full-screen story viewer adds after the last story (#449). */
+    /** The upload and close friends prompts after the last full-screen story (#449). */
     public static final BooleanSetting HIDE_STORY_UPLOAD_CARD =
             new BooleanSetting("hide_story_upload_card", FALSE);
     /** What the Inbox and Following stories trays show: stories and LIVEs, stories only or LIVEs only (#449). */
