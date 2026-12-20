@@ -484,6 +484,18 @@
     "default": false,
     "type": "bool",
     "row": "Pick videos to save from profile grids"
+   },
+   {
+    "key": "save_folder_per_creator",
+    "default": false,
+    "type": "bool",
+    "row": "Folder per creator"
+   },
+   {
+    "key": "date_saves_by_post_time",
+    "default": false,
+    "type": "bool",
+    "row": "Date saves by when they were posted"
    }
   ],
   "surface": "downloads",
@@ -2926,6 +2938,12 @@
     "row": "Show poll results before voting"
    },
    {
+    "key": "comment_share_panel",
+    "default": false,
+    "type": "bool",
+    "row": "Hold a comment to share"
+   },
+   {
     "key": "comment_export",
     "default": false,
     "type": "bool",
@@ -2961,6 +2979,13 @@
     "default": false,
     "type": "bool",
     "row": "Hide like counts on comments",
+    "restart": true
+   },
+   {
+    "key": "keep_own_comment_like_count",
+    "default": false,
+    "type": "bool",
+    "row": "Keep counts on my comments",
     "restart": true
    },
    {
@@ -4474,6 +4499,18 @@
     "row": "Double tap"
    },
    {
+    "key": "double_tap_profile",
+    "default": "inherit",
+    "type": "string",
+    "row": "Double tap on profile videos"
+   },
+   {
+    "key": "double_tap_when",
+    "default": "both",
+    "type": "string",
+    "row": "When to use double tap"
+   },
+   {
     "key": "double_tap_split_zones",
     "default": false,
     "type": "bool",
@@ -4592,6 +4629,18 @@
     "default": "{creator}_{date}_{video_id}_{index}",
     "type": "string",
     "row": "Photo filename"
+   },
+   {
+    "key": "save_folder_per_creator",
+    "default": false,
+    "type": "bool",
+    "row": "Folder per creator"
+   },
+   {
+    "key": "date_saves_by_post_time",
+    "default": false,
+    "type": "bool",
+    "row": "Date saves by when they were posted"
    },
    {
     "key": "download_watermark_fallback",
@@ -5574,6 +5623,12 @@
     "type": "bool",
     "row": "Hide LIVE videos",
     "restart": true
+   },
+   {
+    "key": "live_hide_battles",
+    "default": false,
+    "type": "bool",
+    "row": "Hide LIVE battles"
    },
    {
     "key": "hide_live_replays",
@@ -8623,6 +8678,12 @@
     "row": "Pin more chats"
    },
    {
+    "key": "unread_count_edits",
+    "default": false,
+    "type": "bool",
+    "row": "Edit unread count"
+   },
+   {
     "key": "show_message_times",
     "default": false,
     "type": "bool",
@@ -9751,6 +9812,12 @@
     "row": "Hide the right column"
    },
    {
+    "key": "invisible_controls_fade_eye",
+    "default": false,
+    "type": "bool",
+    "row": "Fade out the eye"
+   },
+   {
     "key": "hide_feed_caption",
     "default": false,
     "type": "bool",
@@ -9903,6 +9970,12 @@
     "default": false,
     "type": "bool",
     "row": "See-through bottom bar"
+   },
+   {
+    "key": "hide_quick_share_bar",
+    "default": false,
+    "type": "bool",
+    "row": "Hide the Share with bar"
    }
   ],
   "surface": "feed",
@@ -18219,6 +18292,24 @@
     "default": "default",
     "type": "string",
     "row": "Swipe left"
+   },
+   {
+    "key": "swipe_left_profile",
+    "default": "inherit",
+    "type": "string",
+    "row": "Swipe left on profile videos"
+   },
+   {
+    "key": "swipe_left_when",
+    "default": "both",
+    "type": "string",
+    "row": "When to use swipe left"
+   },
+   {
+    "key": "collection_popup_corner",
+    "default": false,
+    "type": "bool",
+    "row": "Collections in the corner"
    }
   ],
   "surface": "feed",
@@ -18530,6 +18621,71 @@
    }
   ],
   "notes": "Translation only has work to do when the comments on screen are in another language than the target: with a phone in English and an all-English comment list the translator reads the page and ignores it ('loaded.batch ignored items=' lines), which still satisfies the first check's loaded.batch alternative but proves less. translate_into is left blank so TikTok's own target is used. #143: the server sets feed_translation_reverse=1 and/or pure_feed_reverse per account. The first takes See translation off descriptions, captions, photo titles and stickers (every CLATranslatabilityServiceImpl check on 47.1.4) and hides the Language page rows. The second only hides the rows there. Bring back TikTok's translation answers both on the Language page and the first one everywhere (a restart is needed for videos, since TikTok keeps the first answer for the process)."
+ },
+ {
+  "name": "Translate one comment",
+  "category": "Comments",
+  "default": true,
+  "kind": "runtime",
+  "source": [
+   "patches/src/main/kotlin/app/morphe/patches/tiktok/misc/translation/CommentLanguagesPatch.kt",
+   "extensions/tiktok/src/main/java/app/morphe/extension/tiktok/translation/CommentLanguages.java"
+  ],
+  "settings": [
+   {
+    "key": "comment_translation_languages",
+    "default": "",
+    "type": "string",
+    "row": "Comment translation languages"
+   }
+  ],
+  "surface": "comments",
+  "checks": [
+   {
+    "id": "registered",
+    "what": "The patch registers the language list.",
+    "steps": [
+     {
+      "probe": "report",
+      "expect": "registered_switches:[^\\n]*\\bcommentLanguages\\b"
+     }
+    ],
+    "auto": true
+   },
+   {
+    "id": "two-languages",
+    "what": "Review: tap Translate on one comment, then on one reply. Each shows English and Spanish below the original. Fold one language, use Show original and scroll. Other comments stay unchanged.",
+    "steps": [
+     {
+      "set": {
+       "comment_translation_languages": "en, es"
+      }
+     },
+     {
+      "open": "feed"
+     },
+     {
+      "probe": "videoinfo",
+      "expect": "likes=over1000",
+      "retrySwipe": 8,
+      "precondition": true
+     },
+     {
+      "probe": "comments",
+      "expect": "openComments\\([^)]*\\)=true",
+      "waitMs": 2500
+     },
+     {
+      "shot": "language-rows",
+      "review": "Each text comment and reply has Translate. Each tap shows English and Spanish below just that comment. Fold one and use Show original."
+     },
+     {
+      "back": true
+     }
+    ]
+   }
+  ],
+  "notes": "Choose text comments in another language. Only an explicit tap starts a translation."
  },
  {
   "name": "Trust user certificates",

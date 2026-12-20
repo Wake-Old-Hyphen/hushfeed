@@ -796,6 +796,24 @@
           "values": null
         },
         {
+          "key": "save_folder_per_creator",
+          "title": "Default: save folder per creator",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "date_saves_by_post_time",
+          "title": "Default: date saves by post time",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "share_after_save",
           "title": "Default: share after save",
           "description": null,
@@ -2463,6 +2481,15 @@
           "values": null
         },
         {
+          "key": "keep_own_comment_like_count",
+          "title": "Default: keep own comment like count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hide_comment_dislike",
           "title": "Default: hide comment dislike",
           "description": null,
@@ -2717,6 +2744,15 @@
         {
           "key": "share_any_comment",
           "title": "Default: share any comment",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "comment_share_panel",
+          "title": "Default: comment share panel",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -4023,6 +4059,24 @@
           "values": null
         },
         {
+          "key": "double_tap_profile",
+          "title": "Default: double tap profile",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "inherit",
+          "values": null
+        },
+        {
+          "key": "double_tap_when",
+          "title": "Default: double tap when",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "both",
+          "values": null
+        },
+        {
           "key": "double_tap_seek_seconds",
           "title": "Default: double tap seek seconds",
           "description": null,
@@ -4228,6 +4282,24 @@
           "required": false,
           "type": "kotlin.String",
           "default": "{creator}_{date}_{video_id}_{index}",
+          "values": null
+        },
+        {
+          "key": "save_folder_per_creator",
+          "title": "Default: save folder per creator",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "date_saves_by_post_time",
+          "title": "Default: date saves by post time",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         },
         {
@@ -5092,6 +5164,15 @@
         {
           "key": "live_feed_filter",
           "title": "Default: live feed filter",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "live_hide_battles",
+          "title": "Default: live hide battles",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -7202,6 +7283,15 @@
           "values": null
         },
         {
+          "key": "unread_count_edits",
+          "title": "Default: unread count edits",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "show_message_times",
           "title": "Default: show message times",
           "description": null,
@@ -7954,6 +8044,15 @@
           "values": null
         },
         {
+          "key": "hide_quick_share_bar",
+          "title": "Default: hide quick share bar",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hide_detail_comment_bar",
           "title": "Default: hide detail comment bar",
           "description": null,
@@ -8019,6 +8118,15 @@
         {
           "key": "invisible_controls_on",
           "title": "Default: invisible controls on",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "invisible_controls_fade_eye",
+          "title": "Default: invisible controls fade eye",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -14345,6 +14453,33 @@
           "type": "kotlin.String",
           "default": "default",
           "values": null
+        },
+        {
+          "key": "swipe_left_profile",
+          "title": "Default: swipe left profile",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "inherit",
+          "values": null
+        },
+        {
+          "key": "swipe_left_when",
+          "title": "Default: swipe left when",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "both",
+          "values": null
+        },
+        {
+          "key": "collection_popup_corner",
+          "title": "Default: collection popup corner",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
         }
       ]
     },
@@ -14456,6 +14591,55 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": false,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Translate one comment",
+      "description": "Adds Translate under each comment and reply. Pick one or more languages in Comments. Starts off.",
+      "category": "Comments",
+      "use": true,
+      "dependencies": [
+        "Patch",
+        "Settings"
+      ],
+      "compatiblePackages": {
+        "com.zhiliaoapp.musically": [
+          "48.3.2"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "TikTok",
+          "packageName": "com.zhiliaoapp.musically",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "targets": [
+            {
+              "version": "48.3.2",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024803020,
+                "ARMEABI_V7A": 2024803020,
+                "X86": 2024803020,
+                "X86_64": 2024803020
+              }
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "comment_translation_languages",
+          "title": "Default: comment translation languages",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "",
           "values": null
         }
       ]

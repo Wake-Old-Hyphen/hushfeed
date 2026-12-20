@@ -43,6 +43,29 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* The block icon on short comments keeps the same shade as the time beside it.
+* Hide like counts on comments takes effect before the first frame. Turn on Keep counts on my comments to see likes on your own comments and replies.
+* Long like counts on stories now fit under the heart, including when Show exact counts is on.
+* Show exact LIVE battle scores now works on the supporters list even with Show exact counts off. Rows with no score keep the text TikTok sends.
+* LIVE controls now finds the co-host score on TikTok 48.3.2.
+* Feed screen lets you set swipe left and double tap separately for profile videos, pick when each works in Clear display and move collections to the bottom right.
+* Dragging the progress bar back keeps your place in the video without opening collections. Clear display remembers where Favorites was after you restart TikTok.
+* In Feed screen, turn on Fade out the eye to hide the eye two seconds after you hide the controls. Tap the same spot to bring them back.
+* Turn on Hide LIVE battles in Feed filter to skip battles while keeping other co-hosted LIVEs. Creator exceptions still apply.
+* If a layer behind the glass bar fails to draw, captions on other layers and later videos can still blur with the video.
+* Turn on Hold a comment to share in Comments to get TikTok’s share panel on a long press. Turn it off for the usual menu with Block and Show account country.
+* Message in the LIVE menu opens a private chat with the host. You can open it while watching unseen. Nothing is sent until you send it yourself.
+* Set Comment translation languages in Comments to a list like `am, en`. Tap Translate under a comment or reply to see it in Amharic and English. Tap a language to fold it or Show original to hide both. Leave the list blank to keep the button off.
+* You can set defaults for creator folders, post dates, the Share with bar and the unread count editor when patching. Your chat counts stay on your phone.
+* Names you set with Edit on this phone also appear on the card above a chat and in the notice when you’ve blocked that account.
+* Not interested now tells TikTok which creator and feed the video came from, even if you opened the same video in two places.
+* Auto streak and Send it now wait for TikTok to confirm a message or spark. You can try again if TikTok refuses it. A send with no answer stays unconfirmed so it won’t go out twice.
+* The diagnostic report keeps LIVE alert counts after TikTok restarts. It shows how many arrived, how many were dropped and whether Android was asked to post them. Notification text stays private.
+* Hide playable games also catches Minis posts that use a single link or a game card. Other mini apps stay in the feed.
+* The diagnostic report separates failed likes from those TikTok accepted. A reply with no readable status counts as unconfirmed. The same check covers LIVE chat.
+* Turn on **Edit unread count** in Inbox, then press and hold a chat to set its count on this phone. The number stays through refreshes and restarts. **Reset unread counts** brings back the real counts for this account. Read receipts stay the same.
+* The feed, LIVE and settings patches check which values TikTok still needs before reusing a register.
+* If a patch needs a register that TikTok's method doesn't have, the error now names the method and shows its register count.
 * **Tooling:** Compressed settings text and release notes cut the extension from 11,196,968 to 7,641,948 bytes in local tests. The test bundle went from 11,168,191 to 10,630,732 bytes. The first Thai lookup took 5.32 ms in Robolectric. Hushfeed now reuses each language table (#441).
 * Browser protection keeps TikTok's controls off outside pages even when the browser is slow to switch pages.
 * Restoring a backup tells you which privacy switches it turned off and where shared links and downloads now go.

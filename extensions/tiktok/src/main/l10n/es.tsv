@@ -4274,3 +4274,32 @@ Photos and videos you save carry the date the post went up, so your gallery sort
 Folder per creator	Carpeta por creador
 # context: Summary of the row above; keep {creator}/ exactly as written
 Each creator's videos and photos go in a folder named after them, inside the destinations above. It's the same as starting a filename with {creator}/.	Los videos y fotos de cada creador van a una carpeta con su nombre dentro de los destinos de arriba. Es lo mismo que empezar un nombre de archivo con {creator}/.
+Edit unread count	Editar el número de mensajes sin leer
+Press and hold a chat to change its count on this phone. Read receipts stay the same.	Mantén pulsado un chat para cambiar el número en este teléfono. Las confirmaciones de lectura siguen igual.
+Reset unread counts	Restablecer los mensajes sin leer
+Restore the real counts for every chat on this account.	Vuelve a mostrar la cifra real en todos los chats de esta cuenta.
+Enter a number from 0 to 999.	Escribe un número del 0 al 999.
+Refresh your Inbox	Actualiza la bandeja de entrada
+200 chats saved. Reset one first.	Ya hay 200 chats. Restablece uno.
+0 to 999	De 0 a 999
+Comment translation languages	Idiomas de traducción de comentarios
+Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	Escribe códigos como am, en. Toca Traducir debajo de un comentario o una respuesta para ver cada idioma. Déjalo en blanco para desactivar la opción.
+Translate	Traducir
+Hold a comment to share	Mantén pulsado un comentario para compartirlo
+Open TikTok's share panel instead of the usual menu. Turn this off to use Block or Show account country.	Abre el panel para compartir de TikTok en lugar del menú habitual. Desactívalo para bloquear o ver el país de la cuenta.
+Hide LIVE battles	Ocultar batallas LIVE
+Skip LIVEs with a battle in progress. Other co-hosted LIVEs stay in the feed.	Omite los LIVE con una batalla en curso. Los demás LIVE con varios anfitriones siguen en el feed.
+Fade out the eye	Desvanecer el ojo
+When the controls are invisible, the eye fades away after two seconds. Tap the same spot to bring everything back.	Cuando los controles están ocultos, el ojo desaparece a los dos segundos. Toca el mismo sitio para volver a mostrarlo todo.
+Same as feed	Igual que en el feed
+Double tap on profile videos	Doble toque en videos de perfiles
+When to use double tap	Cuándo usar el doble toque
+Swipe left on profile videos	Deslizar a la izquierda en videos de perfiles
+When to use swipe left	Cuándo deslizar a la izquierda
+Both	Ambos
+Only in Clear display	Solo con pantalla limpia
+Only outside Clear display	Solo sin pantalla limpia
+Collections in the corner	Colecciones en la esquina
+Show collections in the bottom right when you swipe left.	Muestra las colecciones abajo a la derecha al deslizar a la izquierda.
+Keep counts on my comments	Conservar las cifras en mis comentarios
+Show likes on your own comments and replies.	Muestra los Me gusta de tus propios comentarios y respuestas.

@@ -4277,3 +4277,32 @@ Photos and videos you save carry the date the post went up, so your gallery sort
 Folder per creator	Папка за всеки автор
 # context: Summary of the row above; keep {creator}/ exactly as written
 Each creator's videos and photos go in a folder named after them, inside the destinations above. It's the same as starting a filename with {creator}/.	Видеоклиповете и снимките на всеки автор отиват в папка с неговото име в местата по-горе. Същото е като името на файла да започва с {creator}/.
+Edit unread count	Промяна на броя непрочетени
+Press and hold a chat to change its count on this phone. Read receipts stay the same.	Задръжте чат, за да промените броя на този телефон. Известията за прочитане не се променят.
+Reset unread counts	Нулиране на броя непрочетени
+Restore the real counts for every chat on this account.	Възстановява действителния брой за всеки чат в този профил.
+Enter a number from 0 to 999.	Въведете число от 0 до 999.
+Refresh your Inbox	Обновете входящата кутия
+200 chats saved. Reset one first.	Има 200 чата. Нулирайте един.
+0 to 999	От 0 до 999
+Comment translation languages	Езици за превод на коментари
+Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	Въведете кодове като am, en. Докоснете „Превод“ под коментар или отговор, за да видите всеки език. Оставете празно за изключване.
+Translate	Превод
+Hold a comment to share	Задръжте коментар за споделяне
+Open TikTok's share panel instead of the usual menu. Turn this off to use Block or Show account country.	Отваря панела за споделяне на TikTok вместо обичайното меню. Изключете, за да блокирате или да видите държавата на профила.
+Hide LIVE battles	Скриване на LIVE битките
+Skip LIVEs with a battle in progress. Other co-hosted LIVEs stay in the feed.	Пропуска предаванията LIVE с текуща битка. Останалите съвместни предавания остават в потока.
+Fade out the eye	Плавно скриване на окото
+When the controls are invisible, the eye fades away after two seconds. Tap the same spot to bring everything back.	Когато бутоните са скрити, окото изчезва след две секунди. Докоснете същото място, за да върнете всичко.
+Same as feed	Както в потока
+Double tap on profile videos	Двойно докосване на клипове от профил
+When to use double tap	Кога да работи двойното докосване
+Swipe left on profile videos	Плъзгане наляво в клипове от профил
+When to use swipe left	Кога да работи плъзгането наляво
+Both	И в двата режима
+Only in Clear display	Само на чист екран
+Only outside Clear display	Само извън чист екран
+Collections in the corner	Колекции в ъгъла
+Show collections in the bottom right when you swipe left.	При плъзгане наляво показвай колекциите долу вдясно.
+Keep counts on my comments	Запазване на броя под моите коментари
+Show likes on your own comments and replies.	Показвай харесванията под собствените ми коментари и отговори.

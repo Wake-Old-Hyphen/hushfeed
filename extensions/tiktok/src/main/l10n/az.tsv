@@ -4274,3 +4274,32 @@ Photos and videos you save carry the date the post went up, so your gallery sort
 Folder per creator	Hər yaradıcı üçün qovluq
 # context: Summary of the row above; keep {creator}/ exactly as written
 Each creator's videos and photos go in a folder named after them, inside the destinations above. It's the same as starting a filename with {creator}/.	Hər yaradıcının video və şəkilləri yuxarıdakı yerlərin içində onun adını daşıyan qovluğa düşür. Bu, fayl adını {creator}/ ilə başlatmaqla eynidir.
+Edit unread count	Oxunmamış mesaj sayını dəyiş
+Press and hold a chat to change its count on this phone. Read receipts stay the same.	Bu telefonda mesaj sayını dəyişmək üçün söhbəti basıb saxlayın. Oxunma bildirişləri dəyişmir.
+Reset unread counts	Oxunmamış mesaj saylarını sıfırla
+Restore the real counts for every chat on this account.	Bu hesabın bütün söhbətlərində əsl sayları bərpa edin.
+Enter a number from 0 to 999.	0 ilə 999 arasında rəqəm daxil edin.
+Refresh your Inbox	Gələnlər qutusunu yenilə
+200 chats saved. Reset one first.	200 söhbət var. Birini sıfırla.
+0 to 999	0 ilə 999 arası
+Comment translation languages	Şərhlərin tərcümə dilləri
+Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	am, en kimi kodlar daxil edin. Hər dili görmək üçün şərhin və ya cavabın altında Tərcümə et seçin. Söndürmək üçün boş saxlayın.
+Translate	Tərcümə et
+Hold a comment to share	Paylaşmaq üçün şərhi basıb saxlayın
+Open TikTok's share panel instead of the usual menu. Turn this off to use Block or Show account country.	Adi menyu əvəzinə TikTok paylaşım panelini açın. Bloklamaq və ya hesabın ölkəsini görmək üçün bunu söndürün.
+Hide LIVE battles	LIVE döyüşlərini gizlət
+Skip LIVEs with a battle in progress. Other co-hosted LIVEs stay in the feed.	Döyüş gedən LIVE yayımlarını keçin. Digər birgə yayımlar lentdə qalır.
+Fade out the eye	Göz işarəsini tədricən gizlət
+When the controls are invisible, the eye fades away after two seconds. Tap the same spot to bring everything back.	İdarəetmə düymələri görünməyəndə göz işarəsi iki saniyədən sonra yox olur. Hamısını geri qaytarmaq üçün eyni yerə toxunun.
+Same as feed	Lentdəki kimi
+Double tap on profile videos	Profil videolarına iki dəfə toxunma
+When to use double tap	İki dəfə toxunma nə vaxt işləsin
+Swipe left on profile videos	Profil videolarında sola sürüşdürmə
+When to use swipe left	Sola sürüşdürmə nə vaxt işləsin
+Both	Hər ikisi
+Only in Clear display	Yalnız təmiz ekranda
+Only outside Clear display	Yalnız təmiz ekran bağlı olduqda
+Collections in the corner	Küncdə kolleksiyalar
+Show collections in the bottom right when you swipe left.	Sola sürüşdürəndə kolleksiyaları sağ aşağı küncdə göstər.
+Keep counts on my comments	Şərhlərimdə sayları saxla
+Show likes on your own comments and replies.	Şərhlərinizdə və cavablarınızda bəyənmə sayını göstərin.
