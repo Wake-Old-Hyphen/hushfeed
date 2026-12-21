@@ -36,11 +36,15 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
         setTitle("Playback");
     }
 
+    private static boolean hasQualitySettings() {
+        return SettingsStatus.playbackQualityEnabled || SettingsStatus.sdrPlaybackEnabled
+                || SettingsStatus.videoGrayscaleEnabled || SettingsStatus.h264PlaybackEnabled;
+    }
+
     /** Whether this page has anything on it. The row into it asks the same question. */
     public static boolean isAvailable() {
-        return SettingsStatus.playbackQualityEnabled || SettingsStatus.sdrPlaybackEnabled
-                || SettingsStatus.videoCoverDelayEnabled
-                || SettingsStatus.h264PlaybackEnabled || SettingsStatus.playbackSpeedEnabled
+        return hasQualitySettings() || SettingsStatus.videoCoverDelayEnabled
+                || SettingsStatus.playbackSpeedEnabled
                 || SettingsStatus.autoAdvanceEnabled || SettingsStatus.videoFitEnabled
                 || SettingsStatus.fullScreenHoldEnabled || SettingsStatus.fullScreenNextVideosEnabled
                 || SettingsStatus.storyControlsEnabled
@@ -686,8 +690,7 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                         Settings.SEE_THROUGH_LOCK_PROMPT));
             }
         }
-        if (SettingsStatus.playbackQualityEnabled || SettingsStatus.sdrPlaybackEnabled
-                || SettingsStatus.h264PlaybackEnabled) {
+        if (hasQualitySettings()) {
             addPreference(new SectionHeadingPreference(context, "Quality"));
         }
         if (SettingsStatus.playbackQualityEnabled) {
@@ -713,6 +716,12 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                     "Lets TikTok use your phone's video decoder from the first video. "
                             + "It can still switch to software when needed.",
                     Settings.HARDWARE_DECODE));
+        }
+        if (SettingsStatus.videoGrayscaleEnabled) {
+            addPreference(new TogglePreference(context, "Grayscale videos",
+                    "Plays feed and search videos in black and white. The controls keep their colors. "
+                            + "This can use more battery.",
+                    Settings.GRAYSCALE_VIDEOS));
         }
         if (SettingsStatus.sdrPlaybackEnabled) {
             addPreference(new TogglePreference(context, "Play SDR instead of HDR",

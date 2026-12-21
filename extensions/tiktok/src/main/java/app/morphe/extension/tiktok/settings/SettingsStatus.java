@@ -46,6 +46,8 @@ public class SettingsStatus {
     public static void enableAutoAdvance() { autoAdvanceEnabled = true; }
     public static void enablePlaybackQuality() { playbackQualityEnabled = true; }
     public static boolean sdrPlaybackEnabled;
+    public static boolean videoGrayscaleEnabled;
+    public static void enableVideoGrayscale() { videoGrayscaleEnabled = true; }
     public static void enableSdrPlayback() { sdrPlaybackEnabled = true; }
     public static boolean h264PlaybackEnabled;
     public static void enableH264Playback() { h264PlaybackEnabled = true; }
@@ -196,6 +198,7 @@ public class SettingsStatus {
     public static boolean hideSuggestedAccountsEnabled = false;
     public static boolean hideInboxStoriesEnabled = false;
     public static boolean chatDeclutterEnabled = false;
+    public static boolean chatComposerEnabled = false;
     public static boolean expandActivityListEnabled = false;
     public static boolean fullActivityTextEnabled = false;
     public static boolean bundleActivityLikesEnabled = false;
@@ -782,6 +785,10 @@ public class SettingsStatus {
 
     public static void enableChatDeclutter() {
         chatDeclutterEnabled = true;
+    }
+
+    public static void enableChatComposer() {
+        chatComposerEnabled = true;
     }
 
     public static void enableExpandActivityList() {

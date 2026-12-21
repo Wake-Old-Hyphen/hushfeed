@@ -223,6 +223,8 @@ public class Settings extends BaseSettings {
      * {@link #PLAY_SDR_IN_WINDOW} is on, and TikTok picks the player's view as it starts.
      */
     public static final BooleanSetting PLAY_SDR = new BooleanSetting("play_sdr", FALSE, true);
+    /** The player chooses its video layer at startup. */
+    public static final BooleanSetting GRAYSCALE_VIDEOS = new BooleanSetting("grayscale_videos", FALSE, true);
     /**
      * With Play SDR on Android 13 and later, whether TikTok draws its videos in the window, where
      * Android tone maps an HDR stream that carries no mark (#575). Every video frame then goes
@@ -312,6 +314,7 @@ public class Settings extends BaseSettings {
     public static final StringSetting DOWNLOAD_STICKER_FORMAT = new StringSetting("download_sticker_format", "mp4");
     /** Hushfeed's own Save media box after a received chat sticker's tap (#274). */
     public static final BooleanSetting DM_STICKER_SAVE_BOX = new BooleanSetting("dm_sticker_save_box", TRUE);
+    public static final BooleanSetting DM_MEDIA_SAVE = new BooleanSetting("dm_media_save", FALSE);
     /** A sticker added to Saved is saved to the sticker folder as it's added (#597). */
     public static final BooleanSetting SAVE_NEW_SAVED_STICKERS = new BooleanSetting("save_new_saved_stickers", FALSE);
     public static final BooleanSetting SAVE_PROFILE_PICTURE = new BooleanSetting("save_profile_picture", FALSE);
@@ -330,6 +333,7 @@ public class Settings extends BaseSettings {
             Setting.parent(PICK_GRID_VIDEOS));
     /** Save whole profile in a profile's share sheet: picture, cover, details and posts in one folder (#549). */
     public static final BooleanSetting SAVE_WHOLE_PROFILE = new BooleanSetting("save_whole_profile", FALSE);
+    public static final BooleanSetting WATCH_CREATORS = new BooleanSetting("watch_creators", FALSE);
     /** How many posts a whole profile save takes from the top of the grid; 0 saves the profile only. */
     public static final IntegerSetting WHOLE_PROFILE_POSTS = new IntegerSetting("whole_profile_posts", 50, false,
             Setting.parent(SAVE_WHOLE_PROFILE)).withRange(0, 500);
@@ -644,6 +648,8 @@ public class Settings extends BaseSettings {
             new BooleanSetting("block_suggested_video_notifications", TRUE);
     public static final BooleanSetting HIDE_MESSAGE_STREAKS =
             new BooleanSetting("hide_message_streaks", FALSE);
+    public static final BooleanSetting HIDE_STREAK_PET =
+            new BooleanSetting("hide_streak_pet", FALSE);
     /** Streak pop-ups, the in-app streak alert and the streak message TikTok drops into a chat. */
     public static final BooleanSetting HIDE_STREAK_POPUPS =
             new BooleanSetting("hide_streak_popups", FALSE);
@@ -799,6 +805,8 @@ public class Settings extends BaseSettings {
             new FeedRuleStringSetting("local_hidden_creators", true);
     public static final StringSetting LIVE_KEPT_CREATORS =
             new FeedRuleStringSetting("live_kept_creators", true);
+    public static final StringSetting LIVE_HIDDEN_CREATORS =
+            new FeedRuleStringSetting("live_hidden_creators", true);
     public static final StringSetting CREATOR_FILTER_EXCEPTIONS =
             new FeedRuleStringSetting("creator_filter_exceptions", true);
     public static final StringSetting REGION_ONLY_FROM = new StringSetting("region_only_from", "", true);
@@ -2144,6 +2152,18 @@ public class Settings extends BaseSettings {
     /** The row of shortcuts above a chat's message box (#681). See ChatActionBar. */
     public static final BooleanSetting HIDE_CHAT_ACTION_BAR =
             new BooleanSetting("hide_chat_action_bar", FALSE);
+    public static final BooleanSetting HIDE_CHAT_CAMERA =
+            new BooleanSetting("hide_chat_camera", FALSE);
+    public static final BooleanSetting HIDE_CHAT_GALLERY =
+            new BooleanSetting("hide_chat_gallery", FALSE);
+    public static final BooleanSetting HIDE_CHAT_EMOJI =
+            new BooleanSetting("hide_chat_emoji", FALSE);
+    public static final BooleanSetting HIDE_CHAT_VOICE =
+            new BooleanSetting("hide_chat_voice", FALSE);
+    public static final BooleanSetting HIDE_CHAT_TRY_EFFECT =
+            new BooleanSetting("hide_chat_try_effect", FALSE);
+    public static final BooleanSetting HIDE_CHAT_REACTIONS =
+            new BooleanSetting("hide_chat_reactions", FALSE);
     /** A message's double tap and sideways swipe in a chat, read at each gesture. */
     public static final BooleanSetting TURN_OFF_CHAT_DOUBLE_TAP =
             new BooleanSetting("turn_off_chat_double_tap", FALSE);
@@ -2172,6 +2192,7 @@ public class Settings extends BaseSettings {
      * commas. Read at each row bind and Activity page load. See InboxKinds.
      */
     public static final StringSetting INBOX_HIDDEN_KINDS = new StringSetting("inbox_hidden_kinds", "");
+    public static final BooleanSetting INBOX_AUTO_READ = new BooleanSetting("inbox_auto_read", FALSE);
     // Feed filter additions. The list based ones are read live, so a sound blocked from
     // the player takes effect on the next feed page without a restart.
     public static final BooleanSetting HIDE_BLOCKED_SOUNDS = new BooleanSetting("hide_blocked_sounds", TRUE);
@@ -2591,6 +2612,8 @@ public class Settings extends BaseSettings {
     // the keys picked in the checklist, kept apart so neither rewrites the other; and the ones
     // TikTok has sent to this phone, which the checklist offers.
     public static final StringSetting HIDDEN_PROFILE_SHORTCUTS = new StringSetting("hidden_profile_shortcuts", "");
+    public static final BooleanSetting KEEP_PROFILE_WATCH_HISTORY = new BooleanSetting("keep_profile_watch_history", FALSE, true);
+    public static final BooleanSetting KEEP_PROFILE_SEARCH_HISTORY = new BooleanSetting("keep_profile_search_history", FALSE, true);
     public static final StringSetting PROFILE_SHORTCUT_PICKS = new StringSetting("profile_shortcut_picks", "");
     public static final StringSetting PROFILE_SHORTCUT_CATALOG = new StringSetting("profile_shortcut_catalog", "");
     // Search result tabs: the keys picked to hide, and the tabs TikTok has served on this phone,
@@ -2713,7 +2736,7 @@ public class Settings extends BaseSettings {
     // The same two switches as the store row, and the row names the one to turn on the same way.
     public static final StringSetting SIM_SPOOF_TIME_ZONE = new StringSetting(
             "simspoof_time_zone",
-            "",
+            "", true,
             new Setting.Availability() {
                 @Override public boolean isAvailable() {
                     return SIM_SPOOF.savedValue() && REGION_SPOOF.savedValue();

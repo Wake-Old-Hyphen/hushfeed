@@ -107,6 +107,9 @@ public final class InboxPreferenceCategory extends ConditionalPreferenceCategory
                     Settings.BADGE_HIDDEN_KINDS, NoticeKinds.BADGE_KINDS));
         }
         if (SettingsStatus.inboxFilterEnabled) {
+            addPreference(new TogglePreference(context, "Mark notifications as read",
+                    "Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.",
+                    Settings.INBOX_AUTO_READ));
             addPreference(new TogglePreference(context, "Search loaded activity",
                     "Search Activity notifications already loaded on this screen. Loading more pauses while you search.",
                     Settings.INBOX_LOADED_SEARCH));
@@ -375,6 +378,44 @@ public final class InboxPreferenceCategory extends ConditionalPreferenceCategory
                             + "work as before.",
                     Settings.HIDE_CHAT_ACTION_BAR
             ));
+            if (SettingsStatus.chatComposerEnabled) {
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the camera button",
+                        "Reopen the chat to update the message box.",
+                        Settings.HIDE_CHAT_CAMERA
+                ));
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the gallery button",
+                        "Reopen the chat to update the message box.",
+                        Settings.HIDE_CHAT_GALLERY
+                ));
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the emoji button",
+                        "Reopen the chat to update the message box.",
+                        Settings.HIDE_CHAT_EMOJI
+                ));
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the voice message button",
+                        "Reopen the chat to update the message box.",
+                        Settings.HIDE_CHAT_VOICE
+                ));
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide Try effect",
+                        "Shared posts stay visible.",
+                        Settings.HIDE_CHAT_TRY_EFFECT
+                ));
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the reaction tray",
+                        "Long press a message to see the menu without the row of emoji.",
+                        Settings.HIDE_CHAT_REACTIONS
+                ));
+            }
             addPreference(new TogglePreference(
                     context,
                     "Turn off double tap to react",
@@ -450,6 +491,12 @@ public final class InboxPreferenceCategory extends ConditionalPreferenceCategory
                     "Hide the streak button in a chat and the reminder message that goes "
                             + "with it.",
                     Settings.HIDE_MESSAGE_STREAKS
+            ));
+            addPreference(new TogglePreference(
+                    context,
+                    "Hide Streak Pet",
+                    "Hide the pet and its shortcuts on this device when you open a chat.",
+                    Settings.HIDE_STREAK_PET
             ));
             addPreference(new TogglePreference(
                     context,

@@ -43,6 +43,33 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* Top, Back and End stay visible while TalkBack or the keyboard is on a grid button.
+* Restoring a backup updates the saved sticker shown in Inbox. Opening Inbox or Share sheet no longer interrupts TalkBack with a settings error.
+* You can find Grayscale videos in Playback and search even if you install it on its own.
+* Activity search stays available when you switch to New followers and back.
+* If TikTok can't clear an Activity search, you can still refresh and load more notifications.
+* Turning off Allow Duet and Stitch restores the original settings even on posts TikTok copied or refreshed.
+* Swiping up to a LIVE or a photo post no longer lets a speed gesture change the previous video.
+* Restore checks the time zone before changing any settings. The Time zone row now tells you when to restart.
+* TalkBack starts on the tab you chose when TikTok opens, so Inbox comes before Add people.
+* Simplified Chinese now uses 推荐 for For You, 关注 for Following and 清屏 for Clear display. The filter for unpersonalized videos also says which videos it hides.
+* When you open replies while signed out, a message tells you if TikTok didn't load any more. Replies already on screen stay there.
+* Keep Watch history and Keep Search history can put the shortcuts back on your profile if TikTok has shown them on this account before.
+* Translators can edit a settings file in Weblate and bring it back as XLIFF. A local test with Russian kept every source key, placeholder and plural form intact.
+* Grayscale videos in Playback turns feed and search videos black and white. The controls keep their colors. This can use more battery.
+* Remove watermark also works when you save your own unpublished photo draft to this phone. Required marks stay in place.
+* Hide Streak Pet removes its chat shortcuts and floating widget. Streak invitations have a separate switch.
+* Pick all now works in playlists. It selects loaded posts and skips videos already saved when that check is on.
+* The like report shows when a later reply for the same video comes back with the heart off. A successful tap alone leaves the result unconfirmed.
+* You can hide LIVE previews by creator and start a chat log for one room. Save it before leaving to keep up to 2,000 displayed messages without sender names.
+* You can hide individual chat shortcuts without changing how you type or send a message.
+* Archive new posts can watch up to 20 creators per account. It saves eligible new public posts while TikTok is open and keeps your copies if a post disappears.
+* Uploads to WebDAV can back up new video saves. Locked vault keeps them encrypted on this phone instead. Both start off.
+* Settings pages now keep their controls together. Search and the restart button stay in the same place.
+* Mark notifications as read clears Activity and New followers when you open Inbox. Chats keep their unread counts.
+* Turn on Save chat media under Downloads, then hold a photo, video or voice message to save it. Disappearing messages stay out of the menu.
+* Search your followers checks up to 10,000 names and handles. Blocked accounts opens TikTok's list so you can unblock one person at a time.
+* Share goes back to its original state when two swipes overlap in Clear display.
 * Translate comments works from both the regular header and the comment management screen on 48.3.2.
 * Turn on Thoughts recognizes the separate creation and viewing options on 48.3.2.
 * The Share panel patch can run alongside the other 48.3.2 patches.

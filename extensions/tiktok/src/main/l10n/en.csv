@@ -415,6 +415,7 @@ Apply a preset,Apply a preset
 Apply enables these overrides. Undo last Lab change puts your previous rules back until you change anything else in the Lab.,Apply enables these overrides. Undo last Lab change puts your previous rules back until you change anything else in the Lab.
 Apply overrides,Apply overrides
 "Apply saves these overrides. Turn on overrides in the Lab to use them. Turning them on is a Lab change too, so after that Undo turns them off rather than putting your previous rules back.","Apply saves these overrides. Turn on overrides in the Lab to use them. Turning them on is a Lab change too, so after that Undo turns them off rather than putting your previous rules back."
+Archive new posts,Archive new posts
 Around the video,Around the video
 Arrange your feed and bottom tabs,Arrange your feed and bottom tabs
 As TikTok sent it (M4A or MP3),As TikTok sent it (M4A or MP3)
@@ -676,6 +677,7 @@ Conversations,Conversations
 Copied to the clipboard,Copied to the clipboard
 Copy,Copy
 Copy a quick report or save the full report as a file.,Copy a quick report or save the full report as a file.
+Copy a video to your gallery,Copy a video to your gallery
 Copy all,Copy all
 Copy bio and IDs,Copy bio and IDs
 Copy build details,Copy build details
@@ -758,6 +760,7 @@ Couldn't save this one. Try again.,Couldn't save this one. Try again.
 Couldn't save this override. Try again.,Couldn't save this override. Try again.
 "Couldn't save. Try again, or choose Automatic.","Couldn't save. Try again, or choose Automatic."
 Couldn't send the feedback. Try again in a moment.,Couldn't send the feedback. Try again in a moment.
+Couldn't set up WebDAV. Check the folder and credentials.,Couldn't set up WebDAV. Check the folder and credentials.
 Couldn't set up a new device identity. Try again.,Couldn't set up a new device identity. Try again.
 Couldn't start saving. Try again in a moment.,Couldn't start saving. Try again in a moment.
 Couldn't start the Lab change. Try again.,Couldn't start the Lab change. Try again.
@@ -867,6 +870,7 @@ Direct messages,Direct messages
 Disable,Disable
 Disable QUIC,Disable QUIC
 Disabled,Disabled
+Discard chat log,Discard chat log
 Discard edits,Discard edits
 Discover,Discover
 Discover in the bottom bar,Discover in the bottom bar
@@ -934,6 +938,7 @@ Empty,Empty
 "Empty the menu that opens when you press and hold TikTok's icon on the home screen. Turning this off asks TikTok to build them again. Tapping the icon still opens the app, and a shortcut you pinned yourself stays where you put it.","Empty the menu that opens when you press and hold TikTok's icon on the home screen. Turning this off asks TikTok to build them again. Tapping the icon still opens the app, and a shortcut you pinned yourself stays where you put it."
 Enable,Enable
 Enabled,Enabled
+Encrypt Hushfeed videos here instead of saving to the gallery or WebDAV. LIVE recordings stay in the gallery. Export before uninstalling.,Encrypt Hushfeed videos here instead of saving to the gallery or WebDAV. LIVE recordings stay in the gallery. Export before uninstalling.
 End,End
 English,English
 Enter a JSON object or array,Enter a JSON object or array
@@ -1144,6 +1149,7 @@ Going slower this time,Going slower this time
 Got it,Got it
 Gradient,Gradient
 Gray,Gray
+Grayscale videos,Grayscale videos
 Green,Green
 Group chat,Group chat
 Group likes per comment,Group likes per comment
@@ -1182,6 +1188,7 @@ Hide LIVE replays,Hide LIVE replays
 Hide LIVE videos,Hide LIVE videos
 Hide LIVE videos from the feed.,Hide LIVE videos from the feed.
 Hide LIVEs from accounts you don't follow,Hide LIVEs from accounts you don't follow
+Hide LIVEs from these creators,Hide LIVEs from these creators
 Hide LIVEs hosted by verified accounts.,Hide LIVEs hosted by verified accounts.
 Hide LIVEs that TikTok labels as a paid partnership or promotional content.,Hide LIVEs that TikTok labels as a paid partnership or promotional content.
 Hide LIVEs that TikTok tags with a game or a gaming category.,Hide LIVEs that TikTok tags with a game or a gaming category.
@@ -1194,6 +1201,7 @@ Hide Search this image prompts,Hide Search this image prompts
 Hide Send to new group,Hide Send to new group
 Hide Series,Hide Series
 Hide Settings and privacy rows,Hide Settings and privacy rows
+Hide Streak Pet,Hide Streak Pet
 Hide Thoughts in the Inbox,Hide Thoughts in the Inbox
 Hide Thoughts on profiles,Hide Thoughts on profiles
 Hide TikTok Shop,Hide TikTok Shop
@@ -1204,6 +1212,7 @@ Hide TikTok's Auto scroll button,Hide TikTok's Auto scroll button
 Hide TikTok's short drama episodes and the cards that promote them.,Hide TikTok's short drama episodes and the cards that promote them.
 Hide TikTok's sticker sets,Hide TikTok's sticker sets
 Hide TikTok's wind-down screens,Hide TikTok's wind-down screens
+Hide Try effect,Hide Try effect
 Hide a VPN connection,Hide a VPN connection
 Hide activity,Hide activity
 Hide activity status,Hide activity status
@@ -1347,6 +1356,7 @@ Hide the bottom tab names,Hide the bottom tab names
 Hide the bubble above Inbox and keep the count on the tab.,Hide the bubble above Inbox and keep the count on the tab.
 "Hide the button at the top left of the feed that opens TikTok's side menu, with Your orders, TikTok Minis and more.","Hide the button at the top left of the feed that opens TikTok's side menu, with Your orders, TikTok Minis and more."
 Hide the button for posting a video on hashtag pages.,Hide the button for posting a video on hashtag pages.
+Hide the camera button,Hide the camera button
 Hide the caption,Hide the caption
 Hide the close button in comments,Hide the close button in comments
 Hide the comment bar,Hide the comment bar
@@ -1354,6 +1364,7 @@ Hide the comment bar on opened videos,Hide the comment bar on opened videos
 Hide the creator's name,Hide the creator's name
 Hide the description under the creator's name on the feed.,Hide the description under the creator's name on the feed.
 Hide the email prompt,Hide the email prompt
+Hide the emoji button,Hide the emoji button
 Hide the event badge,Hide the event badge
 Hide the expand button in comments,Hide the expand button in comments
 "Hide the fill-in videos TikTok sends to For You without picking them for you. When a whole batch is fill-in, only its first video stays so the feed doesn't run dry.","Hide the fill-in videos TikTok sends to For You without picking them for you. When a whole batch is fill-in, only its first video stays so the feed doesn't run dry."
@@ -1361,6 +1372,7 @@ Hide the flag button TikTok puts above the creator's picture in some regions. Yo
 Hide the floating Inbox count,Hide the floating Inbox count
 Hide the floating promotional badge over the feed.,Hide the floating promotional badge over the feed.
 Hide the follow button on the feed,Hide the follow button on the feed
+Hide the gallery button,Hide the gallery button
 Hide the group chat prompt,Hide the group chat prompt
 Hide the heart and the number beside it on each comment and reply. The thumbs down stays.,Hide the heart and the number beside it on each comment and reply. The thumbs down stays.
 Hide the heart on comments,Hide the heart on comments
@@ -1374,6 +1386,7 @@ Hide the name or @username above the caption. The date stays visible.,Hide the n
 Hide the number beside the heart on each comment. The heart still works.,Hide the number beside the heart on each comment. The heart still works.
 Hide the pause icon,Hide the pause icon
 Hide the people you may know tag,Hide the people you may know tag
+Hide the pet and its shortcuts on this device when you open a chat.,Hide the pet and its shortcuts on this device when you open a chat.
 "Hide the photo, @ and gift buttons in the box where you write a comment. Emoji and sending work as before.","Hide the photo, @ and gift buttons in the box where you write a comment. Emoji and sending work as before."
 Hide the picture beside each comment and reply. The name and the comment move over to fill its place.,Hide the picture beside each comment and reply. The name and the comment move over to fill its place.
 Hide the playlist bar,Hide the playlist bar
@@ -1386,6 +1399,7 @@ Hide the purple rewards button beside Add friends on your profile.,Hide the purp
 Hide the question cards TikTok sometimes puts in a comment list to ask what you think.,Hide the question cards TikTok sometimes puts in a comment list to ask what you think.
 Hide the quick comment bar,Hide the quick comment bar
 Hide the quick emoji row and automatic sticker suggestions that appear while you type. The emoji and sticker buttons still work.,Hide the quick emoji row and automatic sticker suggestions that appear while you type. The emoji and sticker buttons still work.
+Hide the reaction tray,Hide the reaction tray
 "Hide the red counts and dots on every bottom tab, Inbox and Profile included, and the bubble over Inbox that counts new likes, followers, comments and who's LIVE. The inbox itself still shows what came in.","Hide the red counts and dots on every bottom tab, Inbox and Profile included, and the bubble over Inbox that counts new likes, followers, comments and who's LIVE. The inbox itself still shows what came in."
 Hide the repost chip,Hide the repost chip
 Hide the restriction notice on your own profile on this phone. TikTok's restrictions and appeals still apply.,Hide the restriction notice on your own profile on this phone. TikTok's restrictions and appeals still apply.
@@ -1414,7 +1428,9 @@ Hide the thumbs down beside the heart on each comment. It stays while Thumbs dow
 Hide the thumbs down on comments,Hide the thumbs down on comments
 Hide the track name beside the caption.,Hide the track name beside the caption.
 Hide the unread badges on the bottom tabs,Hide the unread badges on the bottom tabs
+Hide the voice message button,Hide the voice message button
 "Hide the whole column on the right, from the avatar down to the music disc.","Hide the whole column on the right, from the avatar down to the music disc."
+Hide their rooms in feed posts and LIVE lists on this phone. Separate handles or user IDs with commas.,Hide their rooms in feed posts and LIVE lists on this phone. Separate handles or user IDs with commas.
 Hide this creator on this phone,Hide this creator on this phone
 Hide tips on your profile,Hide tips on your profile
 Hide typing,Hide typing
@@ -1457,6 +1473,7 @@ Hold TikTok's save button to download,Hold TikTok's save button to download
 Hold a comment to share,Hold a comment to share
 Hold a gate to choose several,Hold a gate to choose several
 Hold a photo story,Hold a photo story
+"Hold a photo, video or voice message to save it. Disappearing messages stay private.","Hold a photo, video or voice message to save it. Disappearing messages stay private."
 Hold again to repost,Hold again to repost
 Hold saves with,Hold saves with
 Hold speed bubble size,Hold speed bubble size
@@ -1564,6 +1581,8 @@ Keep For You on a Home tap,Keep For You on a Home tap
 Keep For You on a pull down,Keep For You on a pull down
 Keep LIVEs from these creators,Keep LIVEs from these creators
 Keep Repost,Keep Repost
+Keep Search history on my profile,Keep Search history on my profile
+Keep Watch history on my profile,Keep Watch history on my profile
 Keep a follow history,Keep a follow history
 "Keep a follow history is off, so new reads aren't noted.","Keep a follow history is off, so new reads aren't noted."
 Keep a local record of what you have watched and hide those videos when the feed sends them again.,Keep a local record of what you have watched and hide those videos when the feed sends them again.
@@ -1623,6 +1642,7 @@ Keep your place in chats,Keep your place in chats
 "Keeps logging until you turn it off, even after a restart. TikTok can feel slower while it's on.","Keeps logging until you turn it off, even after a restart. TikTok can feel slower while it's on."
 "Keeps the cover, creator, caption and post date of each video in your Favorites on this phone as the grid loads it. If one is later deleted or made private, its tile shows the kept cover and creator instead of a grey box, and a tap shows the rest. Videos that were already gone can't be recovered.","Keeps the cover, creator, caption and post date of each video in your Favorites on this phone as the grid loads it. If one is later deleted or made private, its tile shows the kept cover and creator instead of a grey box, and a tap shows the rest. Videos that were already gone can't be recovered."
 "Keeps the times TikTok shows people in your inbox as active, on this phone only, so you can look back at them. TikTok only shows this for people who share their activity status with you.","Keeps the times TikTok shows people in your inbox as active, on this phone only, so you can look back at them. TikTok only shows this for people who share their activity status with you."
+Keeps this shortcut once TikTok shows it for this account. Hidden shortcuts stay hidden.,Keeps this shortcut once TikTok shows it for this account. Hidden shortcuts stay hidden.
 Kept an interrupted change. Restart TikTok to apply.,Kept an interrupted change. Restart TikTok to apply.
 Kept so far: %1$d,Kept so far: %1$d
 "Kept to %1$s, the nearest value this row allows","Kept to %1$s, the nearest value this row allows"
@@ -1771,6 +1791,7 @@ Lock today's budget,Lock today's budget
 Locked,Locked
 Locked all week,Locked all week
 "Locked now, until %1$s","Locked now, until %1$s"
+Locked vault,Locked vault
 Log diagnostics,Log diagnostics
 Log diagnostics for 15 minutes,Log diagnostics for 15 minutes
 Log out,Log out
@@ -1778,6 +1799,7 @@ Logging diagnostics until %1$s,Logging diagnostics until %1$s
 Logging until %1$s. Tap to stop now.,Logging until %1$s. Tap to stop now.
 "Logs for 15 minutes, then stops on its own. Restarting TikTok doesn't move the end, and the switch above stays as you set it.","Logs for 15 minutes, then stops on its own. Restarting TikTok doesn't move the end, and the switch above stays as you set it."
 Long press,Long press
+Long press a message to see the menu without the row of emoji.,Long press a message to see the menu without the row of emoji.
 Long press on For You opens my watch history,Long press on For You opens my watch history
 Long press on Profile opens my watch history,Long press on Profile opens my watch history
 Long-press Home for Hushfeed settings,Long-press Home for Hushfeed settings
@@ -1816,12 +1838,14 @@ Manage topics,Manage topics
 Manager,Manager
 Manual only,Manual only
 Mark kept messages,Mark kept messages
+Mark notifications as read,Mark notifications as read
 Mark saved videos,Mark saved videos
 Marked as not interested,Marked as not interested
 Match TikTok,Match TikTok
 Match locale and timezone to country,Match locale and timezone to country
 Match region fields in requests,Match region fields in requests
 Match text stickers too,Match text stickers too
+Matches (%1$s),Matches (%1$s)
 Matches the rule: %1$s,Matches the rule: %1$s
 Material You,Material You
 Maximum,Maximum
@@ -1945,6 +1969,7 @@ No limit,No limit
 No matching countries. Try a country name or a two-letter code.,No matching countries. Try a country name or a two-letter code.
 No matching diagnostics found,No matching diagnostics found
 No matching settings,No matching settings
+No more replies loaded,No more replies loaded
 No more tries that day.,No more tries that day.
 No one to unfollow in the scanned list.,No one to unfollow in the scanned list.
 "No original photos, so TikTok saves it instead","No original photos, so TikTok saves it instead"
@@ -2089,6 +2114,7 @@ Open,Open
 Open Hushfeed settings,Open Hushfeed settings
 Open Share at full height,Open Share at full height
 Open TikTok on,Open TikTok on
+Open TikTok's list to unblock one account at a time.,Open TikTok's list to unblock one account at a time.
 Open TikTok's share panel instead of the usual menu. Turn this off to use Block or Show account country.,Open TikTok's share panel instead of the usual menu. Turn this off to use Block or Show account country.
 "Open a share sheet once, then return here to choose its actions.","Open a share sheet once, then return here to choose its actions."
 "Open a vertical video in landscape. On For You, swipe up for wide videos.","Open a vertical video in landscape. On For You, swipe up for wide videos."
@@ -2117,6 +2143,7 @@ Open the story again and try once more,Open the story again and try once more
 Open your Inbox first,Open your Inbox first
 "Open your profile once, then return here to choose its shortcuts.","Open your profile once, then return here to choose its shortcuts."
 Opening TikTok or your messages no longer pauses music from another app. TikTok takes the sound while a video plays and gives it back when you leave the video.,Opening TikTok or your messages no longer pauses music from another app. TikTok takes the sound while a video plays and gives it back when you leave the video.
+Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.,Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.
 "Opens Android's share sheet with the file as soon as a video is saved, video stories included, so you can send it straight to WhatsApp, Telegram or any other app. Picked videos saved together get the usual notice.","Opens Android's share sheet with the file as soon as a video is saved, video stories included, so you can send it straight to WhatsApp, Telegram or any other app. Picked videos saved together get the usual notice."
 "Opens TikTok's own profile background editor in Edit profile, and shows the backgrounds other profiles have set. TikTok's servers may still refuse to save one for an account TikTok hasn't offered it to yet.","Opens TikTok's own profile background editor in Edit profile, and shows the backgrounds other profiles have set. TikTok's servers may still refuse to save one for an account TikTok hasn't offered it to yet."
 Opens a GitHub report with your versions and settings filled in. Add what happened.,Opens a GitHub report with your versions and settings filled in. Add what happened.
@@ -2156,6 +2183,7 @@ Page reset to defaults,Page reset to defaults
 Pages under the bar,Pages under the bar
 Paid partnerships,Paid partnerships
 Pass TikTok's install checks,Pass TikTok's install checks
+Password,Password
 Pause,Pause
 Pause Hushfeed,Pause Hushfeed
 "Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.","Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay."
@@ -2197,6 +2225,7 @@ Pick episodes to save,Pick episodes to save
 Pick for saving,Pick for saving
 "Pick from your message contacts, recent chats first.","Pick from your message contacts, recent chats first."
 Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.,Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.
+Pick posts to save from grids and playlists,Pick posts to save from grids and playlists
 Pick stories to save,Pick stories to save
 Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.,Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.
 Pick the buttons to take off the column. The rest stay where they are.,Pick the buttons to take off the column. The rest stay where they are.
@@ -2210,7 +2239,6 @@ Pick the rows to take off the card a tap on a name opens in a LIVE room. The res
 "Pick the shortcuts to remove from the row under a profile's bio, such as TikTok Studio or Your orders. Restart TikTok to apply this.","Pick the shortcuts to remove from the row under a profile's bio, such as TikTok Studio or Your orders. Restart TikTok to apply this."
 "Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.","Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this."
 "Pick the tabs to remove from the top of the search results, such as Shop, LIVE or Places. The list holds the tabs TikTok has shown you. With Top hidden, a search opens on Videos.","Pick the tabs to remove from the top of the search results, such as Shop, LIVE or Places. The list holds the tabs TikTok has shown you. With Top hidden, a search opens on Videos."
-Pick videos to save from profile grids,Pick videos to save from profile grids
 Pick what to leave off the Account facts sheet. The rest stays on it.,Pick what to leave off the Account facts sheet. The rest stays on it.
 Pick what to leave off the small line with the room ID and your connection. The rest stays on it.,Pick what to leave off the small line with the room ID and your connection. The rest stays on it.
 "Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them.","Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them."
@@ -2248,6 +2276,7 @@ Player,Player
 Playing at %1$sx,Playing at %1$sx
 Playing in the background,Playing in the background
 Playlist posts,Playlist posts
+Plays feed and search videos in black and white. The controls keep their colors. This can use more battery.,Plays feed and search videos in black and white. The controls keep their colors. This can use more battery.
 Plays videos that TikTok covers with a content warning without asking you to tap through first.,Plays videos that TikTok covers with a content warning without asking you to tap through first.
 Policy updates,Policy updates
 Popular,Popular
@@ -2343,7 +2372,6 @@ Put the comment search away,Put the comment search away
 "Puts TikTok's own Auto scroll in the menu you get when you press and hold a video, without Auto-advance. Nothing scrolls until you turn Auto scroll on there. Restart TikTok to apply this.","Puts TikTok's own Auto scroll in the menu you get when you press and hold a video, without Auto-advance. Nothing scrolls until you turn Auto scroll on there. Restart TikTok to apply this."
 "Puts a band of color behind the description, the author's name and the post date, so they stay readable on bright videos.","Puts a band of color behind the description, the author's name and the post date, so they stay readable on bright videos."
 "Puts a button in a video's small window that opens Hushfeed's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.","Puts a button in a video's small window that opens Hushfeed's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window."
-"Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.","Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel."
 "Puts a save button in the sheet a story's Share button opens. It saves the story you're watching, and holding a story still pauses it.","Puts a save button in the sheet a story's Share button opens. It saves the story you're watching, and holding a story still pauses it."
 "Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.","Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on."
 Puts the button that stretches the comments over the whole screen on every video. TikTok only gives it to some accounts. Hide the expand button in comments wins if both are on.,Puts the button that stretches the comments over the whole screen on every video. TikTok only gives it to some accounts. Hide the expand button in comments wins if both are on.
@@ -2456,6 +2484,7 @@ Removing the picked comments in %1$d,Removing the picked comments in %1$d
 "Reopen Hushfeed settings, then choose the file","Reopen Hushfeed settings, then choose the file"
 "Reopen a private chat to see each shared post on its own, so you can tell which one a reply goes with.","Reopen a private chat to see each shared post on its own, so you can tell which one a reply goes with."
 Reopen the LIVE to apply. Automatic uses TikTok's translator for new comments in supported languages. You can still translate individual comments.,Reopen the LIVE to apply. Automatic uses TikTok's translator for new comments in supported languages. You can still translate individual comments.
+Reopen the chat to update the message box.,Reopen the chat to update the message box.
 Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.,Replace Download in Share with two choices for this video. Your usual watermark setting stays the same.
 Replace Start recording with Saved collections. Hold TikTok's icon and tap the shortcut to open all your collections. Hidden shortcuts stay hidden.,Replace Start recording with Saved collections. Hold TikTok's icon and tap the shortcut to open all your collections. Hidden shortcuts stay hidden.
 Replace values when TikTok asks for them,Replace values when TikTok asks for them
@@ -2548,6 +2577,8 @@ Save as video,Save as video
 Save box for chat stickers,Save box for chat stickers
 Save build details,Save build details
 Save cancelled. Nothing was saved.,Save cancelled. Nothing was saved.
+Save chat log,Save chat log
+Save chat media,Save chat media
 Save color,Save color
 Save comments to Favorites,Save comments to Favorites
 Save cover,Save cover
@@ -2576,6 +2607,7 @@ Save subtitles beside videos,Save subtitles beside videos
 Save the cover as well,Save the cover as well
 Save the feed capture,Save the feed capture
 Save the frame on screen as a photo,Save the frame on screen as a photo
+Save the log before leaving this LIVE,Save the log before leaving this LIVE
 Save the original sound,Save the original sound
 Save the photo posts as one video?,Save the photo posts as one video?
 Save the sound as well,Save the sound as well
@@ -2610,6 +2642,7 @@ Saved 1 seen video to the file,Saved 1 seen video to the file
 Saved collections,Saved collections
 Saved collections on the app icon,Saved collections on the app icon
 Saved in %1$s with %2$s of %3$s subtitles,Saved in %1$s with %2$s of %3$s subtitles
+Saved locally. WebDAV failed.,Saved locally. WebDAV failed.
 Saved one account to %2$s,Saved one account to %2$s
 Saved one original photo,Saved one original photo
 Saved one sticker,Saved one sticker
@@ -2619,6 +2652,7 @@ Saved sticker,Saved sticker
 Saved the photos as a video in %1$s,Saved the photos as a video in %1$s
 Saved the profile to %1$s,Saved the profile to %1$s
 "Saved to %1$s, but without sound","Saved to %1$s, but without sound"
+Saved to the locked vault,Saved to the locked vault
 Saved videos forgotten. The files are still there.,Saved videos forgotten. The files are still there.
 Saved videos put back,Saved videos put back
 "Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by Hushfeed.","Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by Hushfeed."
@@ -2688,8 +2722,11 @@ Search is unavailable on this screen,Search is unavailable on this screen
 Search loaded activity,Search loaded activity
 Search settings,Search settings
 Search share actions,Search share actions
+Search stopped at %1$s followers.,Search stopped at %1$s followers.
 Search these comments,Search these comments
+Search up to %1$s followers on this phone by name or @username.,Search up to %1$s followers on this phone by name or @username.
 Search within comments,Search within comments
+Search your followers,Search your followers
 SecUID,SecUID
 Seconds per photo,Seconds per photo
 "Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty.","Seconds. Zero keeps every length. If everything the feed just sent would be filtered out, the video closest to your limit is kept so the feed isn't empty."
@@ -2773,6 +2810,7 @@ Share profile,Share profile
 Share sheet,Share sheet
 Share the video after a save,Share the video after a save
 Share this LIVE,Share this LIVE
+Shared posts stay visible.,Shared posts stay visible.
 Shares range,Shares range
 Shazam didn't recognize this song,Shazam didn't recognize this song
 Shazam is busy. Try again later.,Shazam is busy. Try again later.
@@ -2987,6 +3025,7 @@ Split the Activity page,Split the Activity page
 "Stack the buttons above TikTok's own on the right, starting over the avatar. They follow the column instead of staying where you dragged them.","Stack the buttons above TikTok's own on the right, starting over the avatar. They follow the column instead of staying where you dragged them."
 Standard,Standard
 Start LIVEs at,Start LIVEs at
+Start chat log,Start chat log
 Start each new video at your default. A manual choice lasts until the video changes.,Start each new video at your default. A manual choice lasts until the video changes.
 Start feature gate recording,Start feature gate recording
 Start recording,Start recording
@@ -3046,6 +3085,8 @@ Stop the short vibrations TikTok plays on its own taps and gestures. Your keyboa
 Stop video looping,Stop video looping
 Stop videos at the end instead of replaying them.,Stop videos at the end instead of replaying them.
 Stop waiting,Stop waiting
+Stop watching,Stop watching
+Stop watching a creator first,Stop watching a creator first
 Stopped after dismissing %1$s suggested accounts,Stopped after dismissing %1$s suggested accounts
 Stopped after dismissing one suggested account,Stopped after dismissing one suggested account
 Stopped because you left the list,Stopped because you left the list
@@ -3140,6 +3181,8 @@ Taller,Taller
 Tap @names in bios,Tap @names in bios
 "Tap Repost on the bar under a video twice within %1$d seconds. Where holding Like reposts, hold it twice. A repost with a note is left alone.","Tap Repost on the bar under a video twice within %1$d seconds. Where holding Like reposts, hold it twice. A repost with a note is left alone."
 Tap Stop or leave the room to save it.,Tap Stop or leave the room to save it.
+Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.,Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.
+"Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel.","Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel."
 Tap a comment's heart twice within %1$d seconds. A double tap on the comment needs a second one too. Removing a like stays immediate.,Tap a comment's heart twice within %1$d seconds. A double tap on the comment needs a second one too. Removing a like stays immediate.
 Tap a story's heart twice within %1$d seconds. Removing a like stays immediate.,Tap a story's heart twice within %1$d seconds. Removing a like stays immediate.
 Tap a video to remove it,Tap a video to remove it
@@ -3438,6 +3481,7 @@ TikTok refused to list your comments,TikTok refused to list your comments
 TikTok refused. %1$d removed.,TikTok refused. %1$d removed.
 TikTok refused. %1$d unfollowed.,TikTok refused. %1$d unfollowed.
 "TikTok removes videos saved for offline viewing after a set time, sometimes only two days, watched or not. With this on they stay until you delete them in TikTok's Offline videos settings. TikTok can still clear watched ones when your phone is low on space.","TikTok removes videos saved for offline viewing after a set time, sometimes only two days, watched or not. With this on they stay until you delete them in TikTok's Offline videos settings. TikTok can still clear watched ones when your phone is low on space."
+TikTok returned fewer followers than it counted.,TikTok returned fewer followers than it counted.
 TikTok sees an empty contact list instead of yours. Find Friends and People you may know can no longer use your contacts.,TikTok sees an empty contact list instead of yours. Find Friends and People you may know can no longer use your contacts.
 "TikTok sees an empty list of apps instead of the apps on your phone. Checks for one specific app, such as when TikTok opens an app you tap, still work.","TikTok sees an empty list of apps instead of the apps on your phone. Checks for one specific app, such as when TikTok opens an app you tap, still work."
 TikTok showed no posts to save,TikTok showed no posts to save
@@ -3604,9 +3648,12 @@ Unsent messages,Unsent messages
 Up and down,Up and down
 "Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for TikTok's list. Restart TikTok to apply this.","Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for TikTok's list. Restart TikTok to apply this."
 Up to %1$s,Up to %1$s
+"Up to 2,000 visible messages without sender names.","Up to 2,000 visible messages without sender names."
 Upcoming LIVE events,Upcoming LIVE events
 Update,Update
 Update now,Update now
+Upload new gallery videos saved by Hushfeed to an HTTPS folder. Temporary failures get two retries.,Upload new gallery videos saved by Hushfeed to an HTTPS folder. Temporary failures get two retries.
+Upload to WebDAV,Upload to WebDAV
 "Use 0 for TikTok's size, or %1$d to %2$d. Applies to the next caption.","Use 0 for TikTok's size, or %1$d to %2$d. Applies to the next caption."
 "Use 0 for TikTok's size, or %1$d to %2$d. Sizes the author's name and the post date next to it, and keeps Android's font scaling.","Use 0 for TikTok's size, or %1$d to %2$d. Sizes the author's name and the post date next to it, and keeps Android's font scaling."
 "Use 0 for TikTok's size, or %1$d to %2$d. Sizes the description below the author's name and keeps Android's font scaling.","Use 0 for TikTok's size, or %1$d to %2$d. Sizes the description below the author's name and keeps Android's font scaling."
@@ -3711,9 +3758,11 @@ Waiting to save one file,Waiting to save one file
 Waiting to save video,Waiting to save video
 Wallpaper,Wallpaper
 Watch LIVEs unseen,Watch LIVEs unseen
+Watch creator,Watch creator
 Watch history,Watch history
 Watch history cleared,Watch history cleared
 Watch history was imported for the account that chose the file. Switch back to see it.,Watch history was imported for the account that chose the file. Switch back to see it.
+WebDAV folder (HTTPS),WebDAV folder (HTTPS)
 "WebP, exactly as TikTok sent it","WebP, exactly as TikTok sent it"
 What TikTok gets,What TikTok gets
 What gets sent each day.,What gets sent each day.

@@ -173,6 +173,9 @@ Series	Series
 Stickers	Stickers
 # context: Checklist row for the profile tab TikTok calls AI theater, with the account's AI-made videos
 AI theater	Teatro de IA
+Keep Watch history on my profile	Mantener el historial de reproducciones en mi perfil
+Keep Search history on my profile	Mantener el historial de búsquedas en mi perfil
+Keeps this shortcut once TikTok shows it for this account. Hidden shortcuts stay hidden.	Conserva el acceso directo cuando TikTok lo muestra en esta cuenta. Los accesos ocultos siguen ocultos.
 Hide profile shortcuts by name	Ocultar accesos directos del perfil por nombre
 Hide the status bar in LIVE rooms	Ocultar la barra de estado en los LIVE
 How much of a video you watch before it's hidden next time. Zero counts it after a few seconds.	Cuánto de un vídeo ves antes de que se oculte la próxima vez. Con cero cuenta tras unos segundos.
@@ -2283,9 +2286,9 @@ LIVE chat auto-translate	Traducción automática del chat de LIVE
 The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in Hushfeed settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.	El botón Traducir comentarios de una sala LIVE también necesita una SIM japonesa. Activa Sustituir los datos de la SIM en los ajustes de Hushfeed > Región, pon País preestablecido de la SIM en Japan, NTT DOCOMO (44010) y reinicia TikTok.
 Wide videos TikTok allows it on get an Add one-liner button under the video and a one-liner bar in full screen. Other videos stay the same.	Los vídeos horizontales en los que TikTok lo permite muestran un botón para añadir comentarios de una línea debajo del vídeo y una barra para ellos en pantalla completa. Los demás vídeos no cambian.
 
-Pick videos to save from profile grids	Elegir videos para guardar en las cuadrículas de perfil
+Pick posts to save from grids and playlists	Elegir publicaciones de cuadrículas y listas para guardar
 Pick what to leave off the small line with the room ID and your connection. The rest stays on it.	Elige qué quitar de la línea pequeña con el ID de la sala y tu conexión. El resto se queda.
-Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.	Pone un círculo en cada video de una cuadrícula de perfil, Me gusta o Favoritos. Elige hasta %1$s y toca Guardar para guardarlos uno tras otro, con un contador y Cancelar.
+Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel.	Toca un círculo en una lista de reproducción o en la cuadrícula del perfil, Me gusta o Favoritos. Elegir todo selecciona hasta %1$s publicaciones cargadas. Toca Guardar para ver el progreso o cancelar.
 Pick for saving	Elegir para guardar
 You can pick up to %1$s at a time	Puedes elegir hasta %1$s a la vez
 One picked	Uno elegido
@@ -3948,6 +3951,7 @@ Missed messages	Mensajes perdidos
 Each try that didn't go through, newest first, with the chat and why.	Cada intento que no salió, el más reciente primero, con el chat y el motivo.
 Nothing was missed	No se perdió nada
 Try %1$d of %2$d.	Intento %1$d de %2$d.
+No more replies loaded	No se cargaron más respuestas
 No more tries that day.	No hay más intentos ese día.
 The chat didn't turn up on this account.	El chat no apareció en esta cuenta.
 Nobody was signed in to TikTok.	No había nadie con sesión iniciada en TikTok.
@@ -4428,3 +4432,48 @@ Days to remember a video. Zero removes the age limit.	Días que se recuerda un v
 Seen history is full. Lower a limit.	Historial lleno. Baja el límite.
 Seen history limit (experimental)	Límite del historial de videos vistos (experimental)
 Larger limits need more app memory.	Los límites más altos requieren más memoria para la aplicación.
+Search your followers	Buscar entre tus seguidores
+Search up to %1$s followers on this phone by name or @username.	Busca por nombre o @usuario entre un máximo de %1$s seguidores en este teléfono.
+Search stopped at %1$s followers.	La búsqueda se detuvo al llegar a %1$s seguidores.
+TikTok returned fewer followers than it counted.	TikTok mostró menos seguidores de los que contó.
+Matches (%1$s)	Coincidencias (%1$s)
+Open TikTok's list to unblock one account at a time.	Abre la lista de TikTok para desbloquear las cuentas de una en una.
+Save chat media	Guardar archivos del chat
+Hold a photo, video or voice message to save it. Disappearing messages stay private.	Mantén pulsada una foto, un video o un mensaje de voz para guardarlo. Los mensajes temporales siguen siendo privados.
+Mark notifications as read	Marcar notificaciones como leídas
+Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.	Al abrir la bandeja de entrada, Actividad y Nuevos seguidores se marcan como leídos. El número de mensajes sin leer en los chats no cambia.
+Upload to WebDAV	Subir a WebDAV
+WebDAV folder (HTTPS)	Carpeta de WebDAV (HTTPS)
+Password	Contraseña
+Couldn't set up WebDAV. Check the folder and credentials.	No se pudo configurar WebDAV. Revisa la carpeta y las credenciales.
+Saved locally. WebDAV failed.	Guardado aquí. Falló WebDAV.
+Upload new gallery videos saved by Hushfeed to an HTTPS folder. Temporary failures get two retries.	Sube a una carpeta HTTPS los vídeos nuevos que Hushfeed guarda en la galería. Los fallos temporales se reintentan dos veces.
+Locked vault	Bóveda bloqueada
+Saved to the locked vault	Guardado en la bóveda bloqueada
+Copy a video to your gallery	Copiar un vídeo a tu galería
+Encrypt Hushfeed videos here instead of saving to the gallery or WebDAV. LIVE recordings stay in the gallery. Export before uninstalling.	Cifra aquí los vídeos de Hushfeed en vez de guardarlos en la galería o en WebDAV. Las grabaciones de LIVE se quedan en la galería. Exporta los vídeos antes de desinstalar.
+Archive new posts	Archivar publicaciones nuevas
+Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.	Pulsa «Vigilar creador» al compartir un perfil para guardar las publicaciones públicas nuevas que permiten descargas. TikTok las busca mientras usas la app. Esto no hace que sigas a nadie.
+Watch creator	Vigilar creador
+Stop watching	Dejar de vigilar
+Stop watching a creator first	Primero deja de ver a un creador
+Hide the camera button	Ocultar el botón de la cámara
+Hide the gallery button	Ocultar el botón de la galería
+Hide the emoji button	Ocultar el botón de emojis
+Hide the voice message button	Ocultar el botón de mensajes de voz
+Hide Try effect	Ocultar Probar efecto
+Hide the reaction tray	Ocultar la barra de reacciones
+Reopen the chat to update the message box.	Vuelve a abrir el chat para actualizar el cuadro de mensaje.
+Shared posts stay visible.	Las publicaciones compartidas siguen visibles.
+Long press a message to see the menu without the row of emoji.	Mantén pulsado un mensaje para ver el menú sin la fila de emojis.
+Hide LIVEs from these creators	Ocultar los LIVE de estos creadores
+Hide their rooms in feed posts and LIVE lists on this phone. Separate handles or user IDs with commas.	Oculta sus salas en el feed y en las listas de LIVE de este teléfono. Separa los nombres o ID de usuario con comas.
+Start chat log	Iniciar registro del chat
+Save the log before leaving this LIVE	Guarda el registro antes de salir de este LIVE
+Save chat log	Guardar registro del chat
+Up to 2,000 visible messages without sender names.	Hasta 2000 mensajes visibles sin los nombres de los remitentes.
+Discard chat log	Descartar registro del chat
+Hide Streak Pet	Ocultar la mascota de racha
+Hide the pet and its shortcuts on this device when you open a chat.	Oculta la mascota y sus accesos directos en este dispositivo al abrir un chat.
+Grayscale videos	Videos en escala de grises
+Plays feed and search videos in black and white. The controls keep their colors. This can use more battery.	Reproduce los videos del feed y de la búsqueda en blanco y negro. Los controles conservan sus colores. Puede consumir más batería.

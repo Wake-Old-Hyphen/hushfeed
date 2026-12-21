@@ -24,6 +24,22 @@ import app.morphe.util.getReference
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
+internal const val INBOX_NOTICES_FRAGMENT = "Lcom/ss/android/ugc/aweme/inbox/v2/InboxFragmentV2;"
+
+internal object InboxNodeShown : Fingerprint(
+    definingClass = INBOX_NOTICES_FRAGMENT,
+    name = "onNodeShow",
+    parameters = listOf("Landroid/os/Bundle;"),
+    returnType = "V",
+)
+
+internal object InboxResumed : Fingerprint(
+    definingClass = INBOX_NOTICES_FRAGMENT,
+    name = "onResume",
+    parameters = emptyList(),
+    returnType = "V",
+)
+
 private object InboxRowBindingFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf("I", "Ljava/lang/Object;"),
@@ -83,9 +99,19 @@ val inboxFilterPatch = bytecodePatch(
     execute {
         // Found and checked before anything is written: a patch that fails part way keeps
         // what it already wrote.
+        val inboxOpens = listOf(InboxNodeShown.method, InboxResumed.method)
         val stackedPosts = ChatPostStackFingerprint.method
         val gestures = ChatMessageGestureFingerprint.method
         val gestureRegister = chatGestureRegister(gestures)
+        val composer = try {
+            TryEffectButtonFingerprint.method
+            ComposerRoleFingerprint.method
+            composerControls.map { it to it.method }
+        } catch (problem: PatchException) {
+            if (packageMetadata.versionName in declaredVersions()) throw problem
+            println("[$PATCH_NAME] Left out the chat input switches on ${packageMetadata.versionName}: ${problem.message}")
+            emptyList()
+        }
         val notificationBinds = listOf(InboxNotificationNormalBind.method, InboxNotificationPayloadBind.method)
         val notificationVm = InboxNotificationVmGetter.method
         val activityPage = NotificationPageHandlerFingerprint.method
@@ -277,6 +303,12 @@ val inboxFilterPatch = bytecodePatch(
                 "Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableInboxFilter()V",
         )
 
+        inboxOpens.forEach { method ->
+            method.addInstruction(
+                0,
+                "invoke-static/range {p0 .. p0}, Lapp/morphe/extension/tiktok/inbox/AutoReadNotices;->opened(Ljava/lang/Object;)V",
+            )
+        }
         MainActivityOnCreateFingerprint.method.installInboxLayoutFilter()
 
         // The chat screen's switches. Each hook passes TikTok's own answer through while its
@@ -301,6 +333,13 @@ val inboxFilterPatch = bytecodePatch(
         // TikTok's own notes among a chat's messages, and the shortcuts above its message box (#681).
         ChatTipInsertFingerprint.method.hideChatTips()
         ChatActionBarViewCreatedFingerprint.method.hideChatActionBar()
+        if (composer.isNotEmpty()) {
+            composer.forEach { (control, method) -> method.bindComposerControl(control) }
+            SettingsStatusLoadFingerprint.method.addInstruction(
+                0,
+                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableChatComposer()V",
+            )
+        }
 
         // The group chat prompt at the top of the Inbox. Returning before the update leaves the
         // banner at the INIT state it is built with, which shows nothing.

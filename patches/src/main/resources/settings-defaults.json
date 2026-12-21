@@ -57,6 +57,7 @@
       "pick_grid_videos",
       "delete_picked_posts",
       "save_whole_profile",
+      "watch_creators",
       "whole_profile_posts",
       "whole_profile_quality",
       "follow_list_export_button",
@@ -324,6 +325,7 @@
       "download_unmetered_only",
       "download_sticker_format",
       "dm_sticker_save_box",
+      "dm_media_save",
       "save_new_saved_stickers",
       "download_video_path",
       "download_photo_path",
@@ -357,6 +359,7 @@
       "local_hidden_creators",
       "creator_filter_exceptions",
       "live_kept_creators",
+      "live_hidden_creators",
       "region_only_from",
       "caption_languages",
       "region_never_from",
@@ -568,10 +571,17 @@
       "separate_chat_posts",
       "hide_chat_tips",
       "hide_chat_action_bar",
+      "hide_chat_camera",
+      "hide_chat_gallery",
+      "hide_chat_emoji",
+      "hide_chat_voice",
+      "hide_chat_try_effect",
+      "hide_chat_reactions",
       "turn_off_chat_double_tap",
       "turn_off_chat_swipe_reply",
       "hide_inbox_custom_titles",
       "inbox_hidden_kinds",
+      "inbox_auto_read",
       "show_inbox_filters",
       "pin_more_chats",
       "unread_count_edits",
@@ -586,6 +596,8 @@
       "hide_coin_purchases",
       "hide_profile_menu_minis_icons",
       "hidden_profile_shortcuts",
+      "keep_profile_watch_history",
+      "keep_profile_search_history",
       "profile_shortcut_picks",
       "profile_tab_picks",
       "profile_tab_order",
@@ -858,6 +870,7 @@
       "hide_follower_notifications",
       "turn_off_push_notifications",
       "hide_message_streaks",
+      "hide_streak_pet",
       "hide_streak_popups",
       "swipe_in_app_alerts_away"
     ],
@@ -875,7 +888,8 @@
     ],
     "Play SDR instead of HDR": [
       "play_sdr",
-      "play_sdr_in_window"
+      "play_sdr_in_window",
+      "grayscale_videos"
     ],
     "Play original audio": [
       "original_audio"
@@ -2248,6 +2262,12 @@
       "type": "boolean",
       "default": false
     },
+    "dm_media_save": {
+      "field": "DM_MEDIA_SAVE",
+      "key": "dm_media_save",
+      "type": "boolean",
+      "default": false
+    },
     "dm_sticker_save_box": {
       "field": "DM_STICKER_SAVE_BOX",
       "key": "dm_sticker_save_box",
@@ -3064,6 +3084,12 @@
       "type": "boolean",
       "default": false
     },
+    "grayscale_videos": {
+      "field": "GRAYSCALE_VIDEOS",
+      "key": "grayscale_videos",
+      "type": "boolean",
+      "default": false
+    },
     "grid_corner_radius_dp": {
       "field": "GRID_CORNER_RADIUS",
       "key": "grid_corner_radius_dp",
@@ -3158,6 +3184,30 @@
       "type": "boolean",
       "default": false
     },
+    "hide_chat_camera": {
+      "field": "HIDE_CHAT_CAMERA",
+      "key": "hide_chat_camera",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_emoji": {
+      "field": "HIDE_CHAT_EMOJI",
+      "key": "hide_chat_emoji",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_gallery": {
+      "field": "HIDE_CHAT_GALLERY",
+      "key": "hide_chat_gallery",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_reactions": {
+      "field": "HIDE_CHAT_REACTIONS",
+      "key": "hide_chat_reactions",
+      "type": "boolean",
+      "default": false
+    },
     "hide_chat_sticker_banner": {
       "field": "HIDE_CHAT_STICKER_BANNER",
       "key": "hide_chat_sticker_banner",
@@ -3167,6 +3217,18 @@
     "hide_chat_tips": {
       "field": "HIDE_CHAT_TIPS",
       "key": "hide_chat_tips",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_try_effect": {
+      "field": "HIDE_CHAT_TRY_EFFECT",
+      "key": "hide_chat_try_effect",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_voice": {
+      "field": "HIDE_CHAT_VOICE",
+      "key": "hide_chat_voice",
       "type": "boolean",
       "default": false
     },
@@ -4088,6 +4150,12 @@
       "type": "boolean",
       "default": false
     },
+    "hide_streak_pet": {
+      "field": "HIDE_STREAK_PET",
+      "key": "hide_streak_pet",
+      "type": "boolean",
+      "default": false
+    },
     "hide_streak_popups": {
       "field": "HIDE_STREAK_POPUPS",
       "key": "hide_streak_popups",
@@ -4272,6 +4340,12 @@
       "type": "boolean",
       "default": false
     },
+    "inbox_auto_read": {
+      "field": "INBOX_AUTO_READ",
+      "key": "inbox_auto_read",
+      "type": "boolean",
+      "default": false
+    },
     "inbox_hidden_kinds": {
       "field": "INBOX_HIDDEN_KINDS",
       "key": "inbox_hidden_kinds",
@@ -4404,9 +4478,21 @@
       "type": "boolean",
       "default": false
     },
+    "keep_profile_search_history": {
+      "field": "KEEP_PROFILE_SEARCH_HISTORY",
+      "key": "keep_profile_search_history",
+      "type": "boolean",
+      "default": false
+    },
     "keep_profile_suggested_accounts": {
       "field": "KEEP_PROFILE_SUGGESTED_ACCOUNTS",
       "key": "keep_profile_suggested_accounts",
+      "type": "boolean",
+      "default": false
+    },
+    "keep_profile_watch_history": {
+      "field": "KEEP_PROFILE_WATCH_HISTORY",
+      "key": "keep_profile_watch_history",
       "type": "boolean",
       "default": false
     },
@@ -4575,6 +4661,12 @@
     "live_hidden_categories": {
       "field": "LIVE_HIDDEN_CATEGORIES",
       "key": "live_hidden_categories",
+      "type": "string",
+      "default": ""
+    },
+    "live_hidden_creators": {
+      "field": "LIVE_HIDDEN_CREATORS",
+      "key": "live_hidden_creators",
       "type": "string",
       "default": ""
     },
@@ -6517,6 +6609,12 @@
     "video_length_on_grid": {
       "field": "VIDEO_LENGTH_ON_GRID",
       "key": "video_length_on_grid",
+      "type": "boolean",
+      "default": false
+    },
+    "watch_creators": {
+      "field": "WATCH_CREATORS",
+      "key": "watch_creators",
       "type": "boolean",
       "default": false
     },

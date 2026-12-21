@@ -176,6 +176,9 @@ Series	Serien
 Stickers	Sticker
 # context: Checklist row for the profile tab TikTok calls AI theater, with the account's AI-made videos
 AI theater	KI-Theater
+Keep Watch history on my profile	Wiedergabeverlauf im Profil behalten
+Keep Search history on my profile	Suchverlauf im Profil behalten
+Keeps this shortcut once TikTok shows it for this account. Hidden shortcuts stay hidden.	Behält die Verknüpfung, sobald TikTok sie für dieses Konto zeigt. Ausgeblendete Verknüpfungen bleiben verborgen.
 Hide profile shortcuts by name	Profil-Verknüpfungen nach Namen ausblenden
 Hide the status bar in LIVE rooms	Statusleiste in LIVE-Räumen ausblenden
 How much of a video you watch before it's hidden next time. Zero counts it after a few seconds.	Wie viel eines Videos du ansiehst, bevor es beim nächsten Mal ausgeblendet wird. Bei null zählt es nach wenigen Sekunden.
@@ -2286,9 +2289,9 @@ LIVE chat auto-translate	Automatische Übersetzung im LIVE-Chat
 The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in Hushfeed settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.	Die Schaltfläche „Kommentare übersetzen“ in einem LIVE-Raum braucht zusätzlich eine japanische SIM. Schalte in den Hushfeed-Einstellungen > Region „SIM-Angaben überschreiben“ ein, stelle die SIM-Ländervorgabe auf Japan, NTT DOCOMO (44010) und starte TikTok neu.
 Wide videos TikTok allows it on get an Add one-liner button under the video and a one-liner bar in full screen. Other videos stay the same.	Breite Videos, bei denen TikTok es erlaubt, bekommen unter dem Video einen Knopf für Einzeiler-Kommentare und im Vollbild eine Leiste dafür. Andere Videos bleiben unverändert.
 
-Pick videos to save from profile grids	Videos in Profilrastern zum Speichern auswählen
+Pick posts to save from grids and playlists	Beiträge aus Rastern und Playlists zum Speichern auswählen
 Pick what to leave off the small line with the room ID and your connection. The rest stays on it.	Wähle, was in der kleinen Zeile mit der Raum-ID und deiner Verbindung fehlen soll. Der Rest bleibt drin.
-Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.	Setzt einen Kreis auf jedes Video in einem Profil-, Gefällt-mir- oder Favoritenraster. Wähle bis zu %1$s aus und tippe dann auf Speichern, um sie nacheinander zu speichern, mit Zähler und Abbrechen.
+Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel.	Tippe in einer Playlist oder im Raster von Profil, Likes oder Favoriten auf einen Kreis. Alle auswählen markiert bis zu %1$s geladene Beiträge. Tippe auf Speichern, um den Fortschritt zu sehen oder abzubrechen.
 Pick for saving	Zum Speichern auswählen
 You can pick up to %1$s at a time	Du kannst höchstens %1$s auf einmal auswählen
 One picked	Eins ausgewählt
@@ -3951,6 +3954,7 @@ Missed messages	Verpasste Nachrichten
 Each try that didn't go through, newest first, with the chat and why.	Jeder Versuch, der nicht geklappt hat, der neueste zuerst, mit Chat und Grund.
 Nothing was missed	Nichts wurde verpasst
 Try %1$d of %2$d.	Versuch %1$d von %2$d.
+No more replies loaded	Keine weiteren Antworten geladen
 No more tries that day.	An dem Tag keine weiteren Versuche.
 The chat didn't turn up on this account.	Der Chat war in diesem Konto nicht zu finden.
 Nobody was signed in to TikTok.	Niemand war bei TikTok angemeldet.
@@ -4431,3 +4435,48 @@ Days to remember a video. Zero removes the age limit.	So viele Tage bleibt ein V
 Seen history is full. Lower a limit.	Verlauf voll. Senke das Limit.
 Seen history limit (experimental)	Limit für den Wiedergabeverlauf (experimentell)
 Larger limits need more app memory.	Für höhere Limits braucht die App mehr Arbeitsspeicher.
+Search your followers	Deine Follower durchsuchen
+Search up to %1$s followers on this phone by name or @username.	Durchsuche auf diesem Handy bis zu %1$s Follower nach Namen oder @Benutzernamen.
+Search stopped at %1$s followers.	Die Suche endete bei %1$s Followern.
+TikTok returned fewer followers than it counted.	TikTok hat weniger Follower angezeigt als gezählt.
+Matches (%1$s)	Treffer (%1$s)
+Open TikTok's list to unblock one account at a time.	Öffne die Liste von TikTok, um Konten einzeln zu entsperren.
+Save chat media	Medien aus Chats speichern
+Hold a photo, video or voice message to save it. Disappearing messages stay private.	Halte ein Foto, Video oder eine Sprachnachricht gedrückt, um sie zu speichern. Selbstlöschende Nachrichten bleiben privat.
+Mark notifications as read	Benachrichtigungen als gelesen markieren
+Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.	Beim Öffnen des Posteingangs werden Aktivitäten und neue Follower als gelesen markiert. Die Anzahl ungelesener Chatnachrichten bleibt gleich.
+Upload to WebDAV	Auf WebDAV hochladen
+WebDAV folder (HTTPS)	WebDAV-Ordner (HTTPS)
+Password	Passwort
+Couldn't set up WebDAV. Check the folder and credentials.	WebDAV ließ sich nicht einrichten. Prüfe den Ordner und die Anmeldedaten.
+Saved locally. WebDAV failed.	Lokal gespeichert. WebDAV-Fehler.
+Upload new gallery videos saved by Hushfeed to an HTTPS folder. Temporary failures get two retries.	Lade neue Videos, die Hushfeed in der Galerie speichert, in einen HTTPS-Ordner hoch. Bei vorübergehenden Fehlern folgen zwei weitere Versuche.
+Locked vault	Gesperrter Tresor
+Saved to the locked vault	Im gesperrten Tresor gespeichert
+Copy a video to your gallery	Ein Video in deine Galerie kopieren
+Encrypt Hushfeed videos here instead of saving to the gallery or WebDAV. LIVE recordings stay in the gallery. Export before uninstalling.	Verschlüssele Hushfeed-Videos hier statt sie in der Galerie oder auf WebDAV zu speichern. LIVE-Aufnahmen bleiben in der Galerie. Exportiere deine Videos vor der Deinstallation.
+Archive new posts	Neue Beiträge archivieren
+Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.	Tippe im Teilen-Menü eines Profils auf „Creator beobachten“, um neue öffentliche Beiträge mit erlaubtem Download zu speichern. TikTok prüft das, während du die App nutzt. Du folgst dem Profil damit nicht.
+Watch creator	Creator beobachten
+Stop watching	Beobachtung beenden
+Stop watching a creator first	Entferne erst ein Profil
+Hide the camera button	Kamerataste ausblenden
+Hide the gallery button	Galerietaste ausblenden
+Hide the emoji button	Emoji-Taste ausblenden
+Hide the voice message button	Taste für Sprachnachrichten ausblenden
+Hide Try effect	„Effekt ausprobieren“ ausblenden
+Hide the reaction tray	Reaktionsleiste ausblenden
+Reopen the chat to update the message box.	Öffne den Chat erneut, um das Nachrichtenfeld zu aktualisieren.
+Shared posts stay visible.	Geteilte Beiträge bleiben sichtbar.
+Long press a message to see the menu without the row of emoji.	Halte eine Nachricht gedrückt, um das Menü ohne die Emoji-Reihe zu sehen.
+Hide LIVEs from these creators	LIVEs dieser Creator ausblenden
+Hide their rooms in feed posts and LIVE lists on this phone. Separate handles or user IDs with commas.	Blende ihre Räume im Feed und in LIVE-Listen auf diesem Handy aus. Trenne Nutzernamen oder Nutzer-IDs mit Kommas.
+Start chat log	Chatprotokoll starten
+Save the log before leaving this LIVE	Speichere den Chat vor dem Verlassen
+Save chat log	Chatprotokoll speichern
+Up to 2,000 visible messages without sender names.	Bis zu 2.000 sichtbare Nachrichten ohne Absendernamen.
+Discard chat log	Chatprotokoll verwerfen
+Hide Streak Pet	Serienhaustier ausblenden
+Hide the pet and its shortcuts on this device when you open a chat.	Blende das Haustier und seine Verknüpfungen auf diesem Gerät aus, wenn du einen Chat öffnest.
+Grayscale videos	Videos in Graustufen
+Plays feed and search videos in black and white. The controls keep their colors. This can use more battery.	Spielt Videos im Feed und in der Suche in Schwarz-Weiß ab. Die Bedienelemente bleiben farbig. Das kann mehr Akku verbrauchen.

@@ -817,6 +817,9 @@ Effects,Hiệu ứng
 Series,Phim bộ
 Stickers,Nhãn dán
 AI theater,Rạp AI
+Keep Watch history on my profile,Giữ lịch sử xem trên hồ sơ của tôi
+Keep Search history on my profile,Giữ lịch sử tìm kiếm trên hồ sơ của tôi
+Keeps this shortcut once TikTok shows it for this account. Hidden shortcuts stay hidden.,Giữ lối tắt này sau khi TikTok hiển thị nó cho tài khoản này. Các lối tắt đã ẩn vẫn được ẩn.
 Hide profile shortcuts by name,Ẩn lối tắt trang cá nhân theo tên
 Hide profile views,Ẩn lượt xem trang cá nhân
 Hide promotional music,Ẩn nhạc quảng cáo
@@ -1475,7 +1478,7 @@ Pick the actions to remove from the share sheet. Names you typed by hand that Ti
 Pick the buttons to take off the column. The rest stay where they are.,Chọn các nút cần gỡ khỏi cột. Các nút còn lại giữ nguyên vị trí.
 "Pick the popups to stop. The list holds the ones TikTok has tried to show on this phone, so a popup appears here after its first showing. CAPTCHA, verification, sign-in, age, ban and legal consent screens are never listed or blocked.","Chọn các cửa sổ bật lên (popup) muốn chặn. Danh sách lưu các popup mà TikTok đã thử hiển thị trên điện thoại này, do đó popup sẽ xuất hiện tại đây sau lần hiển thị đầu tiên. Màn hình xác thực CAPTCHA, xác minh, đăng nhập, độ tuổi, lệnh cấm và đồng ý pháp lý không bao giờ bị liệt kê hoặc bị chặn."
 "Pick the shortcuts to remove from the row under a profile's bio, such as TikTok Studio or Your orders. Restart TikTok to apply this.","Chọn các lối tắt cần loại bỏ khỏi hàng dưới tiểu sử trang cá nhân, chẳng hạn như TikTok Studio hoặc Đơn hàng của bạn. Khởi động lại TikTok để áp dụng."
-Pick videos to save from profile grids,Chọn video cần lưu từ lưới trang cá nhân
+Pick posts to save from grids and playlists,Chọn bài đăng để lưu từ lưới và danh sách phát
 Pick what to leave off the small line with the room ID and your connection. The rest stays on it.,Chọn những gì cần bỏ khỏi dòng nhỏ có ID phòng và kết nối của bạn. Phần còn lại vẫn giữ nguyên.
 "Picked %1$s. Save, then tap Pick all for more.","Đã chọn %1$s. Lưu, rồi chạm Chọn tất cả để tiếp tục."
 Picked videos,Các video đã chọn
@@ -1548,7 +1551,7 @@ Put %1$s in %2$s first.,Hãy đặt %1$s vào %2$s trước.
 Put back the settings saved before the last restore or reset.,Khôi phục lại các cài đặt đã lưu trước lần khôi phục hoặc đặt lại gần nhất.
 Put every setting back to its default straight away. Your current settings are kept for Undo.,Đưa toàn bộ cài đặt trở về mặc định ngay lập tức. Cài đặt hiện tại của bạn sẽ được giữ lại để hoàn tác.
 Put the comment search away,Thu gọn tìm kiếm bình luận
-"Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.","Hiển thị một hình tròn trên mỗi video trong lưới trang cá nhân, video đã thích hoặc danh sách yêu thích. Chọn tối đa %1$s, sau đó chạm Lưu để lưu lần lượt từng video kèm số lượng và nút Hủy."
+"Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel.","Chạm vào vòng tròn trong danh sách phát hoặc lưới hồ sơ, Đã thích hay Yêu thích. Chọn tất cả sẽ đánh dấu tối đa %1$s bài đã tải. Chạm vào Lưu để xem tiến trình hoặc hủy."
 "Puts a save button in the sheet a story's Share button opens. It saves the story you're watching, and holding a story still pauses it.",Thêm nút lưu vào bảng mở ra khi nhấn nút Chia sẻ của tin (story). Nút này giúp lưu tin bạn đang xem và việc nhấn giữ tin vẫn giữ chức năng tạm dừng.
 "Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.",Hiển thị dấu ✓ bên cạnh các video và bài đăng ảnh bạn đã lưu bằng Hushfeed trên lưới trang cá nhân và bên cạnh mốc thời gian trên bảng tin. Chỉ hoạt động khi tính năng Kiểm tra các video đã lưu trước đó đang bật.
 "Puts your time zone after the time to the second, like EDT.","Hiển thị múi giờ của bạn chính xác đến từng giây phía sau mốc thời gian, ví dụ như EDT."
@@ -3473,6 +3476,7 @@ Missed messages,Tin nhắn bị lỡ
 "Each try that didn't go through, newest first, with the chat and why.","Mỗi lần thử không thành công, mới nhất trước, kèm đoạn chat và lý do."
 Nothing was missed,Không lỡ tin nào
 Try %1$d of %2$d.,Lần thử %1$d trên %2$d.
+No more replies loaded,Không tải được thêm phản hồi
 No more tries that day.,Không còn lần thử nào trong ngày đó.
 The chat didn't turn up on this account.,Đoạn chat không xuất hiện trong tài khoản này.
 Nobody was signed in to TikTok.,Không ai đăng nhập TikTok.
@@ -3851,3 +3855,48 @@ Days to remember a video. Zero removes the age limit.,Số ngày ghi nhớ video
 Seen history is full. Lower a limit.,Đã đầy. Hạ giới hạn.
 Seen history limit (experimental),Giới hạn lịch sử xem (thử nghiệm)
 Larger limits need more app memory.,Giới hạn cao hơn cần nhiều bộ nhớ ứng dụng hơn.
+Search your followers,Tìm trong danh sách người theo dõi
+Search up to %1$s followers on this phone by name or @username.,Tìm theo tên hoặc @tên_người_dùng trong tối đa %1$s người theo dõi trên điện thoại này.
+Search stopped at %1$s followers.,Tìm kiếm dừng ở %1$s người theo dõi.
+TikTok returned fewer followers than it counted.,TikTok hiển thị ít người theo dõi hơn số đã đếm.
+Matches (%1$s),Kết quả trùng khớp (%1$s)
+Open TikTok's list to unblock one account at a time.,Mở danh sách của TikTok để bỏ chặn từng tài khoản.
+Save chat media,Lưu nội dung trò chuyện
+"Hold a photo, video or voice message to save it. Disappearing messages stay private.","Nhấn giữ ảnh, video hoặc tin nhắn thoại để lưu. Tin nhắn tự biến mất vẫn được giữ riêng tư."
+Mark notifications as read,Đánh dấu thông báo là đã đọc
+Opening the Inbox marks Activity and New followers as read. Chats keep their unread counts.,"Khi bạn mở Hộp thư, Hoạt động và Người theo dõi mới sẽ được đánh dấu là đã đọc. Số tin nhắn chưa đọc trong các cuộc trò chuyện không đổi."
+Upload to WebDAV,Tải lên WebDAV
+WebDAV folder (HTTPS),Thư mục WebDAV (HTTPS)
+Password,Mật khẩu
+Couldn't set up WebDAV. Check the folder and credentials.,Không thể thiết lập WebDAV. Kiểm tra thư mục và thông tin đăng nhập.
+Saved locally. WebDAV failed.,Đã lưu. WebDAV bị lỗi.
+Upload new gallery videos saved by Hushfeed to an HTTPS folder. Temporary failures get two retries.,"Tải các video mới mà Hushfeed lưu trong thư viện lên một thư mục HTTPS. Nếu có lỗi tạm thời, ứng dụng sẽ thử lại hai lần."
+Locked vault,Kho có khóa
+Saved to the locked vault,Đã lưu vào kho có khóa
+Copy a video to your gallery,Sao chép một video vào thư viện
+Encrypt Hushfeed videos here instead of saving to the gallery or WebDAV. LIVE recordings stay in the gallery. Export before uninstalling.,Mã hóa video Hushfeed tại đây thay vì lưu vào thư viện hoặc WebDAV. Bản ghi LIVE vẫn ở trong thư viện. Hãy xuất video trước khi gỡ cài đặt.
+Archive new posts,Lưu trữ bài đăng mới
+Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.,Nhấn Theo dõi bài mới trong bảng chia sẻ hồ sơ để lưu bài đăng công khai mới cho phép tải xuống. TikTok kiểm tra khi bạn dùng ứng dụng. Thao tác này không thêm ai vào danh sách đang theo dõi.
+Watch creator,Theo dõi bài mới
+Stop watching,Dừng theo dõi bài mới
+Stop watching a creator first,Hãy bỏ theo dõi một kênh trước
+Hide the camera button,Ẩn nút máy ảnh
+Hide the gallery button,Ẩn nút thư viện ảnh
+Hide the emoji button,Ẩn nút biểu tượng cảm xúc
+Hide the voice message button,Ẩn nút tin nhắn thoại
+Hide Try effect,Ẩn nút Dùng thử hiệu ứng
+Hide the reaction tray,Ẩn thanh cảm xúc
+Reopen the chat to update the message box.,Mở lại cuộc trò chuyện để cập nhật ô tin nhắn.
+Shared posts stay visible.,Bài đăng được chia sẻ vẫn hiển thị.
+Long press a message to see the menu without the row of emoji.,Nhấn giữ tin nhắn để xem menu mà không có hàng biểu tượng cảm xúc.
+Hide LIVEs from these creators,Ẩn LIVE của những nhà sáng tạo này
+Hide their rooms in feed posts and LIVE lists on this phone. Separate handles or user IDs with commas.,Ẩn phòng của họ trong bảng tin và danh sách LIVE trên điện thoại này. Phân tách tên hoặc ID người dùng bằng dấu phẩy.
+Start chat log,Bắt đầu ghi nhật ký trò chuyện
+Save the log before leaving this LIVE,Lưu nhật ký trước khi rời LIVE này
+Save chat log,Lưu nhật ký trò chuyện
+"Up to 2,000 visible messages without sender names.","Tối đa 2.000 tin nhắn hiển thị, không kèm tên người gửi."
+Discard chat log,Bỏ nhật ký trò chuyện
+Hide Streak Pet,Ẩn thú cưng chuỗi
+Hide the pet and its shortcuts on this device when you open a chat.,Ẩn thú cưng và các lối tắt đến thú cưng trên thiết bị này khi bạn mở cuộc trò chuyện.
+Grayscale videos,Video đen trắng
+Plays feed and search videos in black and white. The controls keep their colors. This can use more battery.,Phát video trên bảng tin và trong kết quả tìm kiếm ở chế độ đen trắng. Các nút điều khiển vẫn giữ nguyên màu sắc. Chế độ này có thể tốn pin hơn.
