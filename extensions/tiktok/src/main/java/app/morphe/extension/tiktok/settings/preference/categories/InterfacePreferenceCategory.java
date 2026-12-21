@@ -795,6 +795,9 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                         "Hide the row of LIVE and story circles across the top of the Following feed, and the pill that counts them. For You is left as it is.",
                         Settings.HIDE_FOLLOWING_LIVE_ROW
                 ));
+                addPreference(new TogglePreference(context, "Hide the story count on Following",
+                        "Hide just the story count at the top of the Following feed. The circles stay visible.",
+                        Settings.HIDE_FOLLOWING_STORY_COUNT));
             }
             addPreference(new TogglePreference(context, "Glass feed tabs",
                     "Show glass behind Following, For You and the other tabs at the top of the feed.",
@@ -1016,6 +1019,15 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     Settings.KEEP_CAPTIONS_AVAILABLE));
         }
         if (SettingsStatus.subtitleToolsEnabled) {
+            addPreference(new TogglePreference(context, "Show captions on silent or vibrate",
+                    "Show available captions when your phone is on silent or vibrate, even in Clear display.",
+                    Settings.AUTO_CAPTIONS_SILENT));
+            addPreference(new TogglePreference(context, "Show captions at low volume",
+                    "Show available captions at or below your chosen media volume, even in Clear display.",
+                    Settings.AUTO_CAPTIONS_LOW_VOLUME));
+            addPreference(new NumberInputPreference(context, "Caption volume threshold",
+                    "Use 0 for mute only. This won't change your volume.",
+                    Settings.AUTO_CAPTIONS_VOLUME_PERCENT, "%1$s%%").withSlider());
             NumberInputPreference captionSize = new NumberInputPreference(context, "Caption text size",
                     L10n.f(context, "Use 0 for TikTok's size, or %1$d to %2$d. Applies to the next caption.",
                             CaptionStyle.MIN_TEXT_SIZE, CaptionStyle.MAX_TEXT_SIZE),
@@ -1093,6 +1105,12 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "Hide the Clear display controls leaves the progress bar in sight, so you can still see and drag it.",
                     Settings.KEEP_CLEAR_DISPLAY_SEEK_BAR
             ));
+            addPreference(new TogglePreference(context, "Hide the progress bar",
+                    "Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.",
+                    Settings.HIDE_VIDEO_PROGRESS_BAR));
+            addPreference(new TogglePreference(context, "Hide the status bar in Clear display",
+                    "Hide the clock and status icons until you leave Clear display.",
+                    Settings.HIDE_STATUS_BAR_IN_CLEAR_DISPLAY));
         }
         // #232: below the controls row, which stays right under the automatic switch for #84.
         // TikTok Lite (#630) gets this row alone: its clear mode ends at each swipe otherwise.
@@ -1130,8 +1148,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new TogglePreference(
                     context,
                     "Fade out the eye",
-                    "When the controls are invisible, the eye fades away after two seconds. "
-                            + "Tap the same spot to bring everything back.",
+                    "On the main feed, the eye fades after two seconds. Tap the same spot to bring the controls back.",
                     Settings.INVISIBLE_CONTROLS_FADE_EYE
             ));
             addPreference(new TogglePreference(
@@ -1179,7 +1196,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new ChoicePreference(context, "Pill corners", Settings.GLASS_CORNERS,
                     new String[]{"Standard", "Rounder", "Fully round"},
                     new String[]{"standard", "rounder", "round"})
-                    .withNote("How round the main feed's floating pill and its glass lens are. Fully round gives them half circle ends."));
+                    .withNote("Round the corners of glass sheets, the floating bar and its lens. LIVE panels stay as they are."));
             addPreference(new TogglePreference(
                     context,
                     "Liquid glass look",
@@ -1189,7 +1206,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new ChoicePreference(context, "Glass opacity", Settings.GLASS_OPACITY,
                     new String[]{"Most see-through", "More see-through", "Standard", "Frosted"},
                     new String[]{"clear", "light", "standard", "frosted"}).withSlider()
-                    .withNote("Choose how much shows through glass sheets and the bottom bar."));
+                    .withNote("Choose how much shows through glass sheets and the bottom bar. LIVE panels stay as they are."));
             addPreference(new TogglePreference(
                     context,
                     "Glass lens on the current tab",

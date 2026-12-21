@@ -5,6 +5,7 @@
     ],
     "Accent color": [
       "accent_pick",
+      "accent_gradient_end",
       "lynx_text_pick",
       "like_pick",
       "save_pick"
@@ -666,6 +667,7 @@
       "liquid_glass_bottom_bar",
       "glass_tab_lens",
       "glass_sheets",
+      "comment_sheet_opacity",
       "glass_video_blur",
       "glass_refraction",
       "glass_edge_light",
@@ -783,6 +785,7 @@
       "live_start_quality",
       "offer_live_clear_screen",
       "keep_live_clear_screen",
+      "pinch_live_zoom",
       "hide_live_chat",
       "live_chat_translation",
       "offer_live_full_screen",
@@ -994,6 +997,8 @@
       "settings_row_picks",
       "settings_as_list",
       "settings_category_grid",
+      "settings_compact_rows",
+      "settings_material_icons",
       "settings_descriptions_under_titles",
       "startup_message",
       "startup_message_title",
@@ -1188,6 +1193,12 @@
     ]
   },
   "settings": {
+    "accent_gradient_end": {
+      "field": "ACCENT_GRADIENT_END",
+      "key": "accent_gradient_end",
+      "type": "string",
+      "default": ""
+    },
     "accent_pick": {
       "field": "ACCENT_PICK",
       "key": "accent_pick",
@@ -1967,6 +1978,14 @@
       "key": "comment_sheet_height",
       "type": "string",
       "default": "off"
+    },
+    "comment_sheet_opacity": {
+      "field": "COMMENT_SHEET_OPACITY",
+      "key": "comment_sheet_opacity",
+      "type": "integer",
+      "default": 100,
+      "minimum": 40,
+      "maximum": 100
     },
     "comment_sort_controls": {
       "field": "COMMENT_SORT_CONTROLS",
@@ -5348,6 +5367,12 @@
       "type": "boolean",
       "default": false
     },
+    "pinch_live_zoom": {
+      "field": "PINCH_LIVE_ZOOM",
+      "key": "pinch_live_zoom",
+      "type": "boolean",
+      "default": false
+    },
     "play_sdr": {
       "field": "PLAY_SDR",
       "key": "play_sdr",
@@ -5944,9 +5969,21 @@
       "type": "boolean",
       "default": false
     },
+    "settings_compact_rows": {
+      "field": "SETTINGS_COMPACT_ROWS",
+      "key": "settings_compact_rows",
+      "type": "boolean",
+      "default": false
+    },
     "settings_descriptions_under_titles": {
       "field": "SETTINGS_DESCRIPTIONS_UNDER_TITLES",
       "key": "settings_descriptions_under_titles",
+      "type": "boolean",
+      "default": false
+    },
+    "settings_material_icons": {
+      "field": "SETTINGS_MATERIAL_ICONS",
+      "key": "settings_material_icons",
       "type": "boolean",
       "default": false
     },

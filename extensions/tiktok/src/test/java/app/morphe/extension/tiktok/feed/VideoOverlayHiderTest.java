@@ -20,7 +20,11 @@ import android.widget.TextView;
 import app.morphe.extension.shared.BuildNames;
 import app.morphe.extension.shared.Utils;
 import app.morphe.extension.shared.diagnostics.HookStatus;
+import app.morphe.extension.shared.settings.PausedProcess;
+import app.morphe.extension.tiktok.blockauthor.FeedVisibility;
 import app.morphe.extension.tiktok.settings.Settings;
+import app.morphe.extension.tiktok.settings.SettingsStatus;
+import app.morphe.extension.tiktok.settings.preference.TikTokPreferenceFragment;
 
 import java.util.Arrays;
 
@@ -841,6 +845,152 @@ public class VideoOverlayHiderTest {
             Settings.HIDE_FOLLOWING_LIVE_ROW.resetToDefault();
             Settings.HIDE_FEED_SURVEYS.resetToDefault();
             VideoOverlayHider.resolveForTests("view_rootview", 0);
+            VideoOverlayHider.resolveForTests("48.3.2:jyt", 0);
+            VideoOverlayHider.resolveForTests("48.3.2:ye9", 0);
+            HookStatus.clear();
+        }
+    }
+
+    @Test
+    public void hideFollowingStoryCountLeavesTheLiveRowAvailable() {
+        boolean overlays = SettingsStatus.videoOverlaysEnabled;
+        SettingsStatus.videoOverlaysEnabled = true;
+        VideoOverlayHider.resolveForTests("48.3.2:jyt", 0x7f0a0eb1);
+        VideoOverlayHider.resolveForTests("48.3.2:ye9", 0x7f0a0eb2);
+        VideoOverlayHider.resolveForTests("48.3.2:luz", 0x7f0a0eb3);
+        FeedVisibility.resolveForTests(context.getPackageName(), "48.3.2:q7a", 0x7f0a0eb4);
+        try (var controller = Robolectric.buildActivity(Activity.class).setup().visible()) {
+            Activity activity = controller.get();
+            Utils.setContext(activity);
+            FrameLayout feed = new FrameLayout(activity);
+            View row = new FrameLayout(activity);
+            row.setId(0x7f0a0eb1);
+            feed.addView(row);
+            View pill = new FrameLayout(activity);
+            pill.setId(0x7f0a0eb2);
+            feed.addView(pill);
+            View liveButton = new View(activity);
+            liveButton.setId(0x7f0a0eb3);
+            feed.addView(liveButton);
+            View home = new View(activity);
+            home.setId(0x7f0a0eb4);
+            home.setSelected(true);
+            feed.addView(home);
+            activity.setContentView(feed);
+
+            assertEquals(Boolean.FALSE, Settings.HIDE_FOLLOWING_STORY_COUNT.defaultValue);
+            Settings.HIDE_FOLLOWING_STORY_COUNT.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals("the count stayed on Following", View.GONE, pill.getVisibility());
+            assertEquals(View.VISIBLE, row.getVisibility());
+            assertEquals(View.VISIBLE, liveButton.getVisibility());
+            assertTrue(FeedOverlayControls.skylightShown(true));
+            assertFalse(FeedOverlayControls.skylightShown(false));
+
+            pill.setVisibility(View.VISIBLE);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals("TikTok showed the count again", View.GONE, pill.getVisibility());
+            PausedProcess.set(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.VISIBLE, pill.getVisibility());
+            PausedProcess.set(false);
+            home.setSelected(false);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals("another tab lost its button", View.VISIBLE, pill.getVisibility());
+            home.setSelected(true);
+
+            Settings.HIDE_FOLLOWING_LIVE_ROW.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.GONE, row.getVisibility());
+            assertEquals(View.GONE, pill.getVisibility());
+            Settings.HIDE_FOLLOWING_LIVE_ROW.save(false);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.VISIBLE, row.getVisibility());
+            assertEquals(View.GONE, pill.getVisibility());
+
+            feed.removeView(pill);
+            View replacement = new FrameLayout(activity);
+            replacement.setId(pill.getId());
+            replacement.setVisibility(View.INVISIBLE);
+            feed.addView(replacement);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.GONE, replacement.getVisibility());
+            Settings.HIDE_FOLLOWING_STORY_COUNT.save(false);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.INVISIBLE, replacement.getVisibility());
+        } finally {
+            PausedProcess.set(false);
+            SettingsStatus.videoOverlaysEnabled = overlays;
+            Settings.HIDE_FOLLOWING_LIVE_ROW.resetToDefault();
+            Settings.HIDE_FOLLOWING_STORY_COUNT.resetToDefault();
+            VideoOverlayHider.resolveForTests("48.3.2:jyt", 0);
+            VideoOverlayHider.resolveForTests("48.3.2:ye9", 0);
+            VideoOverlayHider.resolveForTests("48.3.2:luz", 0);
+            FeedVisibility.resolveForTests(context.getPackageName(), "48.3.2:q7a", 0);
+            HookStatus.clear();
+        }
+    }
+
+    @Test
+    public void theFollowingCountStaysHiddenWhenTikTokShowsItAfterFolding() {
+        checkFollowingCountRefresh(true);
+    }
+
+    @Test
+    public void theFollowingCountSwitchTakesEffectWithoutAnotherLayout() {
+        checkFollowingCountRefresh(false);
+    }
+
+    private void checkFollowingCountRefresh(boolean lateShow) {
+        boolean overlays = SettingsStatus.videoOverlaysEnabled;
+        SettingsStatus.videoOverlaysEnabled = true;
+        VideoOverlayHider.resolveForTests("48.3.2:jyt", 0x7f0a0eb1);
+        VideoOverlayHider.resolveForTests("48.3.2:ye9", 0x7f0a0eb2);
+        try (var controller = Robolectric.buildActivity(Activity.class).setup().visible()) {
+            Activity activity = controller.get();
+            Utils.setContext(activity);
+            FrameLayout feed = new FrameLayout(activity);
+            View row = new FrameLayout(activity);
+            row.setId(0x7f0a0eb1);
+            feed.addView(row);
+            View pill = new FrameLayout(activity);
+            pill.setId(0x7f0a0eb2);
+            feed.addView(pill);
+            activity.setContentView(feed);
+            Settings.HIDE_FOLLOWING_STORY_COUNT.save(lateShow);
+            VideoOverlayHider.install(activity);
+            var main = org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper());
+            main.idle();
+            VideoOverlayHider.refresh();
+            main.idleFor(500, java.util.concurrent.TimeUnit.MILLISECONDS);
+            assertEquals(lateShow ? View.GONE : View.VISIBLE, pill.getVisibility());
+
+            if (lateShow) {
+                // The bubble animation starts by making its hidden container visible again.
+                pill.setVisibility(View.VISIBLE);
+                main.idleFor(500, java.util.concurrent.TimeUnit.MILLISECONDS);
+                assertEquals("a later show survived the layout", View.GONE, pill.getVisibility());
+            } else {
+                var page = new TikTokPreferenceFragment() {
+                    void changeCount(boolean hidden) {
+                        var toggle = new android.preference.SwitchPreference(activity);
+                        toggle.setChecked(hidden);
+                        syncSettingWithPreference(toggle, Settings.HIDE_FOLLOWING_STORY_COUNT, false);
+                    }
+                };
+                page.changeCount(true);
+                main.idle();
+                assertTrue(Settings.HIDE_FOLLOWING_STORY_COUNT.get());
+                assertEquals("the switch left the count visible", View.GONE, pill.getVisibility());
+                main.idleFor(500, java.util.concurrent.TimeUnit.MILLISECONDS);
+                page.changeCount(false);
+                main.idle();
+                assertEquals("the switch left the count hidden", View.VISIBLE, pill.getVisibility());
+            }
+            assertEquals(View.VISIBLE, row.getVisibility());
+        } finally {
+            SettingsStatus.videoOverlaysEnabled = overlays;
+            Settings.HIDE_FOLLOWING_STORY_COUNT.resetToDefault();
             VideoOverlayHider.resolveForTests("48.3.2:jyt", 0);
             VideoOverlayHider.resolveForTests("48.3.2:ye9", 0);
             HookStatus.clear();
@@ -3418,6 +3568,105 @@ public class VideoOverlayHiderTest {
      * bar shares its id with the one TikTok draws outside Clear display, and they come back the
      * moment TikTok takes the bar down, under Pause, or with the switch off.
      */
+    @Test
+    public void hideVideoProgressDoesNotNeedTheExitButtonAndKeepsTheDragTarget() {
+        boolean enabled = SettingsStatus.videoOverlaysEnabled;
+        SettingsStatus.videoOverlaysEnabled = true;
+        VideoOverlayHider.resolveForTests("video_seek_bar", 0x7f0a0ec1);
+        VideoOverlayHider.resolveForTests("48.3.2:ow1", 0x7f0a0ec2);
+        VideoOverlayHider.resolveForTests("48.3.2:fyu", 0x7f0a0ec3);
+        try (var controller = Robolectric.buildActivity(Activity.class).setup().visible()) {
+            Activity activity = controller.get();
+            Utils.setContext(activity);
+            FrameLayout root = new FrameLayout(activity);
+            View seek = new View(activity);
+            seek.setId(0x7f0a0ec1);
+            seek.setClickable(true);
+            root.addView(seek);
+            FrameLayout loading = new FrameLayout(activity);
+            View line = new View(activity);
+            line.setId(0x7f0a0ec2);
+            loading.addView(line);
+            root.addView(loading);
+            activity.setContentView(root);
+
+            Settings.HIDE_VIDEO_PROGRESS_BAR.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0f, seek.getAlpha(), 0f);
+            assertTrue(seek.isShown() && seek.isClickable());
+            assertEquals(0f, loading.getAlpha(), 0f);
+            seek.setAlpha(.7f);
+            root.getViewTreeObserver().dispatchOnPreDraw();
+            assertEquals(0f, seek.getAlpha(), 0f);
+
+            View exit = new View(activity);
+            exit.setId(0x7f0a0ec3);
+            root.addView(exit);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(View.VISIBLE, exit.getVisibility());
+            Settings.HIDE_CLEAR_DISPLAY_CONTROLS.save(true);
+            Settings.KEEP_CLEAR_DISPLAY_SEEK_BAR.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0f, seek.getAlpha(), 0f);
+            PausedProcess.set(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(.7f, seek.getAlpha(), 0f);
+            assertEquals(1f, loading.getAlpha(), 0f);
+            PausedProcess.set(false);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0f, seek.getAlpha(), 0f);
+            Settings.HIDE_VIDEO_PROGRESS_BAR.save(false);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(.7f, seek.getAlpha(), 0f);
+        } finally {
+            PausedProcess.set(false);
+            Settings.HIDE_CLEAR_DISPLAY_CONTROLS.save(false);
+            Settings.KEEP_CLEAR_DISPLAY_SEEK_BAR.save(false);
+            Settings.HIDE_VIDEO_PROGRESS_BAR.save(false);
+            SettingsStatus.videoOverlaysEnabled = enabled;
+        }
+    }
+
+    @Test
+    public void statusBarOnlyFollowsTheLiveClearDisplayAndRetainsTheGlobalChoice() {
+        boolean enabled = SettingsStatus.videoOverlaysEnabled;
+        SettingsStatus.videoOverlaysEnabled = true;
+        int full = View.SYSTEM_UI_FLAG_FULLSCREEN;
+        try (var controller = Robolectric.buildActivity(Activity.class).setup().visible()) {
+            Activity activity = controller.get();
+            Utils.setContext(activity);
+            View decor = activity.getWindow().getDecorView();
+            Settings.HIDE_STATUS_BAR_IN_CLEAR_DISPLAY.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0, decor.getSystemUiVisibility() & full);
+            app.morphe.extension.tiktok.cleardisplay.RememberClearDisplayPatch
+                    .rememberClearDisplayEvent(new ClearEvent(true, 0));
+            Settings.CLEAR_DISPLAY.save(false);
+            VideoOverlayHider.applyTo(activity);
+            assertNotEquals(0, decor.getSystemUiVisibility() & full);
+            PausedProcess.set(true);
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0, decor.getSystemUiVisibility() & full);
+            PausedProcess.set(false);
+            VideoOverlayHider.applyTo(activity);
+            assertNotEquals(0, decor.getSystemUiVisibility() & full);
+            app.morphe.extension.tiktok.cleardisplay.RememberClearDisplayPatch
+                    .rememberClearDisplayEvent(new ClearEvent(false, 2));
+            VideoOverlayHider.applyTo(activity);
+            assertEquals(0, decor.getSystemUiVisibility() & full);
+            Settings.HIDE_STATUS_BAR.save(true);
+            VideoOverlayHider.applyTo(activity);
+            assertNotEquals(0, decor.getSystemUiVisibility() & full);
+        } finally {
+            PausedProcess.set(false);
+            Settings.HIDE_STATUS_BAR.save(false);
+            Settings.HIDE_STATUS_BAR_IN_CLEAR_DISPLAY.save(false);
+            app.morphe.extension.tiktok.cleardisplay.RememberClearDisplayPatch
+                    .rememberClearDisplayEvent(new ClearEvent(false, 2));
+            SettingsStatus.videoOverlaysEnabled = enabled;
+        }
+    }
+
     @Test
     public void theClearDisplayControlsGoOnlyWhileTikTokShowsThem() {
         int exitId = 0x7f0a0c01;

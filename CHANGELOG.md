@@ -43,6 +43,34 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* Japanese and Chinese post times now put AM or PM before the hour on a 12-hour clock.
+* Import rejects time zones with hidden control characters and keeps your previous Undo.
+* Changing your local badge picture now updates it beside your username even without a display name.
+* You can hide the progress bar on videos or hide the status bar just in Clear display.
+* The push delivery report counts LIVE alerts TikTok skipped before notification handling.
+* You can delete Activity and system notifications together. Switching accounts cancels the countdown.
+* Clear old profile views on this phone and restore them later. New visits still appear.
+* You can hide your profile photo on this phone without changing it for everyone else.
+* Tall photos keep their edges when you open Clear display, swipe and return to the feed.
+* Captions can turn on automatically when your phone is on silent, vibrate or low volume.
+* You can hide the story count on Following and keep the circles.
+* Glass settings now say which panels they change.
+* With Stop video looping on, tap once to replay a finished video.
+* Hide follower notifications now works with custom notification sounds too.
+* Hide Settings and privacy rows now lists Close Friends in the right place and uses the names you see in TikTok.
+* Preview a video from your gallery on the camera or LIVE setup screen. Only you can see it.
+* Turn on Story Highlights under Profile to bring back the missing row on eligible accounts.
+* If your Material You icon still shows the old colors after a wallpaper or dark mode change, your launcher may have kept a copy. The new colors appear when it refreshes the icon.
+* Hold Record in a LIVE to schedule up to two streams. They can keep recording when you leave. Stop either one from the notification.
+* Delete watched offline videos now runs even when TikTok skips its usual cleanup at startup.
+* The Offline videos picker now includes your best quality saves when it estimates how much space a custom limit needs.
+* Video playback quality can now pick 1080p when TikTok lists the resolution separately from the stream name.
+* For You can load another page when the first batch falls short of your preload count.
+* Turn on Pinch to zoom in LIVEs under Playback to hide chat while you zoom in on a portrait stream. Lift a finger to bring chat back.
+* Use Comment sheet opacity in Comments to see the video behind the list. Set it back to 100% for the usual look.
+* Don't start the first video now leaves other apps' music playing until you tap to start the feed.
+* Button gradient lets you pick a second color for TikTok's primary buttons. Leave it off to keep a solid color.
+* In Colors and language, you can make settings rows more compact or switch the category icons to Material.
 * Top, Back and End stay visible while TalkBack or the keyboard is on a grid button.
 * Restoring a backup updates the saved sticker shown in Inbox. Opening Inbox or Share sheet no longer interrupts TalkBack with a settings error.
 * You can find Grayscale videos in Playback and search even if you install it on its own.
