@@ -43,6 +43,10 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* See-through bars now fill 9:16 videos edge to edge on phones using gesture navigation too (#145).
+* You can now hide TikTok's floating Auto scroll icon on videos without removing Auto scroll from the hold menu (#732).
+* You can now fade TikTok's top tabs and bottom bar independently in Feed screen (#145).
+* With the time or bigger handle on, TalkBack can move playback along the progress bar.
 * Shop images can load through a proxy that requires a password.
 * Local addresses stay off your proxy, even when you switch networks.
 * After changing a comment filter, use the restart button to refresh comments TikTok already loaded.

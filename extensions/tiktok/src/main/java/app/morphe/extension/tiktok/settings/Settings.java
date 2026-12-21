@@ -1536,6 +1536,12 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting AUTO_ADVANCE_HIDE_PANEL_ACTION = new BooleanSetting(
             "auto_advance_hide_panel_action", FALSE, true);
     /**
+     * Hides TikTok's floating Auto scroll icon on videos (and the tablet/foldable on-video switch)
+     * without removing Auto scroll from the press-and-hold menu (#732).
+     */
+    public static final BooleanSetting AUTO_ADVANCE_HIDE_INDICATOR = new BooleanSetting(
+            "auto_advance_hide_indicator", FALSE, true);
+    /**
      * Shows TikTok's own Auto scroll row in the press-and-hold menu, for accounts outside its
      * rollout, without Auto-advance (#674, #638). Auto-advance shows the row too, but it also turns
      * auto scroll on by itself every time TikTok starts; with this alone nothing scrolls until you
@@ -1794,6 +1800,18 @@ public class Settings extends BaseSettings {
      */
     public static final IntegerSetting FADE_CAPTION_OPACITY =
             new IntegerSetting("fade_caption_opacity", 100).withRange(0, 100);
+    /**
+     * Independent opacity for the top feed tabs on the main feed (#145). 100 leaves the tabs to
+     * FADE_CONTROLS_OPACITY; lower values draw them at that level while still taking taps.
+     */
+    public static final IntegerSetting FADE_TOP_TABS_OPACITY =
+            new IntegerSetting("fade_top_tabs_opacity", 100).withRange(10, 100);
+    /**
+     * Independent opacity for the bottom tab bar on the main feed (#145). 100 leaves the bar to
+     * FADE_CONTROLS_OPACITY; lower values draw it at that level while still taking taps.
+     */
+    public static final IntegerSetting FADE_BOTTOM_BAR_OPACITY =
+            new IntegerSetting("fade_bottom_bar_opacity", 100).withRange(10, 100);
     /**
      * Whether a fade between 0 and 100 keeps the controls in sight in Clear display (#84). Off,
      * Clear display takes them away as it does at 100, and the fade only reaches them outside it,
