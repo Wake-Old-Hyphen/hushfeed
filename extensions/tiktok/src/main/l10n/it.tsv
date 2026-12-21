@@ -1141,7 +1141,6 @@ Sound position	Posizione nel suono
 %1$s of %2$s	%1$s di %2$s
 Show the progress bar thumbnail	Mostra la miniatura nella barra di avanzamento
 Show the whole Activity and New followers lists instead of stopping at a View all button.	Mostra le liste complete "Attività" e "Nuovi follower" invece di fermarti al pulsante "Visualizza tutto".
-Show the whole video instead of cropping it to the window. Nothing changes on a tall phone, where it already fits. On a folding phone opened up, a squarer screen or a split view the sides or the ends stop being cut off. Photo slideshows get the same treatment on a squarer screen.	Mostra il video per intero invece di ritagliarlo nella finestra. Su un telefono molto allungato non cambia nulla, perché il video ci rientra già. Su un telefono pieghevole aperto, uno schermo più quadrato o in una visualizzazione divisa, i lati o le estremità non vengono più tagliati. Le presentazioni di foto ricevono lo stesso trattamento su uno schermo più quadrato.
 Show what is left of the budget	Mostra quanto resta del budget
 Show when the camera or microphone is in use	Mostra quando la fotocamera o il microfono sono in uso
 Show where a video was posted	Mostra da dove è stato pubblicato un video
@@ -4578,3 +4577,21 @@ Hide the progress bar	Nascondi la barra di avanzamento
 Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.	Nasconde la linea sui video anche nella vista pulita. Puoi ancora trascinare il dito per andare avanti o indietro. Questa opzione ha la precedenza su «Mantieni la barra di avanzamento».
 Hide the status bar in Clear display	Nascondi la barra di stato nella vista pulita
 Hide the clock and status icons until you leave Clear display.	Nasconde l'ora e le icone di stato finché non esci dalla vista pulita.
+Full screen	Schermo intero
+Couldn't open full screen.	Impossibile aprire il video a schermo intero.
+Move Full screen to the hold menu	Sposta Schermo intero nel menu di pressione prolungata
+Hide the floating button. Press and hold a video to open it in landscape, even if it's vertical or square.	Nasconde il pulsante mobile. Tieni premuto un video per aprirlo in orizzontale, anche se è verticale o quadrato.
+For You tab name	Nome della scheda «Per te»
+Following tab name	Nome della scheda «Seguiti»
+Leave this blank to keep TikTok's name.	Lascia vuoto questo campo per mantenere il nome usato da TikTok.
+Hide the line under the selected feed tab	Nascondi la linea sotto la scheda del feed selezionata
+The tab names stay visible.	I nomi delle schede restano visibili.
+Right column colors	Colori della colonna destra
+Native	Colori originali di TikTok
+Black icons	Icone nere
+Black icons and counts	Icone e numeri in nero
+Black LIVE button	Pulsante LIVE nero
+Use black for the LIVE icon above the feed.	Mostra in nero l'icona LIVE sopra il feed.
+Black feed tab names	Nomi delle schede in nero
+Show For You and Following in black.	Mostra Per te e Seguiti in nero.
+TikTok can crop the sides even on a tall phone. Turn this on to see the whole video. It also fits photo slideshows on squarer screens.	TikTok può tagliare i lati del video anche sui telefoni con lo schermo allungato. Attiva questa opzione per vedere il video per intero. Sugli schermi più squadrati adatta anche le presentazioni di foto.

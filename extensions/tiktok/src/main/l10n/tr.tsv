@@ -1159,7 +1159,6 @@ Sound position	Sesteki konum
 Show the progress bar thumbnail	İlerleme çubuğu küçük resmini göster
 Show the search entry inside TikTok's LIVE drawer, where available. This doesn't add a search box to video comments.	TikTok'un CANLI çekmecesindeki arama girişini, mümkün olan yerlerde göster. Bu, video yorumlarına bir arama kutusu eklemez.
 Show the whole Activity and New followers lists instead of stopping at a View all button.	Tümünü gör düğmesinde durmak yerine Etkinlik ve Yeni takipçiler listelerinin tamamını göster.
-Show the whole video instead of cropping it to the window. Nothing changes on a tall phone, where it already fits. On a folding phone opened up, a squarer screen or a split view the sides or the ends stop being cut off. Photo slideshows get the same treatment on a squarer screen.	Videoyu pencereye sığsın diye kırpmak yerine tamamını göster. Videonun zaten sığdığı uzun telefonlarda hiçbir şey değişmez. Açılmış katlanabilir bir telefonda, kareye yakın bir ekranda veya bölünmüş görünümde kenarlar ya da uçlar artık kesilmez. Fotoğraf slayt gösterileri daha kareye yakın bir ekranda aynı şekilde işlenir.
 Show what is left of the budget	Bütçeden kalanı göster
 Show when the camera or microphone is in use	Kamera veya mikrofon kullanılırken göster
 Show where a video was posted	Videonun nerede paylaşıldığını göster
@@ -4578,3 +4577,21 @@ Hide the progress bar	İlerleme çubuğunu gizle
 Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.	Videolardaki çizgiyi Temiz ekranda bile gizler. Parmağını sürükleyerek videoyu hâlâ ileri veya geri sarabilirsin. Bu ayar “İlerleme çubuğunu koru” ayarından önceliklidir.
 Hide the status bar in Clear display	Temiz ekranda durum çubuğunu gizle
 Hide the clock and status icons until you leave Clear display.	Temiz ekrandan çıkana kadar saati ve durum simgelerini gizler.
+Full screen	Tam ekran
+Couldn't open full screen.	Tam ekran açılamadı.
+Move Full screen to the hold menu	Tam ekranı basılı tutma menüsüne taşı
+Hide the floating button. Press and hold a video to open it in landscape, even if it's vertical or square.	Yüzen düğmeyi gizler. Videoyu yatay modda açmak için üzerine basılı tut. Bu, dikey ve kare videolarda da çalışır.
+For You tab name	“Senin İçin” sekmesinin adı
+Following tab name	“Takip Edilenler” sekmesinin adı
+Leave this blank to keep TikTok's name.	TikTok'taki adı korumak için bu alanı boş bırakın.
+Hide the line under the selected feed tab	Seçili akış sekmesinin altındaki çizgiyi gizle
+The tab names stay visible.	Sekme adları görünmeye devam eder.
+Right column colors	Sağ sütun renkleri
+Native	TikTok'un kendi renkleri
+Black icons	Siyah simgeler
+Black icons and counts	Siyah simgeler ve sayılar
+Black LIVE button	Siyah LIVE düğmesi
+Use black for the LIVE icon above the feed.	Akışın üstündeki LIVE simgesini siyah göster.
+Black feed tab names	Siyah akış sekmesi adları
+Show For You and Following in black.	Sizin İçin ve Takip Edilenler sekmelerini siyah göster.
+TikTok can crop the sides even on a tall phone. Turn this on to see the whole video. It also fits photo slideshows on squarer screens.	TikTok, uzun ekranlı telefonlarda bile videonun kenarlarını kırpabilir. Videonun tamamını görmek için bu seçeneği açın. Kareye yakın ekranlarda fotoğraf slayt gösterilerini de ekrana sığdırır.

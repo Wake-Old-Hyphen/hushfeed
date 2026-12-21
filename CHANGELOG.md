@@ -43,6 +43,17 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* After changing a comment filter, use the restart button to refresh comments TikTok already loaded.
+* Videos and LIVEs stay in view as they shrink into picture-in-picture. Android could briefly cover them with the app icon.
+* If text gets cut off on a tall phone, turn on Fit the video to the screen in Playback.
+* You can rename For You and Following, hide the underline or turn the buttons on the right black.
+* Comments stay open when you unfold your phone.
+* A single tap no longer starts the vehicle motion cues.
+* For You keeps playing the current video when a new batch matches your caption or recommendation filters.
+* The mobile video quality limit now uses your current connection when you turn it on.
+* Playback skips account checks when both watch history options are off.
+* App settings now open when Story Highlights is the only option you picked.
+* You can move Full screen to the menu you get by holding a video.
 * Japanese and Chinese post times now put AM or PM before the hour on a 12-hour clock.
 * Import rejects time zones with hidden control characters and keeps your previous Undo.
 * Changing your local badge picture now updates it beside your username even without a display name.

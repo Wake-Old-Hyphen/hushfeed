@@ -124,7 +124,8 @@ public class FeedScreenCoverageTest {
         // Right column. The rail lives in each video's cell, which the overlay walk reaches in
         // both windows (#47). A LIVE room has its own screen with no rail.
         for (String rail : new String[]{"hide_rail_follow", "hide_rail_like", "hide_rail_comments",
-                "hide_rail_favourite", "hide_rail_share", "hide_rail_music", "hide_rail_counts"}) {
+                "hide_rail_favourite", "hide_rail_share", "hide_rail_music", "hide_rail_counts",
+                "feed_button_color"}) {
             put(rail, YES, YES, NONE);
         }
         put("hide_feed_action_bar", YES, YES, NONE);
@@ -251,12 +252,14 @@ public class FeedScreenCoverageTest {
         // Around the video. The LIVE button and the side menu button are the home toolbar's,
         // which an opened video doesn't have.
         put("hide_live_entrance", YES, NONE, NONE);
+        put("black_live_button", YES, NONE, NONE);
         put("hide_feed_sidebar_button", YES, NONE, NONE);
         // The swipe to that same side menu, which an opened video doesn't have (#213).
         put("disable_feed_sidebar_swipe", YES, NONE, NONE);
         // Whether an opened video shows a search button of its own is the open part.
         put("hide_feed_search_button", YES, UNCHECKED, NONE);
         put("hide_fullscreen_button", YES, YES, NONE);
+        put("full_screen_in_hold_menu", YES, YES, NONE);
         put("hide_feed_report_button", YES, YES, NONE);
         put("hide_location_labels", YES, YES, NONE);
         put("hide_creation_tags", YES, YES, NONE);

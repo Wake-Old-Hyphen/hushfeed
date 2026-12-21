@@ -1141,7 +1141,6 @@ Sound position	ตำแหน่งในเสียง
 %1$s of %2$s	%1$s จาก %2$s
 Show the progress bar thumbnail	แสดงรูปตัวอย่างขนาดย่อในแถบความคืบหน้า
 Show the whole Activity and New followers lists instead of stopping at a View all button.	แสดงรายการ "กิจกรรม" และ "ผู้ติดตามใหม่" ทั้งหมดแทนที่จะหยุดอยู่ที่ปุ่ม "ดูทั้งหมด"
-Show the whole video instead of cropping it to the window. Nothing changes on a tall phone, where it already fits. On a folding phone opened up, a squarer screen or a split view the sides or the ends stop being cut off. Photo slideshows get the same treatment on a squarer screen.	แสดงวิดีโอแบบเต็มแทนที่จะครอบตัดให้พอดีกับหน้าต่าง จะไม่มีการเปลี่ยนแปลงใด ๆ บนโทรศัพท์ทรงสูงที่พอดีอยู่แล้ว แต่บนโทรศัพท์พับที่กางออก หน้าจอทรงสี่เหลี่ยมจัตุรัส หรือมุมมองแบ่งหน้าจอ ด้านข้างหรือขอบบนล่างจะไม่ถูกตัดออกอีกต่อไป และการแสดงสไลด์รูปภาพจะได้รับการปรับแบบเดียวกันบนหน้าจอทรงสี่เหลี่ยมจัตุรัส
 Show what is left of the budget	แสดงงบประมาณที่เหลืออยู่
 Show when the camera or microphone is in use	แสดงเมื่อมีการใช้งานกล้องหรือไมโครโฟน
 Show where a video was posted	แสดงประเทศที่โพสต์วิดีโอ
@@ -4581,3 +4580,21 @@ Hide the progress bar	ซ่อนแถบความคืบหน้า
 Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.	ซ่อนเส้นบนวิดีโอแม้จะเปิดโหมดล้างหน้าจอ คุณยังลากเพื่อเลื่อนไปยังช่วงที่ต้องการได้ การตั้งค่านี้มีผลเหนือกว่า “เก็บแถบความคืบหน้าไว้”
 Hide the status bar in Clear display	ซ่อนแถบสถานะในโหมดล้างหน้าจอ
 Hide the clock and status icons until you leave Clear display.	ซ่อนนาฬิกาและไอคอนสถานะจนกว่าคุณจะออกจากโหมดล้างหน้าจอ
+Full screen	เต็มหน้าจอ
+Couldn't open full screen.	เปิดโหมดเต็มหน้าจอไม่ได้
+Move Full screen to the hold menu	ย้ายปุ่มเต็มหน้าจอไปที่เมนูกดค้าง
+Hide the floating button. Press and hold a video to open it in landscape, even if it's vertical or square.	ซ่อนปุ่มลอย กดวิดีโอค้างไว้เพื่อเปิดในแนวนอน แม้ว่าวิดีโอจะเป็นแนวตั้งหรือสี่เหลี่ยมจัตุรัส
+For You tab name	ชื่อแท็บ “สำหรับคุณ”
+Following tab name	ชื่อแท็บ “กำลังติดตาม”
+Leave this blank to keep TikTok's name.	เว้นว่างไว้เพื่อใช้ชื่อเดิมของ TikTok
+Hide the line under the selected feed tab	ซ่อนเส้นใต้แท็บฟีดที่เลือก
+The tab names stay visible.	ชื่อแท็บจะยังคงแสดงอยู่
+Right column colors	สีคอลัมน์ขวา
+Native	สีเดิมของ TikTok
+Black icons	ไอคอนสีดำ
+Black icons and counts	ไอคอนและตัวเลขสีดำ
+Black LIVE button	ปุ่ม LIVE สีดำ
+Use black for the LIVE icon above the feed.	แสดงไอคอน LIVE เหนือฟีดเป็นสีดำ
+Black feed tab names	ชื่อแท็บฟีดสีดำ
+Show For You and Following in black.	แสดง «สำหรับคุณ» และ «กำลังติดตาม» เป็นสีดำ
+TikTok can crop the sides even on a tall phone. Turn this on to see the whole video. It also fits photo slideshows on squarer screens.	TikTok อาจตัดขอบด้านข้างของวิดีโอแม้จะใช้โทรศัพท์จอยาว เปิดตัวเลือกนี้เพื่อดูวิดีโอได้เต็มภาพ บนหน้าจอที่เกือบเป็นรูปสี่เหลี่ยมจัตุรัส ตัวเลือกนี้จะปรับสไลด์รูปภาพให้พอดีจอด้วย
