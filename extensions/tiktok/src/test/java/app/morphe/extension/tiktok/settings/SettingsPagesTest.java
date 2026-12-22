@@ -1770,14 +1770,18 @@ public class SettingsPagesTest {
             ListView list = page.getView().findViewById(android.R.id.list);
 
             int removeAds = positionOf(list, Settings.REMOVE_ADS.key);
+            int commission = positionOf(list, Settings.HIDE_CREATOR_COMMISSION.key);
             int partnerships = positionOf(list, Settings.HIDE_PAID_PARTNERSHIP.key);
             int promotionalMusic = positionOf(list, Settings.HIDE_PROMOTIONAL_MUSIC.key);
+            int onProfiles = positionOf(list, Settings.HIDE_PROMOTION_ON_PROFILES.key);
             int shop = positionOf(list, Settings.HIDE_SHOP.key);
             assertTrue(removeAds >= 0);
-            assertEquals(removeAds + 1, partnerships);
+            assertEquals(removeAds + 1, commission);
+            assertEquals(commission + 1, partnerships);
             assertEquals(partnerships + 1, promotionalMusic);
+            assertEquals(promotionalMusic + 1, onProfiles);
             assertTrue("the ad controls were scattered among unrelated post types",
-                    promotionalMusic < shop);
+                    onProfiles < shop);
         }
     }
 
@@ -3288,6 +3292,33 @@ assertEquals(View.LAYOUT_DIRECTION_RTL, configuration.getLayoutDirection());
         } finally {
             Settings.DOUBLE_TAP_SPLIT_ZONES.resetToDefault();
             SettingsStatus.doubleTapEnabled = doubleTap;
+        }
+    }
+
+    /** #755: the switch that takes the pull-down lock out and the one that forces it on can't both stay on. */
+    @Test public void theTwoSpeedLockSwitchesTurnEachOtherOff() throws Exception {
+        boolean lock = SettingsStatus.longPressSpeedLockEnabled;
+        try (var owner = Robolectric.buildActivity(PageActivity.class).setup().visible()) {
+            Activity activity = owner.get();
+            Utils.setContext(activity);
+            SettingsStatus.longPressSpeedLockEnabled = true;
+            Settings.ENABLE_LONG_PRESS_SPEED_LOCK.save(true);
+            Preference off = findPreference(attachSection(activity, "PLAYBACK").getPreferenceScreen(),
+                    "Turn off the pull-down speed lock");
+            assertNotNull("the row is not on Playback", off);
+            off.getOnPreferenceChangeListener().onPreferenceChange(off, true);
+            assertFalse(Settings.ENABLE_LONG_PRESS_SPEED_LOCK.savedValue());
+
+            Settings.DISABLE_LONG_PRESS_SPEED_LOCK.save(true);
+            Preference on = findPreference(attachSection(activity, "INTERFACE").getPreferenceScreen(),
+                    "Lock the hold speed with a pull down");
+            assertNotNull("the row is not on Feed screen", on);
+            on.getOnPreferenceChangeListener().onPreferenceChange(on, true);
+            assertFalse(Settings.DISABLE_LONG_PRESS_SPEED_LOCK.savedValue());
+        } finally {
+            Settings.ENABLE_LONG_PRESS_SPEED_LOCK.resetToDefault();
+            Settings.DISABLE_LONG_PRESS_SPEED_LOCK.resetToDefault();
+            SettingsStatus.longPressSpeedLockEnabled = lock;
         }
     }
 

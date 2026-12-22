@@ -162,6 +162,10 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new ChoicePreference(context, "Right column colors", Settings.FEED_BUTTON_COLOR,
                     new String[]{"Native", "Black icons", "Black icons and counts"},
                     new String[]{"default", "black", "black_counts"}));
+            addPreference(new TogglePreference(context, "Outlined video buttons",
+                    "Draw Like, Comments, Save and Share as outlines. A video you've liked or saved "
+                            + "fills its button in with the usual color. Works with Right column colors.",
+                    Settings.OUTLINE_FEED_BUTTONS));
         }
         // TikTok 47.1.4 holds the disc still by default (#68); these answer the setting that does.
         if (SettingsStatus.musicDiscSpinEnabled) {
@@ -1147,13 +1151,13 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new NumberInputPreference(
                     context,
                     "Fade the top tabs",
-                    "Draws the top tabs over the video at this level, and they still take taps. At 100 they follow Fade the video controls.",
+                    "Draws the top tabs over the feed at this level, and they still take taps. At 100 they follow Fade the video controls.",
                     Settings.FADE_TOP_TABS_OPACITY, "%1$s%%"
             ).withSlider());
             addPreference(new NumberInputPreference(
                     context,
                     "Fade the bottom bar",
-                    "Draws the bottom tab bar over the video at this level, and it still takes taps. At 100 it follows Fade the video controls.",
+                    "Draws the bottom tab bar over the feed at this level, and it still takes taps. At 100 it follows Fade the video controls.",
                     Settings.FADE_BOTTOM_BAR_OPACITY, "%1$s%%"
             ).withSlider());
             addPreference(new TogglePreference(
@@ -1516,13 +1520,19 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
         // Three more long presses, each its own patch. They sat under Player on the App page,
         // two pages away from the Long press row they belong beside.
         if (SettingsStatus.longPressSpeedLockEnabled) {
-            addPreference(new TogglePreference(
+            TogglePreference locked = new TogglePreference(
                     context,
                     "Lock the hold speed with a pull down",
                     "Use TikTok's own hold, pull down and release gesture to keep playing at the hold speed, "
                             + "2x unless Playback sets another.",
                     Settings.ENABLE_LONG_PRESS_SPEED_LOCK
-            ));
+            );
+            // Playback's switch that takes the lock out is its opposite (#755).
+            locked.setOnPreferenceChangeListener((preference, value) -> {
+                if (Boolean.TRUE.equals(value)) Settings.DISABLE_LONG_PRESS_SPEED_LOCK.save(false);
+                return true;
+            });
+            addPreference(locked);
         }
         if (SettingsStatus.disableLongPressQuickShareEnabled) {
             addPreference(new TogglePreference(

@@ -125,7 +125,7 @@ public class FeedScreenCoverageTest {
         // both windows (#47). A LIVE room has its own screen with no rail.
         for (String rail : new String[]{"hide_rail_follow", "hide_rail_like", "hide_rail_comments",
                 "hide_rail_favourite", "hide_rail_share", "hide_rail_music", "hide_rail_counts",
-                "feed_button_color"}) {
+                "feed_button_color", "outline_feed_buttons"}) {
             put(rail, YES, YES, NONE);
         }
         put("hide_feed_action_bar", YES, YES, NONE);
@@ -610,14 +610,14 @@ public class FeedScreenCoverageTest {
         int cellId = 0x7f0a1c01;
         Map<String, Integer> ids = new LinkedHashMap<>();
         ids.put("desc", 0x7f0a1c02);
-        ids.put("48.3.2:pq2", 0x7f0a1c03);
-        ids.put("48.3.2:n1g", 0x7f0a1c04);
-        ids.put("48.3.2:gwf", 0x7f0a1c05);
+        ids.put("48.3.3:pq2", 0x7f0a1c03);
+        ids.put("48.3.3:n1g", 0x7f0a1c04);
+        ids.put("48.3.3:gwf", 0x7f0a1c05);
         Map<BooleanSetting, String> switches = new LinkedHashMap<>();
         switches.put(Settings.HIDE_FEED_CAPTION, "desc");
-        switches.put(Settings.HIDE_FEED_MUSIC, "48.3.2:pq2");
-        switches.put(Settings.HIDE_FEED_ACTION_BAR, "48.3.2:n1g");
-        switches.put(Settings.HIDE_FEED_SURVEYS, "48.3.2:gwf");
+        switches.put(Settings.HIDE_FEED_MUSIC, "48.3.3:pq2");
+        switches.put(Settings.HIDE_FEED_ACTION_BAR, "48.3.3:n1g");
+        switches.put(Settings.HIDE_FEED_SURVEYS, "48.3.3:gwf");
         for (BooleanSetting setting : switches.keySet()) {
             Coverage coverage = TABLE.get(setting.key);
             assertNotNull(setting.key, coverage);

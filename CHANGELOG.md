@@ -6,6 +6,17 @@ Every Hushfeed release, newest first.
 
 ### Features
 
+* New `Turn off the pull-down speed lock` switch on the Playback page. TikTok locks the speed when your finger slides down while you hold a video for 2x. With this on it can't lock anymore. Holding still speeds the video up, and letting go always ends it (#755).
+* New `Outlined video buttons` switch on the Feed screen page, under `Right column colors`. Like, Comments, Save and Share are drawn as outlines. A video you've liked or saved fills its button in with the usual color, or with your own like color. It works together with the black buttons (#760).
+* Two new switches on the Playback page for landscape and square videos in the feed. `Shift wide videos` puts each one a little higher or lower than the last, so the edges of the black bars don't sit on the same pixels of an OLED screen. `Blurred backdrop for wide videos` fills the black space with a blurred, darkened still of the video. The caption and the buttons stay where they are (#756).
+* The signal icon in the full screen player shows the signal your phone has. TikTok draws one fixed picture there, full whatever you get. Wi-Fi works on every phone, mobile data needs Android 9 or newer (#732).
+* New `Show when messages were seen` switch under Hushfeed settings > Inbox. TikTok's Seen line in the chat list counts from when you sent the message, since its servers never say when it was read. With this on, your phone notes when it finds out and shows that time. If TikTok was closed or your phone was offline when they read it, the line says `Seen by` a time, and a message read before you turned this on just says Seen. Nothing is sent, and the times stay on your phone (#754).
+* New `Find one person's comments` switch on the Comments page. Press and hold a comment and `Only comments by @name` leaves just that person's comments and replies on the list, with a bar above them to bring the rest back. Typing `@name` in the comment search does the same. It covers the comments that have loaded, and more load only when you scroll or tap `Load more` (#763).
+* New `Highlighted commenters` list on the Comments page. Comments and replies by the usernames on it get a colored edge on every video. You can add or remove someone from the menu on their comment too (#763).
+* New `Say when someone blocks you` switch under Hushfeed settings > Inbox, in the new `Blocks` group. When someone you follow or chat with blocks or unblocks you, a short note says so. It reads what TikTok already loads for your chats and the profiles you open, so nothing extra is fetched and the note can come later than the block. `Show who blocked you` lists everyone it noticed, and `Account facts` shows it too (#550).
+* New `Menu on a held bottom tab` switch in Feed tabs. Press and hold Home, Inbox or Profile and a small menu opens above the tab. Home can list Hushfeed settings, Search, Friends, Following and your other feed tabs, and `Hidden feed tabs in the Home menu` adds the ones you turned off. Inbox turns read receipts on or off. Profile has Hushfeed settings, Watch history, Activity center and Switch account. You pick the rows for each tab. It starts off (#762).
+* New `Keep the For You list after a restart` switch on the Playback page. For You opens at the video you left, even after TikTok was closed, with the videos around it still there and new ones below. The list is kept for two days, and it's dropped when you switch accounts or TikTok updates. It starts off and needs `Resume videos after scrolling` patched (#761).
+* `Remove feed ads` is now separate switches in Hushfeed settings > Feed filter, so you can hide one kind of promotion and keep another. `Remove feed ads` hides ads alone, the new `Hide creator commission posts` starts on, and `Hide paid partnerships` and `Hide promotional music` each work on their own. The new `Also hide them on profiles` takes all three off profile pages too. If you're updating, Hushfeed keeps hiding what it hid before. Thanks to @CxdeBits (#718).
 * New `Hide the Share with bar` switch on the Feed screen page, under `Hide the quick comment bar`. It takes out the bar with your friends' pictures that TikTok puts under some videos to send them in one tap. The share button on the right still works (#713).
 * New `Keep stats of your videos` switch under Profile, below `Follow history`. When your own profile loads, the views, likes, comments, shares and saves TikTok already sent for your videos get noted with the time. `Your video stats` shows how fast each video grew, its views over the last day and which times of day your videos picked up fastest in their first three days. It saves as a CSV too, nothing is fetched or sent anywhere, and `Clear` has an Undo (#690).
 * New `Keep a follow history` switch under Profile, below `Export followers and following`. Each time Hushfeed reads your whole followers or following list, it notes who showed up and who left, with the date. `Follow history` right under it shows new followers, the people who unfollowed you and new followers you follow too, has an `Update now` that reads both lists at scrolling pace, and saves everything as a CSV. Nothing leaves the phone, and `Clear` takes it off with an Undo (#689).
@@ -16,7 +27,7 @@ Every Hushfeed release, newest first.
 * Presets are on Backup and restore. `Apply a preset` offers Viewer (a clean feed with the best picture), Privacy (Ghost mode, read receipts and the tracking blocks), Creator (counts, limits and the wait between likes) and Research (countries, dates, exact numbers and detailed saves), plus any you saved. Each shows the settings it would change, page by page, before you tap Apply, and Undo puts them back. `Save current settings as a preset` keeps everything you changed from its default under a name, and `Export a preset` and `Import a preset` move one between phones as a small file. Only the preset's own settings change, and a preset never carries the SIM or region spoof, the network proxy, scheduled posts or LIVE auto tap (#685).
 * `Count my likes and follows` does more on the Feed screen page. `Hourly like limit` and `Hourly follow limit` warn you once that many went out in the last hour, since quick bursts are what TikTok reacts to. `Count my comments` counts the comments and replies you send, with its own `Daily comment limit` and `Hourly comment limit`. `Counts start over` picks whether a count covers the last 24 hours or starts at 0 at midnight. Each day's totals stay on your phone for a year, and `Export count history` saves them as a CSV or JSON file in Download/Hushfeed. All of it starts off, and a like, follow or comment still goes through when you're past a number (#686).
 * New `Only videos that fill the screen go under the bars` switch on the Feed screen page, under `Pages under the bar`. With `See-through bottom bar` on, a video shorter than the screen isn't zoomed to run under the tabs anymore. It sits between the status bar and the tabs, the way TikTok shows it on an iPhone, and a video tall enough to fill the screen still runs on under them. The caption and buttons stay put either way. It starts off (#582).
-* Two new switches under Hushfeed settings > Inbox, in the `In a chat` group. `Hide chat tips` keeps TikTok's own notes out of a chat, like "New emoji game", "Keep interacting with each other to unlock a Streak", "Turn on direct message notifications" and the "Create an avatar to unlock new stickers" card. `Hide the shortcuts above the message box` takes away the row with Share post and Saved replies. Messages people send stay as they are (#681).
+* Two new switches under Hushfeed settings > Inbox, in the `In a chat` group. `Hide chat tips` keeps TikTok's own notes out of a chat, like "New emoji game", "Keep interacting with each other to unlock a Streak", "Turn on direct message notifications", the "Create an avatar to unlock new stickers" card and the hints about stickers under a message. `Hide the shortcuts above the message box` takes away the row with Share post and Saved replies. Messages people send stay as they are (#681).
 * New `Fold the country into a dot` switch under `Show the country and date under the caption` on the Feed screen page. The line shows a dot where the country goes so the date has room, and a tap on it shows the country or folds it back. The next videos stay the way you left it. It starts off (#652).
 * A removal on the Privacy page shows a box while it runs. It counts what's gone, out of how many when that's known (picked comments and unfollows), with the time left, and keeps a log of each comment, video or account it removed or skipped and why. A sticker, voice or photo comment shows in the log as `[Sticker]`, `[Voice comment]` or `[No text]`, the way TikTok's Comment history marks them. Cancel stops it, and once a run ends the box stops saying it keeps going. A tap beside the box doesn't close it, Close puts it away while the removal carries on, and a tap on any removal row brings it back (#650).
 * New `Comment sheet height` choice under Hushfeed settings > Comments, right below `Open the comments at full height`. Pick 40 to 90 percent of the screen and the comment sheet opens that tall instead of at TikTok's height. It starts on TikTok's height, and the full height switch still wins while it's on (#666).
@@ -43,6 +54,9 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* `Right column colors` set to black paints TikTok's Auto scroll button too, and takes the dark pill behind it away so you can read it (#732).
+* `Video text color` and `Backdrop behind video text` reach the description in the full screen player. They stopped at the creator's name there (#732).
+* `Block popups` can now stop the sheet that asks you to rate TikTok with stars. It joins the checklist as `rate_your_experience` the first time TikTok tries to show it, and `Hide every pop-up` hides it too.
 * See-through bars now fill 9:16 videos edge to edge on phones using gesture navigation too (#145).
 * You can now hide TikTok's floating Auto scroll icon on videos without removing Auto scroll from the hold menu (#732).
 * You can now fade TikTok's top tabs and bottom bar independently in Feed screen (#145).
@@ -115,27 +129,27 @@ Every Hushfeed release, newest first.
 * Turn on Save chat media under Downloads, then hold a photo, video or voice message to save it. Disappearing messages stay out of the menu.
 * Search your followers checks up to 10,000 names and handles. Blocked accounts opens TikTok's list so you can unblock one person at a time.
 * Share goes back to its original state when two swipes overlap in Clear display.
-* Translate comments works from both the regular header and the comment management screen on 48.3.2.
-* Turn on Thoughts recognizes the separate creation and viewing options on 48.3.2.
-* The Share panel patch can run alongside the other 48.3.2 patches.
+* Translate comments works from both the regular header and the comment management screen on 48.3.3.
+* Turn on Thoughts recognizes the separate creation and viewing options on 48.3.3.
+* The Share panel patch can run alongside the other 48.3.3 patches.
 * Your Favorites hold action works when TikTok reuses the buttons.
 * The feed Save button stays hidden after a video row refreshes.
 * Hiding the bottom right Tako button covers the new fixed layout.
-* Hide Thoughts on profiles covers the 48.3.2 avatar layout.
-* Local profile backgrounds work with the new crop option on 48.3.2.
-* The camera brightness setting covers the new flash controls on 48.3.2.
+* Hide Thoughts on profiles covers the 48.3.3 avatar layout.
+* Local profile backgrounds work with the new crop option on 48.3.3.
+* The camera brightness setting covers the new flash controls on 48.3.3.
 * Clear display no longer brings back a hidden button when TikTok reuses a video row.
 * Seen history can keep 50,000 or 100,000 videos per account on supported devices. The default stays at 10,000.
 * Choose how many upcoming feed videos to preload, up to 20. Leave it at zero to use TikTok's choice.
 * Delete watched offline videos keeps the video you started while cleanup was running.
 * Disable QUIC is available under Region. It leaves your proxy settings alone.
 * Long settings page names wrap when you use large text.
-* Offline videos can play again after you reach the end on 48.3.2.
+* Offline videos can play again after you reach the end on 48.3.3.
 * LIVE Audio only handles both ways a room can load its stream. Clear screen also follows the new room layout.
-* The tablet Auto scroll button respects your setting on 48.3.2.
-* Holding a profile picture opens the save menu on your profile and other profiles on 48.3.2.
-* Languages you excluded from automatic translation stay excluded on 48.3.2.
-* On TikTok 48.3.2, hiding the Know the facts banner works again.
+* The tablet Auto scroll button respects your setting on 48.3.3.
+* Holding a profile picture opens the save menu on your profile and other profiles on 48.3.3.
+* Languages you excluded from automatic translation stay excluded on 48.3.3.
+* On TikTok 48.3.3, hiding the Know the facts banner works again.
 * With see-through bars on, recommendation controls and shop or drama titles stay clear of the tabs. Tall LIVE previews reach behind the bar.
 * Replies per tap uses the digits of your settings language.
 * The streak picker reads out a number for each saved sticker. The prompt to open Inbox fits on smaller screens.
@@ -173,7 +187,7 @@ Every Hushfeed release, newest first.
 * Turn on Classic comment emoji in Comments and hold the smiley to pick from 46 faces. Codes like [proud] appear as emoji on your phone. Other people may see the code.
 * The Reposts tab now follows your profile grid corner and spacing settings.
 * The card above a chat uses your local follower and following counts. An opened greeting card shows the sender's name as you saved it.
-* On TikTok 48.3.2 the comment sheet uses your chosen height even when TikTok has already saved its own measurement.
+* On TikTok 48.3.3 the comment sheet uses your chosen height even when TikTok has already saved its own measurement.
 * Turn on Newest stories first in Following under Inbox to sort story circles by the latest post from each account.
 * Set Replies per tap under Comments to request 20 or 50 replies at a time. TikTok may send fewer.
 * Hold a comment to block its sticker. You can undo a block or edit the list under Comments. The Trending tab and comments with trending stickers have separate switches.
@@ -182,7 +196,7 @@ Every Hushfeed release, newest first.
 * Top search results get a second ad check when TikTok adds cards after the page first loads.
 * The host menu can now appear on a LIVE opened unseen from the Inbox even when TikTok leaves the host out of the stream details.
 * Drag the slider in Fade the video controls or type an exact percentage. The controls keep that opacity while you scroll.
-* Hiding call buttons in a chat works with TikTok 48.3.2's new title bar and leaves Starred in place.
+* Hiding call buttons in a chat works with TikTok 48.3.3's new title bar and leaves Starred in place.
 * You can now pick who to unfollow after checking who follows you back. Everyone starts unchecked. A retry only includes people you picked.
 * In Inbox, `Hide the Create a story page` now hides the Add close friends prompt too. Restart TikTok after changing it.
 * Updating the TikTok target keeps older build notes intact. If a name still needs checking, its version label stays put.
@@ -201,13 +215,13 @@ Every Hushfeed release, newest first.
 * Hide like counts on comments takes effect before the first frame. Turn on Keep counts on my comments to see likes on your own comments and replies.
 * Long like counts on stories now fit under the heart, including when Show exact counts is on.
 * Show exact LIVE battle scores now works on the supporters list even with Show exact counts off. Rows with no score keep the text TikTok sends.
-* LIVE controls now finds the co-host score on TikTok 48.3.2.
+* LIVE controls now finds the co-host score on TikTok 48.3.3.
 * Feed screen lets you set swipe left and double tap separately for profile videos, pick when each works in Clear display and move collections to the bottom right.
 * Dragging the progress bar back keeps your place in the video without opening collections. Clear display remembers where Favorites was after you restart TikTok.
 * In Feed screen, turn on Fade out the eye to hide the eye two seconds after you hide the controls. Tap the same spot to bring them back.
 * Turn on Hide LIVE battles in Feed filter to skip battles while keeping other co-hosted LIVEs. Creator exceptions still apply.
 * If a layer behind the glass bar fails to draw, captions on other layers and later videos can still blur with the video.
-* Turn on Hold a comment to share in Comments to get TikTok’s share panel on a long press. Turn it off for the usual menu with Block and Show account country.
+* Turn on Hold a comment to share in Comments to always get TikTok’s full menu on a long press, where you can send the comment to a chat. Block and Show account country stay in it.
 * Message in the LIVE menu opens a private chat with the host. You can open it while watching unseen. Nothing is sent until you send it yourself.
 * Set Comment translation languages in Comments to a list like `am, en`. Tap Translate under a comment or reply to see it in Amharic and English. Tap a language to fold it or Show original to hide both. Leave the list blank to keep the button off.
 * You can set defaults for creator folders, post dates, the Share with bar and the unread count editor when patching. Your chat counts stay on your phone.
@@ -238,7 +252,8 @@ Every Hushfeed release, newest first.
 * Writing a diagnostic entry no longer counts every line in the log first.
 * Dark LIVE panels reuse their color sample and look up each type of view's paint fields once.
 * Hushfeed checks the TikTok Lite file before patching. If the file has the right version but a different build, the message tells you which APK to use.
-* Hushfeed moves to TikTok 48.3.2, and only that one. 48.2.1 isn't supported anymore. Get the 48.3.2 bundle or APK from APKMirror and patch it with your usual signing key so your login and settings come along.
+* Hushfeed moves to TikTok 48.3.3, and only that one. 48.2.1 isn't supported anymore. Get the 48.3.3 bundle or APK from APKMirror and patch it with your usual signing key so your login and settings come along.
+* Bundles from here on need Morphe Manager 2.12.0 or newer, or morphe-desktop 2.8.0 on a computer. Hushfeed is now built against Morphe patcher 2.9.1, the one those two ship, and older Managers won't load it.
 * `Pick videos to save from profile grids` takes up to 5,000 posts in one run now, where it stopped at 50. `Pick all` picks that many of the posts TikTok has loaded, so scroll down to load more before you tap it again. Picking stories or drama episodes still stops at 50. pbzin sent it in a pull request (#702).
 * A Live Photo in a photo post you save from a grid, or with a whole profile save, comes out as its own MP4 next to the other photos, the way a single save does. Only its still picture was kept before. When its video can't be found, the post counts as skipped instead of going out as a still. pbzin sent it in a pull request (#701).
 * `Hide playable games` also hides videos that link to a TikTok Minis game, the ones with a game's icon and name over the caption. Marking them Not interested didn't stop them (#697).
@@ -263,6 +278,23 @@ Every Hushfeed release, newest first.
 
 ### Bug Fixes
 
+* A LIVE you watch with `Watch LIVEs unseen` keeps moving when it goes to the small window. The picture froze there while the LIVE played on, because Hushfeed's own line about the LIVE hid the view TikTok shows the video in (#413).
+* `Swipe left on profile videos` now works on a video you open from its creator's profile, and on your own videos. TikTok never swipes there itself, so the setting did nothing before (#445).
+* With `Swipe left` set to open comments, a left swipe on Following works while the stories and LIVE row is open at the top. TikTok hides the video's buttons then, so nothing opened. The row now folds away first and the comments open right after (#445).
+* Videos you've already watched don't come back in the full screen player anymore when `Hide videos you have already seen` is on. The player loads its own pages, and those never went through the filter (#732).
+* A video you marked Not interested in the full screen player stays gone. TikTok only took it off the screen, so it came back at the end of the next load or when you opened the player again (#732).
+* With `Keep the next videos in full screen` on, marking a video Not interested in the full screen player moves on to the next video. It used to close the player and drop you back in the feed (#732).
+* Auto-advance slides to the next video evenly now. The page used to jump most of the way on its first frame and creep the rest (#732).
+* On accounts with a Shop tab, the Inbox's back arrow was drawn right on top of the add icon in the header. The icons now start beside the arrow (#758).
+* With a dark theme on, the banner that drops from the top for a new message could be a white card with nearly white text. The card now takes its color from the same theme as its text, and its corners are as round as TikTok's sheets (#758).
+* `Keep unsent messages` missed stickers and other messages without text when they were sent and unsent while your phone was offline. They stay now. If TikTok sends nothing but the fact that a message was unsent, you get TikTok's own unsent line instead of a gap (#757).
+* Diagnostics logging costs less while it's on. Each line gets cleaned of private details once. It used to go through the same work up to seven times, on whatever thread wrote it (#759).
+* The blur behind the bottom bar rests between pictures. It woke on every frame to see if it was time for a new one, and it made a fresh copy each time it found the same video (#759).
+* The floating bottom bar measures its icons only when the bar changes. With `Stop the blink under the bar` on, it did that again on every frame of the video (#759).
+* The font line in a diagnostics report says how many times TikTok asked for a font. It used to read as if that many fonts were built (#759).
+* With `Watch LIVEs unseen` on, a LIVE you open from a creator's profile shows who's hosting and has its own X to close it. The chat and gifts still load only after you tap the eye to let the host see you (#744).
+* `Disable telemetry` now stops TikTok's performance monitoring uploads too. Speed, network and error statistics still went out in batches with the switch on, because that part of TikTok sends them its own way.
+* The colored tiles beside the categories in Hushfeed settings show whole again. Their top and bottom edges were cut off.
 * App lock keeps track of dialogs that open as the lock comes on. On phones that hide the window lock, it checks for dialogs when the screen lays out.
 * Background work sees the current screen when you switch activities.
 * The network report keeps request counts and sizes together when different kinds of requests arrive at once.
@@ -271,7 +303,7 @@ Every Hushfeed release, newest first.
 * The feed filter log shows the count for the pass that wrote the entry, even when another pass starts on the same list.
 * Opening a section or the Lab frees the previous settings screen's views. The page rebuilds them when you go back.
 * With Dark LIVE panels on, a closed panel no longer keeps its room in memory or redraws on every layout. Reopening a page still brings back its dark theme.
-* The comment sorting preset works on TikTok 48.3.2. One retired animation setting kept the whole preset from applying.
+* The comment sorting preset works on TikTok 48.3.3. One retired animation setting kept the whole preset from applying.
 * The Excluded accounts picker under Ghost mode can list friends on Android 6 again. It tried to sort them with a method that arrived in Android 7.
 * With the floating bottom bar on, the playlist, search and shop bars under a video's caption don't sit on the progress bar anymore. The pill takes the progress bar up, and the caption went up less than that, or not at all on the Following tab, so the bar along its bottom ran into the line. The caption now goes up as far as the progress bar and keeps TikTok's usual gap over it (#680).
 * Hushfeed's settings draw a lot less while they sit open. The colors drifting through the page titles kept the screen drawing about 60 frames a second even when nothing else moved. Between the white sweeps that drift now draws half as often, and it looks the same.
@@ -293,7 +325,7 @@ Every Hushfeed release, newest first.
 * With `LIVE time and viewers in the small window` on, the viewer count in a LIVE's small window keeps up with the room now. It stayed at the number the room had when it loaded. The count comes from TikTok's own counter in the room, so it needs `LIVE controls` patched, and a LIVE you watch with `Watch LIVEs unseen` keeps the number it loaded with, because Hushfeed doesn't ask TikTok about a room you're watching unseen (#413).
 * `Hide the thumbs down on comments` leaves the share arrow beside a comment's heart alone. Where TikTok puts Share in that spot, and with `Share any comment` on, Dislike moves into the menu you get by holding a comment, but the switch hid the spot anyway and Share went with it (#667).
 * With `Thumbs down blocks the commenter` on, the spot beside a comment's heart shows the block symbol even where TikTok puts its share arrow there. The arrow kept showing, so a tap on what looked like Share blocked the commenter (#667).
-* The black "No picture from this LIVE yet" cover in a LIVE's small window no longer gets stuck over the window, or over the top left corner of the LIVE after it grows back to full screen, until you reopen the LIVE. Its picture is taken off the screen first now, before the cover itself goes (#413).
+* The black "No picture from this LIVE yet" cover is gone from a LIVE's small window. It could get stuck over a LIVE that was playing, or over the top left corner after the window grew back to full screen (#413).
 * With `Hide the caption` on, the creator's name no longer sits above an empty gap over the progress bar. The caption's frame kept its height and the space under it after the caption went. The frame goes with the caption now, the way it does on a video with no caption, and stays when TikTok shows something else in it, like See translation (#652).
 * `Backdrop behind video text` now puts its band behind the country and date line under the caption too (#652).
 * A long country name no longer pushes the date off the line under the caption. The country gets cut short with an ellipsis instead, so the date always shows (#652).
@@ -326,6 +358,10 @@ Every Hushfeed release, newest first.
 * The Inbox switches work again on TikTok 48.2.1 and 48.2.3. Hushfeed mistook the Inbox's top bar for the list under it, so `Hide the add people icon` came right back and `Hide stories tray`, `Hide TikTok Shop` and the other row switches never reached their rows (#679).
 * A stories tray your own switches emptied closes up instead of leaving a blank gap at the top of the Inbox. That happens when `Hide the Create circle in story rows`, the two "from accounts you don't follow" switches, `Hide the Widget circle` and `Stories tray shows` together leave no circle. It opens again as soon as one shows (#679).
 * With `Hide the comment bar on opened videos` on, a post opened from a sound's page keeps the dark strip under its "Use CapCut template with this sound" bar. The strip went from under that bar, so the progress bar ran right through it. The plain "Use sound" bar was fine.
+* The row of category names stays at the top of a settings page after `Tap to apply changes`. When TikTok came back partway down the page, the row was missing until you changed something.
+* Searching the settings now finds the home page's `Report a problem`, `If your account gets suspended` and `Support`, also by words like bug, banned or coffee. Tapping one opens it, and so does Build details when the search started on another page.
+* A message that comes up while TikTok plays in the small window, like the one for a saved LIVE recording, shows on your screen instead of squeezed into that window.
+* Tako's bubble in the bottom right corner fades with the other controls. It used to stay bright with the controls set to invisible or dimmed.
 
 ### Build
 

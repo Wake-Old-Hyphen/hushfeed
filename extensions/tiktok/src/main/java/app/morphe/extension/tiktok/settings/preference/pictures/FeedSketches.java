@@ -488,6 +488,45 @@ final class FeedSketches {
         p.navigationBar();
     }
 
+    /** A landscape video in the middle of its black bars, then lower than where it was. */
+    static void shiftWideVideos(Phone p, boolean on) {
+        wideVideo(p, on ? 65 : 57);
+        if (on) p.outline(0, 57, WIDTH, 87, 0, 1, p.accent);
+    }
+
+    /** The same video over black bars, then over a dim copy of itself. */
+    static void wideVideoBackdrop(Phone p, boolean on) {
+        wideVideo(p, 57);
+        if (on) {
+            p.tint(0, 57);
+            p.tint(87, TABS);
+        }
+    }
+
+    private static void wideVideo(Phone p, float top) {
+        p.rect(0, 0, WIDTH, TABS, 0, p.screen);
+        p.rect(0, top, WIDTH, top + 30, 0, p.soft);
+        p.play(WIDTH / 2f, top + 15, 7, p.line);
+        p.statusBar(p.line);
+        p.text(22, STATUS + 6, 16, p.line);
+        p.text(42, STATUS + 6, 14, p.line);
+        p.circle(72, 110, 2.6f, p.line);
+        p.circle(72, 119, 2.6f, p.line);
+        p.text(4, 132, 52, p.line);
+        p.tabBar();
+        p.navigationBar();
+    }
+
+    /** The four buttons down the right, solid, then as rings with the video showing through. */
+    static void outlineButtons(Phone p, boolean on) {
+        feed(p, USUAL, 0);
+        for (int button = 0; button < 4; button++) {
+            float middle = TABS - 44 + button * 9;
+            p.circle(72, middle, 3.2f, on ? p.block : p.accent);
+            if (on) p.ring(72, middle, 3.2f, 1, p.accent);
+        }
+    }
+
     static void fillVideo(Phone p, boolean on) {
         if (on) {
             feed(p, USUAL, 0);
