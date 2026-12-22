@@ -3052,7 +3052,7 @@ Sort pinned videos with the rest,置顶视频与其他视频一起排序
 Hide or reorder profile tabs,隐藏或重新排列个人资料标签页
 "Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.",选择要在个人资料视频上方的标签栏中隐藏的标签页，例如转发或喜欢的视频，并用箭头把其余标签页排成你想要的顺序。始终保留一个标签页。重新启动 TikTok 以应用此操作.
 Hide tips on your profile,隐藏你主页上的提示
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.,隐藏你自己主页上的添加简介和添加学校提示，以及 TikTok 指向各处的提示气泡。你仍然可以在编辑主页中添加它们.
+"Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.",隐藏你自己主页上的添加简介和添加学校提示、作品上方的发帖灵感，以及 TikTok 指向各处的提示气泡。你仍然可以在编辑主页中添加简介或学校.
 Show the picture before saving,保存前先查看图片
 "With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.",开启长按保存后，按住个人资料图片会以原尺寸全屏打开它，下方有一个保存按钮.
 The profile picture couldn't be loaded. Try again.,无法加载个人资料图片。再试一次.
@@ -3731,7 +3731,7 @@ Refresh your Inbox,请刷新收件箱
 200 chats saved. Reset one first.,已有 200 个聊天。请先恢复一个.
 0 to 999,0 到 999
 Comment translation languages,评论翻译语言
-"Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","输入语言代码，如 am, en。点按评论或回复下方的翻译，即可查看每种语言的译文。留空可关闭此功能."
+"Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","输入语言代码，如 es, en。点按评论或回复下方的翻译，即可查看每种语言的译文。留空可关闭此功能."
 Translate,翻译
 Hold a comment to share,长按评论即可分享
 Hide LIVE battles,隐藏直播对战
@@ -4089,3 +4089,15 @@ Show Translate on paused videos,在暂停的视频上显示“翻译”
 Find song,查找歌曲
 The picture couldn't be read. Try again.,无法读取图片。请重试.
 No app here reads pictures. Install the Google app.,没有可读取图片的应用。请安装 Google 应用.
+TikTok has no translation for this comment.,TikTok 没有这条评论的翻译.
+"Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.",选择首次显示的操作数量，放不下时显示能并排的数量。设为零可保留 TikTok 的布局。完整高度设置优先.
+Hide the loading line,隐藏加载线
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.,隐藏视频加载时底部移动的细线。进度条保留.
+See-through search bar,透明搜索栏
+"Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.",去掉视频下方搜索栏的深色底带，让文字后面显示视频。仍可点按它进行搜索.
+Collapse the bottom bar,收起底栏
+"Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.",点按“个人主页”旁边的小箭头，即可在主信息流中滑走底栏。文案和按钮会下移到它的位置，再点箭头底栏就会回来.
+Hide the bottom bar,隐藏底栏
+Show the bottom bar,显示底栏
+Shop in the bottom bar,底部栏显示“商店”
+"Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.",“商店”会占据底部栏的第二个位置，取代“朋友”“发现”或“社区”。显示的内容由 TikTok Shop 决定，所以在没有该服务的国家可能是空的.

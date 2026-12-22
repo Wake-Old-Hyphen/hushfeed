@@ -52,11 +52,15 @@ Every Hushfeed release, newest first.
 * New `Folder per creator` switch on the Downloads page, under `Photo filename`. Each creator's videos and photos go in a folder named after them, inside your video and photo destinations. It does what starting a filename with `{creator}/` already did, so you don't have to know that trick. It starts off (#706).
 * New `Date saves by when they were posted` switch on the Downloads page, under `Folder per creator`. Photos and videos Hushfeed saves get the date the post went up written into the file, so your gallery and backups sort them by that day and not the day you saved them. It starts off. pbzin sent it in a pull request (#712).
 * Two new switches on the Feed screen page put buttons beside the play icon while a video is paused. `Show Find song on paused videos` names the song that's playing with Shazam. `Show Translate on paused videos` sends the picture on screen to Google Translate or Google Lens, and adds the same button to the screen where you crop a video's picture, so you can translate one sign or caption. Both start off (#765).
+* New `Hide the loading line` switch on the Feed screen page, under `Hide the progress bar`. It takes away the thin line that moves along the bottom of a video while it loads, and leaves the progress bar alone. It starts off (#770).
+* New `See-through search bar` switch on the Feed screen page, under `Stop the blink under the bar`. It takes the dark band off the search bar below videos, so the video shows behind the words. A tap still opens the search. It starts off (#770).
+* New `Collapse the bottom bar` switch on the Feed screen page, under `Pill corners`. It puts a small arrow beside Profile. Tap it and the bottom bar slides away, and the caption, the buttons on the right and the progress bar move down into its place. The arrow stays in the corner to bring the bar back. It remembers what you picked, works with the floating bar too, and Inbox, Profile and every page that isn't videos always keep the bar. It starts off (#766).
+* New `Shop in the bottom bar` switch in Feed tabs, for accounts where TikTok took the Shop tab away and put Friends there. Turn it on and restart TikTok, and Shop has the second spot in the bottom bar. What the tab shows is still up to TikTok Shop, so it can be empty in a country that doesn't have it (#772).
 
 ### Changes
 
 * `Right column colors` set to black paints TikTok's Auto scroll button too, and takes the dark pill behind it away so you can read it (#732).
-* `Video text color` and `Backdrop behind video text` reach the description in the full screen player. They stopped at the creator's name there (#732).
+* `Video text color` and `Backdrop behind video text` work in the full screen player too. The creator's name and the description both kept TikTok's look there (#732).
 * `Block popups` can now stop the sheet that asks you to rate TikTok with stars. It joins the checklist as `rate_your_experience` the first time TikTok tries to show it, and `Hide every pop-up` hides it too.
 * See-through bars now fill 9:16 videos edge to edge on phones using gesture navigation too (#145).
 * You can now hide TikTok's floating Auto scroll icon on videos without removing Auto scroll from the hold menu (#732).
@@ -224,7 +228,7 @@ Every Hushfeed release, newest first.
 * If a layer behind the glass bar fails to draw, captions on other layers and later videos can still blur with the video.
 * Turn on Hold a comment to share in Comments to always get TikTok’s full menu on a long press, where you can send the comment to a chat. Block and Show account country stay in it.
 * Message in the LIVE menu opens a private chat with the host. You can open it while watching unseen. Nothing is sent until you send it yourself.
-* Set Comment translation languages in Comments to a list like `am, en`. Tap Translate under a comment or reply to see it in Amharic and English. Tap a language to fold it or Show original to hide both. Leave the list blank to keep the button off.
+* Set Comment translation languages in Comments to a list like `es, en`. Tap Translate under a comment or reply to see it in Spanish and English. Tap a language to fold it or Show original to hide both. Leave the list blank to keep the button off. TikTok has no text for some languages, Amharic among them right now, and then the line says so (#704).
 * You can set defaults for creator folders, post dates, the Share with bar and the unread count editor when patching. Your chat counts stay on your phone.
 * Names you set with Edit on this phone also appear on the card above a chat and in the notice when you’ve blocked that account.
 * Not interested now tells TikTok which creator and feed the video came from, even if you opened the same video in two places.
@@ -364,6 +368,13 @@ Every Hushfeed release, newest first.
 * A message that comes up while TikTok plays in the small window, like the one for a saved LIVE recording, shows on your screen instead of squeezed into that window.
 * Tako's bubble in the bottom right corner fades with the other controls. It used to stay bright with the controls set to invisible or dimmed.
 * `Open external links directly` covers more links. The news link on a video, the article sticker and website links in chats now open in your phone's browser. Before, only links on profiles and in stories did. Links to TikTok itself stay in the app (#764).
+* The comment search box starts empty when you open the comments of the next video, and the keyboard goes away with the comments instead of staying up over the video. A search with few results also gets a `Load more` button, since a short list has nothing to scroll (#763).
+* A LIVE you moved to with an arrow in the small window fills the screen again when the window grows back. Rooms with guests or a co-host kept the small window's size and sat in the top left corner, because TikTok works out their layout only once and it did that while the window was small (#413).
+* `Story circle size` set to Small no longer leaves an empty gap between the circles and your chats in the Inbox, and Large no longer cuts off the names under them. A new size also shows as soon as you're back in the Inbox (#768).
+* `Hide tips on your profile` also hides the post ideas TikTok puts in a row above your own videos, like "Design a creative triangle banner" with a Create button (#767).
+* With `Hide tips on your profile` on and no bio, the blank strip the Add bio prompt left between your name and the rest of your profile closes up too (#769).
+* With `See-through bottom bar` on, square, 4:3, 4:5 and landscape videos no longer sit too low. They keep the place they have over a solid bar, with `Fit the video to the screen` on too, and only move to the middle of the screen when `Collapse the bottom bar` puts the bar away (#771).
+* Long messages no longer get cut off at the bottom of the screen on Android 12 and later. What doesn't fit in two lines comes up in a second message, and 31 Bulgarian, Indonesian, Russian and Thai ones are short enough to fit now.
 
 ### Build
 

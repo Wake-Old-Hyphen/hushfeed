@@ -602,6 +602,7 @@ Choose a saved sticker for your streaks.,Choose a saved sticker for your streaks
 Choose a second color for TikTok's primary buttons. The gradient starts with your accent color.,Choose a second color for TikTok's primary buttons. The gradient starts with your accent color.
 Choose a subfolder under %1$s.,Choose a subfolder under %1$s.
 Choose counts for this signed-in account. Leave a field empty to use TikTok's count. Zero shows zero. Choices stay on this phone.,Choose counts for this signed-in account. Leave a field empty to use TikTok's count. Zero shows zero. Choices stay on this phone.
+"Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.","Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority."
 Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.,Choose how many actions to show at first. Zero keeps TikTok's layout. Full height takes priority.
 Choose how many upcoming videos to preload (1 to 20). Use 0 for TikTok's default. Higher counts use more data. Restart TikTok to apply this.,Choose how many upcoming videos to preload (1 to 20). Use 0 for TikTok's default. Higher counts use more data. Restart TikTok to apply this.
 Choose how much shows through glass sheets and the bottom bar. LIVE panels stay as they are.,Choose how much shows through glass sheets and the bottom bar. LIVE panels stay as they are.
@@ -651,6 +652,7 @@ Close TikTok after,Close TikTok after
 Close preview,Close preview
 Close the share sheet and try again,Close the share sheet and try again
 Close with Back or a tap outside,Close with Back or a tap outside
+Collapse the bottom bar,Collapse the bottom bar
 Collapsed,Collapsed
 Collection order,Collection order
 Collections aren't available for this video,Collections aren't available for this video
@@ -991,7 +993,7 @@ Enter a whole number,Enter a whole number
 Enter a zone like Asia/Tokyo,Enter a zone like Asia/Tokyo
 Enter an account handle or id,Enter an account handle or id
 "Enter an hour, like 6 or 06:00","Enter an hour, like 6 or 06:00"
-"Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off."
+"Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off."
 Enter one speed from %1$s to %2$s,Enter one speed from %1$s to %2$s
 Enter true or false,Enter true or false
 Enter up to %1$d comma-separated speeds from %2$s to %3$s,Enter up to %1$d comma-separated speeds from %2$s to %3$s
@@ -1364,7 +1366,7 @@ Hide surveys,Hide surveys
 Hide tabs TikTok adds later unless you allow them.,Hide tabs TikTok adds later unless you allow them.
 "Hide the ""Search this image"" prompt shown over videos. The feed search button and suggestions above comments are separate settings.","Hide the ""Search this image"" prompt shown over videos. The feed search button and suggestions above comments are separate settings."
 Hide the AI Cast button,Hide the AI Cast button
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.,Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.
+"Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.","Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile."
 "Hide the Add comment bar at the bottom of the comments, so the list fills the sheet.","Hide the Add comment bar at the bottom of the comments, so the list fills the sheet."
 Hide the Add friends button at the top of your profile. The menu button stays where it is.,Hide the Add friends button at the top of your profile. The menu button stays where it is.
 Hide the All button at the end of the story row on the Following feed. The row and its stories stay.,Hide the All button at the end of the story row on the Following feed. The row and its stories stay.
@@ -1407,6 +1409,7 @@ Hide the Trending stickers tab,Hide the Trending stickers tab
 Hide the Widget circle,Hide the Widget circle
 Hide the actions row of the share sheet.,Hide the actions row of the share sheet.
 Hide the add people icon,Hide the add people icon
+Hide the bottom bar,Hide the bottom bar
 Hide the bottom tab names,Hide the bottom tab names
 "Hide the box TikTok sometimes puts under a comment you just posted, with an AI rewrite of it and a Post to feed button, and the Post to get answers line it leaves once closed. Your comment posts as usual.","Hide the box TikTok sometimes puts under a comment you just posted, with an AI rewrite of it and a Post to feed button, and the Post to get answers line it leaves once closed. Your comment posts as usual."
 Hide the bubble above Inbox and keep the count on the tab.,Hide the bubble above Inbox and keep the count on the tab.
@@ -1437,6 +1440,7 @@ Hide the heart on comments,Hide the heart on comments
 Hide the launcher shortcuts,Hide the launcher shortcuts
 "Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.","Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar."
 Hide the line under the selected feed tab,Hide the line under the selected feed tab
+Hide the loading line,Hide the loading line
 Hide the magnifying glass at the top of Inbox. Search on the feed and in comments is unchanged.,Hide the magnifying glass at the top of Inbox. Search on the feed and in comments is unchanged.
 Hide the magnifying glass at the top right of the feed and the one over the video while comments are open. Search in Inbox and suggestions above comments stay unchanged.,Hide the magnifying glass at the top right of the feed and the one over the video while comments are open. Search in Inbox and suggestions above comments stay unchanged.
 "Hide the mini games you can play right in the For You feed, and videos that link to a TikTok Minis game.","Hide the mini games you can play right in the For You feed, and videos that link to a TikTok Minis game."
@@ -1487,6 +1491,7 @@ Hide the suggested-search strip above the bottom tabs and let video details and 
 Hide the summary on LIVE previews,Hide the summary on LIVE previews
 Hide the tab names above the feed,Hide the tab names above the feed
 "Hide the tags above a video's description that invite you to try an effect, a template, CapCut or an AI style. Location labels and the music line have their own switches.","Hide the tags above a video's description that invite you to try an effect, a template, CapCut or an AI style. Location labels and the music line have their own switches."
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.,Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.
 Hide the thumbs down beside the heart on each comment. It stays while Thumbs down blocks the commenter is on.,Hide the thumbs down beside the heart on each comment. It stays while Thumbs down blocks the commenter is on.
 Hide the thumbs down on comments,Hide the thumbs down on comments
 Hide the track name beside the caption.,Hide the track name beside the caption.
@@ -2846,6 +2851,7 @@ Security & permissions,Security & permissions
 See the saved videos that went away after Hushfeed remembered them,See the saved videos that went away after Hushfeed remembered them
 See-through bottom bar,See-through bottom bar
 See-through lock prompt,See-through lock prompt
+See-through search bar,See-through search bar
 See-through status bar,See-through status bar
 Seek back / forward,Seek back / forward
 Seek bar on sound previews,Seek bar on sound previews
@@ -2966,10 +2972,12 @@ Shazam didn't recognize this song,Shazam didn't recognize this song
 Shazam is busy. Try again later.,Shazam is busy. Try again later.
 Shift wide videos,Shift wide videos
 Shop,Shop
+Shop in the bottom bar,Shop in the bottom bar
 Shop order updates and coupon messages no longer take up rows in the Inbox. Your orders are unchanged.,Shop order updates and coupon messages no longer take up rows in the Inbox. Your orders are unchanged.
 Shop posts,Shop posts
 Shop rating,Shop rating
 Shop tab name,Shop tab name
+"Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.","Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it."
 Short,Short
 Short date,Short date
 Short pulse,Short pulse
@@ -3059,6 +3067,7 @@ Show the Not interested button,Show the Not interested button
 Show the activity log,Show the activity log
 Show the block button on videos,Show the block button on videos
 Show the block sound button,Show the block sound button
+Show the bottom bar,Show the bottom bar
 Show the controls,Show the controls
 Show the country a commenter's account is set to after the comment's time. Comments from accounts TikTok sends no country for stay as they are.,Show the country a commenter's account is set to after the comment's time. Comments from accounts TikTok sends no country for stay as they are.
 Show the country a video was posted from next to the creator's name.,Show the country a video was posted from next to the creator's name.
@@ -3335,6 +3344,7 @@ System and other notices,System and other notices
 Tag saved videos with their details,Tag saved videos with their details
 "Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for Hushfeed settings is on. If neither press can open them, the row stays.","Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for Hushfeed settings is on. If neither press can open them, the row stays."
 "Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments.","Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments."
+"Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.","Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search."
 "Take the pulsing LIVE ring off profile pictures on the feed, in comments and on profiles. Tapping the picture of a creator who's live opens their profile instead of the LIVE.","Take the pulsing LIVE ring off profile pictures on the feed, in comments and on profiles. Tapping the picture of a creator who's live opens their profile instead of the LIVE."
 Take the rings off profile pictures in comments. Needs Remove story rings or Remove the LIVE ring.,Take the rings off profile pictures in comments. Needs Remove story rings or Remove the LIVE ring.
 Take the rings off the big picture at the top of a profile. Needs Remove story rings or Remove the LIVE ring.,Take the rings off the big picture at the top of a profile. Needs Remove story rings or Remove the LIVE ring.
@@ -3356,6 +3366,7 @@ Tap Stop or leave the room to save it.,Tap Stop or leave the room to save it.
 Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.,Tap Watch creator in a profile's share sheet to save new public posts that allow downloads. TikTok checks while you use the app. This doesn't follow anyone.
 "Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel.","Tap a circle in a playlist or a profile, Liked or Favorites grid. Pick all selects up to %1$s loaded posts. Tap Save to see progress or cancel."
 Tap a comment's heart twice within %1$d seconds. A double tap on the comment needs a second one too. Removing a like stays immediate.,Tap a comment's heart twice within %1$d seconds. A double tap on the comment needs a second one too. Removing a like stays immediate.
+"Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.","Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back."
 Tap a story's heart twice within %1$d seconds. Removing a like stays immediate.,Tap a story's heart twice within %1$d seconds. Removing a like stays immediate.
 Tap a video to remove it,Tap a video to remove it
 Tap again to follow,Tap again to follow
@@ -3630,6 +3641,7 @@ TikTok forgets the LIVE quality you picked when it closes. This starts rooms at 
 TikTok gets no location from your phone. The Region settings change your country and time zone. This switch stops the exact position.,TikTok gets no location from your phone. The Region settings change your country and time zone. This switch stops the exact position.
 TikTok gives no country for this account,TikTok gives no country for this account
 TikTok goes back to this phone's IDs after the restart. Tap again to cancel.,TikTok goes back to this phone's IDs after the restart. Tap again to cancel.
+TikTok has no translation for this comment.,TikTok has no translation for this comment.
 "TikTok hasn't loaded this setting yet. Open the part of the app that uses it, then come back.","TikTok hasn't loaded this setting yet. Open the part of the app that uses it, then come back."
 TikTok hasn't saved a store region yet,TikTok hasn't saved a store region yet
 TikTok is locked,TikTok is locked

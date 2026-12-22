@@ -1455,8 +1455,8 @@ this creator,kreator ini
 "%1$s, %2$s, %3$s or %4$s","%1$s, %2$s, %3$s, atau %4$s"
 "%1$s, %2$s or %3$s","%1$s, %2$s, atau %3$s"
 TikTok refused the follow with code %1$s,TikTok menolak permintaan mengikuti dengan kode %1$s
-"Follow refused, code %1$s. Maybe a hidden CAPTCHA.","Gagal mengikuti, kode %1$s. Mungkin CAPTCHA tersembunyi."
-Follow refused (%1$s). Maybe a hidden CAPTCHA.,Gagal mengikuti (%1$s). Mungkin CAPTCHA tersembunyi.
+"Follow refused, code %1$s. Maybe a hidden CAPTCHA.","Gagal mengikuti, kode %1$s. Mungkin ada CAPTCHA."
+Follow refused (%1$s). Maybe a hidden CAPTCHA.,Gagal mengikuti (%1$s). Mungkin ada CAPTCHA.
 Hushfeed is paused,Hushfeed dijeda
 "Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.","Sakelar Hushfeed sedang dijeda. Pengaturanmu tetap tersimpan. Perubahan yang dibuat saat kamu mem-patch, seperti nama atau ikon aplikasi, tetap ada."
 "TikTok closed three times within a minute of starting, so Hushfeed paused itself. Your settings stay as they are.","TikTok tertutup tiga kali dalam satu menit setelah dibuka, jadi Hushfeed menjeda dirinya sendiri. Pengaturanmu tetap seperti semula."
@@ -3054,7 +3054,7 @@ Sort pinned videos with the rest,Urutkan video yang disematkan bersama lainnya
 Hide or reorder profile tabs,Sembunyikan atau urutkan ulang tab profil
 "Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.","Pilih tab yang disembunyikan dari strip di atas video profil, misalnya Postingan ulang atau Video yang disukai, lalu pakai tanda panah untuk mengatur urutan tab lainnya. Satu tab selalu tetap ada. Mulai ulang TikTok agar berlaku."
 Hide tips on your profile,Sembunyikan tips di profil Anda
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.,Sembunyikan ajakan Tambahkan bio dan Tambahkan kampus serta gelembung tips yang ditunjukkan TikTok ke berbagai hal di profil Anda sendiri. Anda tetap bisa menambahkannya dari Edit profil.
+"Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.","Sembunyikan ajakan Tambahkan bio dan Tambahkan kampus, ide postingan di atas video Anda, serta gelembung tips yang ditunjukkan TikTok ke berbagai hal di profil Anda sendiri. Anda tetap bisa menambahkan bio atau kampus dari Edit profil."
 Show the picture before saving,Tampilkan foto sebelum menyimpan
 "With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.","Saat simpan dengan tekan lama aktif, menahan foto profil membukanya di layar penuh dalam ukuran penuh, dengan tombol Simpan di bawahnya."
 The profile picture couldn't be loaded. Try again.,Foto profilnya tidak bisa dimuat. Coba lagi.
@@ -3733,7 +3733,7 @@ Refresh your Inbox,Muat ulang kotak masuk
 200 chats saved. Reset one first.,Sudah 200 obrolan. Pulihkan satu.
 0 to 999,0 hingga 999
 Comment translation languages,Bahasa terjemahan komentar
-"Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Masukkan kode seperti am, en. Ketuk Terjemahkan di bawah komentar atau balasan untuk melihat setiap bahasa. Kosongkan untuk menonaktifkannya."
+"Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Masukkan kode seperti es, en. Ketuk Terjemahkan di bawah komentar atau balasan untuk melihat setiap bahasa. Kosongkan untuk menonaktifkannya."
 Translate,Terjemahkan
 Hold a comment to share,Tekan lama komentar untuk membagikannya
 Hide LIVE battles,Sembunyikan pertandingan LIVE
@@ -4091,3 +4091,15 @@ Show Translate on paused videos,Tampilkan Terjemahkan di video yang dijeda
 Find song,Cari lagu
 The picture couldn't be read. Try again.,Gambar tidak bisa dibaca. Coba lagi.
 No app here reads pictures. Install the Google app.,Tak ada pembaca gambar. Pasang aplikasi Google.
+TikTok has no translation for this comment.,TikTok tidak punya terjemahan untuk komentar ini.
+"Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.","Pilih jumlah tindakan yang terlihat di awal, atau sebanyak yang muat berdampingan. Nol mempertahankan tata letak TikTok. Tinggi penuh diutamakan."
+Hide the loading line,Sembunyikan garis pemuatan
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.,Sembunyikan garis tipis yang bergerak di bagian bawah video saat dimuat. Bilah progres tetap ada.
+See-through search bar,Bilah pencarian transparan
+"Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.",Hapus pita gelap di balik bilah pencarian di bawah video agar video terlihat di belakang teksnya. Anda tetap bisa mengetuknya untuk mencari.
+Collapse the bottom bar,Ciutkan bilah bawah
+"Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.","Ketuk panah kecil di samping Profil untuk menggeser bilah bawah hingga hilang di feed utama. Keterangan dan tombol turun ke tempatnya, dan panah itu mengembalikan bilah."
+Hide the bottom bar,Sembunyikan bilah bawah
+Show the bottom bar,Tampilkan bilah bawah
+Shop in the bottom bar,Toko di bilah bawah
+"Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.","Toko menempati posisi kedua di bilah bawah, menggantikan Teman, Temukan, atau Komunitas. Isinya ditentukan TikTok Shop, jadi bisa kosong di negara yang tidak memilikinya."

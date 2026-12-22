@@ -3227,7 +3227,7 @@ Pinned videos take their place in the order instead of staying at the top, so Ne
 Hide or reorder profile tabs	Profil sekmelerini gizle veya yeniden sırala
 Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.	Bir profilin videolarının üstündeki şeritte gizlenecek sekmeleri seç, örneğin Yeniden gönderilenler veya Beğenilen videolar, kalanları da oklarla istediğin sıraya koy. Bir sekme her zaman kalır. Bunu uygulamak için TikTok'u yeniden başlat.
 Hide tips on your profile	Profilindeki ipuçlarını gizle
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.	Profilindeki Biyografi ekle ve Üniversite ekle istemlerini ve TikTok'un öğeleri gösterdiği ipucu balonlarını gizle. Bunları yine Profili düzenle bölümünden ekleyebilirsin.
+Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.	Profilindeki Biyografi ekle ve Üniversite ekle istemlerini, videolarının üstündeki gönderi fikirlerini ve TikTok'un öğeleri gösterdiği ipucu balonlarını gizle. Biyografi veya üniversiteyi yine Profili düzenle bölümünden ekleyebilirsin.
 Show the picture before saving	Kaydetmeden önce resmi göster
 With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.	Uzun basarak kaydetme açıkken bir profil fotoğrafına basılı tutmak onu tam ekranda, tam boyutta açar ve altında bir Kaydet düğmesi olur.
 The profile picture couldn't be loaded. Try again.	Profil fotoğrafı yüklenemedi. Yeniden dene.
@@ -4308,7 +4308,7 @@ Refresh your Inbox	Gelen kutunu yenile
 200 chats saved. Reset one first.	200 sohbet var. Birini sıfırla.
 0 to 999	0 ile 999 arası
 Comment translation languages	Yorum çeviri dilleri
-Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	am, en gibi kodlar girin. Her dili görmek için yorumun veya yanıtın altındaki Çevir seçeneğine dokunun. Kapatmak için boş bırakın.
+Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	es, en gibi kodlar girin. Her dili görmek için yorumun veya yanıtın altındaki Çevir seçeneğine dokunun. Kapatmak için boş bırakın.
 Translate	Çevir
 Hold a comment to share	Paylaşmak için yoruma basılı tut
 Hide LIVE battles	LIVE mücadelelerini gizle
@@ -4703,3 +4703,22 @@ Find song	Şarkıyı bul
 The picture couldn't be read. Try again.	Görüntü okunamadı. Tekrar dene.
 # context: A short message after a tap on Translate, when the phone has no app that takes a picture
 No app here reads pictures. Install the Google app.	Görüntü okuyan uygulama yok. Google uygulamasını yükle.
+# context: Shown under a comment, beside the language's name, when TikTok answers a Translate tap with no text (it doesn't translate into every language)
+TikTok has no translation for this comment.	TikTok'ta bu yorumun çevirisi yok.
+# context: Settings > Share, Share actions in view. The actions run sideways, so a row holds only so many
+Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.	İlk başta kaç eylem görüneceğini seç, ya da yan yana sığdığı kadarı görünsün. Sıfır, TikTok düzenini korur. Tam yükseklik önceliklidir.
+# context: Settings > Feed screen, a switch. TikTok's thin line that grows from the middle of a video's bottom edge while it buffers
+Hide the loading line	Yükleme çizgisini gizle
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	Video yüklenirken alt kenarında hareket eden ince çizgiyi gizle. İlerleme çubuğu kalır.
+# context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
+See-through search bar	Şeffaf arama çubuğu
+Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	Videoların altındaki arama çubuğunun koyu zeminini kaldır, video yazıların arkasında görünsün. Aramak için yine dokunabilirsin.
+# context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
+Collapse the bottom bar	Alt çubuğu daralt
+Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	Ana akışta alt çubuğu kaydırıp gizlemek için Profil'in yanındaki küçük oka dokunun. Açıklama ve düğmeler onun yerine iner, ok çubuğu geri getirir.
+# context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
+Hide the bottom bar	Alt çubuğu gizle
+Show the bottom bar	Alt çubuğu göster
+# context: Settings > Feed tabs, a switch. Shop is TikTok's own bottom tab with that name, TikTok Shop the service it opens
+Shop in the bottom bar	Alt çubukta Mağaza
+Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.	Mağaza, alt çubukta Arkadaşlar, Keşfet ya da Topluluk yerine ikinci sırayı alır. Ne göstereceğine TikTok Shop karar verir, bu yüzden hizmetin olmadığı bir ülkede boş olabilir.

@@ -87,6 +87,8 @@ public final class Sketches {
         toggle("video_length_on_grid", PageSketches::lengthOnGrid);
         toggle("hide_feed_search_button", FeedSketches::hideSearchButton);
         toggle("hide_bottom_search_bar", FeedSketches::hideBottomSearchBar);
+        toggle("see_through_search_bar", FeedSketches::seeThroughSearchBar);
+        toggle("hide_loading_line", FeedSketches::hideLoadingLine);
         toggle("hide_playlist_bar", FeedSketches::hidePlaylistBar);
         toggle("hide_event_badge", FeedSketches::hideEventBadge);
         toggle("hide_inserted_cards", FeedSketches::hideInsertedCards);
@@ -98,10 +100,15 @@ public final class Sketches {
         toggle("hide_fullscreen_button", HushfeedSketches::hideFullscreenButton);
         // Feed tabs: the names over the feed and the bottom bar.
         toggle("hide_feed_tab_strip", HushfeedSketches::hideFeedTabNames);
+        toggle("discover_bottom_tab", HushfeedSketches::discoverInBottomBar);
+        toggle("friends_top_tab", HushfeedSketches::friendsInTopTabs);
+        toggle("community_bottom_tab", HushfeedSketches::communityInBottomBar);
+        toggle("shop_bottom_tab", HushfeedSketches::shopInBottomBar);
         toggle("hide_tab_badges", HushfeedSketches::hideTabBadges);
         choice("bottom_bar_height", HushfeedSketches::bottomBarHeight,
                 () -> L10n.t("Shorter"), () -> L10n.t("Taller"));
         toggle("hide_bottom_tab_labels", HushfeedSketches::hideBottomTabLabels);
+        toggle("collapse_bottom_bar", HushfeedSketches::collapseBottomBar);
         toggle("tab_hold_menu", HushfeedSketches::tabHoldMenu);
         toggle("hide_tako_ai", HushfeedSketches::hideTakoBubble);
         // Playback: the progress bar and how a video fills the screen.

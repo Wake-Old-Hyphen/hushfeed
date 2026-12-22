@@ -3052,7 +3052,7 @@ Sort pinned videos with the rest,Sắp xếp video đã ghim cùng các video kh
 Hide or reorder profile tabs,Ẩn hoặc sắp xếp lại thẻ trang cá nhân
 "Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.","Chọn các thẻ cần ẩn khỏi dải phía trên video của trang cá nhân, chẳng hạn Đăng lại hoặc Video đã thích, và dùng các mũi tên để xếp các thẻ còn lại theo thứ tự của bạn. Luôn giữ lại một thẻ. Khởi động lại TikTok để áp dụng."
 Hide tips on your profile,Ẩn mẹo trên trang cá nhân của bạn
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.,Ẩn lời nhắc Thêm tiểu sử và Thêm trường đại học cùng các bong bóng mẹo TikTok chỉ vào những mục trên trang cá nhân của bạn. Bạn vẫn có thể thêm chúng trong Sửa hồ sơ.
+"Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.","Ẩn lời nhắc Thêm tiểu sử và Thêm trường đại học, các ý tưởng bài đăng phía trên video của bạn cùng các bong bóng mẹo TikTok chỉ vào những mục trên trang cá nhân của bạn. Bạn vẫn có thể thêm tiểu sử hoặc trường đại học trong Sửa hồ sơ."
 Show the picture before saving,Hiện ảnh trước khi lưu
 "With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.","Khi bật lưu bằng nhấn giữ, nhấn giữ ảnh đại diện sẽ mở ảnh toàn màn hình ở kích thước đầy đủ, có nút Lưu bên dưới."
 The profile picture couldn't be loaded. Try again.,Không thể tải ảnh đại diện. Vui lòng thử lại.
@@ -3731,7 +3731,7 @@ Refresh your Inbox,Làm mới hộp thư
 200 chats saved. Reset one first.,Đã đủ 200 cuộc trò chuyện. Hãy xóa một mục.
 0 to 999,Từ 0 đến 999
 Comment translation languages,Ngôn ngữ dịch bình luận
-"Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Nhập mã như am, en. Nhấn Dịch bên dưới bình luận hoặc câu trả lời để xem từng ngôn ngữ. Để trống để tắt."
+"Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.","Nhập mã như es, en. Nhấn Dịch bên dưới bình luận hoặc câu trả lời để xem từng ngôn ngữ. Để trống để tắt."
 Translate,Dịch
 Hold a comment to share,Nhấn giữ bình luận để chia sẻ
 Hide LIVE battles,Ẩn trận đấu LIVE
@@ -4089,3 +4089,15 @@ Show Translate on paused videos,Hiển thị Dịch trên video đang tạm dừ
 Find song,Tìm bài hát
 The picture couldn't be read. Try again.,Không đọc được hình. Hãy thử lại.
 No app here reads pictures. Install the Google app.,Không có ứng dụng đọc hình. Hãy cài ứng dụng Google.
+TikTok has no translation for this comment.,TikTok không có bản dịch cho bình luận này.
+"Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.","Chọn số thao tác hiện lúc đầu, hoặc nhiều nhất có thể xếp cạnh nhau. Số 0 giữ bố cục của TikTok. Chế độ hiển thị hết chiều cao được ưu tiên."
+Hide the loading line,Ẩn đường tải
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.,Ẩn đường mảnh chuyển động ở cạnh dưới video khi đang tải. Thanh tiến trình vẫn còn.
+See-through search bar,Thanh tìm kiếm trong suốt
+"Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.",Bỏ dải tối sau thanh tìm kiếm bên dưới video để thấy video phía sau dòng chữ. Bạn vẫn có thể nhấn vào để tìm kiếm.
+Collapse the bottom bar,Thu gọn thanh dưới cùng
+"Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.","Chạm vào mũi tên nhỏ cạnh Trang cá nhân để trượt thanh dưới cùng đi trên bảng tin chính. Chú thích và các nút hạ xuống chỗ của thanh, và mũi tên đó đưa thanh trở lại."
+Hide the bottom bar,Ẩn thanh dưới cùng
+Show the bottom bar,Hiện thanh dưới cùng
+Shop in the bottom bar,Cửa hàng (Shop) ở thanh dưới cùng
+"Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.","Cửa hàng (Shop) nằm ở vị trí thứ hai trên thanh dưới cùng, thay chỗ Bạn bè, Khám phá hoặc Cộng đồng. Nội dung do TikTok Shop quyết định, nên có thể trống ở quốc gia chưa có dịch vụ này."

@@ -3498,7 +3498,7 @@ Pinned videos take their place in the order instead of staying at the top, so Ne
 Hide or reorder profile tabs	إخفاء علامات تبويب الملف الشخصي أو إعادة ترتيبها
 Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.	اختر علامات التبويب التي تريد إخفاءها من الشريط فوق فيديوهات الملف الشخصي، مثل إعادات النشر أو الفيديوهات التي أعجبتك، واستخدم الأسهم لترتيب البقية كما تريد. تبقى علامة تبويب واحدة دائمًا. أعد تشغيل TikTok لتطبيق هذا.
 Hide tips on your profile	إخفاء التلميحات في ملفك الشخصي
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.	إخفاء مطالبتي إضافة نبذة وإضافة كلية وفقاعات التلميحات التي يوجّهها TikTok إلى عناصر في ملفك الشخصي. يمكنك إضافتهما من تعديل الملف الشخصي.
+Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.	إخفاء مطالبتي إضافة نبذة وإضافة كلية وأفكار المنشورات فوق فيديوهاتك وفقاعات التلميحات التي يوجّهها TikTok إلى عناصر في ملفك الشخصي. يمكنك إضافة النبذة أو الكلية من تعديل الملف الشخصي.
 Show the picture before saving	عرض الصورة قبل حفظها
 With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.	مع تشغيل الحفظ بالضغط المطوّل، يفتح الضغط المطوّل على صورة الملف الشخصي الصورة بملء الشاشة وبحجمها الكامل، وتحتها زر حفظ.
 The profile picture couldn't be loaded. Try again.	تعذر تحميل صورة الملف الشخصي. حاول مرة أخرى.
@@ -4595,7 +4595,7 @@ Refresh your Inbox	حدّث صندوق الوارد
 200 chats saved. Reset one first.	بلغت 200 محادثة. أعد إحداها أولًا.
 0 to 999	من 0 إلى 999
 Comment translation languages	لغات ترجمة التعليقات
-Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	أدخل رموزًا مثل am, en. اضغط على ترجمة أسفل تعليق أو رد لرؤية كل لغة. اترك الحقل فارغًا لإيقاف الميزة.
+Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	أدخل رموزًا مثل es, en. اضغط على ترجمة أسفل تعليق أو رد لرؤية كل لغة. اترك الحقل فارغًا لإيقاف الميزة.
 Translate	ترجمة
 Hold a comment to share	اضغط مطولاً على تعليق لمشاركته
 Hide LIVE battles	إخفاء معارك LIVE
@@ -4990,3 +4990,22 @@ Find song	ابحث عن الأغنية
 The picture couldn't be read. Try again.	تعذرت قراءة الصورة. حاول مرة أخرى.
 # context: A short message after a tap on Translate, when the phone has no app that takes a picture
 No app here reads pictures. Install the Google app.	لا تطبيق هنا يقرأ الصور. ثبّت تطبيق Google.
+# context: Shown under a comment, beside the language's name, when TikTok answers a Translate tap with no text (it doesn't translate into every language)
+TikTok has no translation for this comment.	لا تتوفر في TikTok ترجمة لهذا التعليق.
+# context: Settings > Share, Share actions in view. The actions run sideways, so a row holds only so many
+Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.	اختر عدد الإجراءات التي تظهر أولاً، أو ما يتسع له الصف جنبًا إلى جنب. يحافظ الصفر على ترتيب TikTok. للارتفاع الكامل الأولوية.
+# context: Settings > Feed screen, a switch. TikTok's thin line that grows from the middle of a video's bottom edge while it buffers
+Hide the loading line	إخفاء خط التحميل
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	إخفاء الخط الرفيع المتحرك أسفل الفيديو أثناء تحميله. يبقى شريط التقدم.
+# context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
+See-through search bar	شريط بحث شفاف
+Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	إزالة الشريط الداكن خلف شريط البحث أسفل الفيديوهات ليظهر الفيديو خلف كلماته. يمكنك النقر عليه للبحث كالمعتاد.
+# context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
+Collapse the bottom bar	طي الشريط السفلي
+Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	اضغط على سهم صغير بجانب الملف الشخصي لإخفاء الشريط السفلي في الخلاصة الرئيسية. ينزل الوصف والأزرار إلى مكانه، والسهم نفسه يعيد الشريط.
+# context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
+Hide the bottom bar	إخفاء الشريط السفلي
+Show the bottom bar	إظهار الشريط السفلي
+# context: Settings > Feed tabs, a switch. Shop is TikTok's own bottom tab with that name, TikTok Shop the service it opens
+Shop in the bottom bar	المتجر في الشريط السفلي
+Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.	يأخذ المتجر الخانة الثانية في الشريط السفلي بدلًا من الأصدقاء أو اكتشف أو المجتمع. ما يعرضه يحدده TikTok Shop، لذا قد يكون فارغًا في بلد لا تتوفر فيه الخدمة.

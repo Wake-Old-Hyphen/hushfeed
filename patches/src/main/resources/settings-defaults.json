@@ -437,6 +437,7 @@
       "discover_bottom_tab",
       "friends_top_tab",
       "community_bottom_tab",
+      "shop_bottom_tab",
       "bottom_tab_icon_style",
       "bottom_bar_height",
       "hide_tab_badges",
@@ -693,6 +694,7 @@
       "pages_under_bottom_bar",
       "only_full_videos_under_bars",
       "floating_bottom_bar",
+      "collapse_bottom_bar",
       "liquid_glass_bottom_bar",
       "glass_tab_lens",
       "glass_sheets",
@@ -740,6 +742,8 @@
       "hide_live_entrance",
       "hide_following_story_count",
       "hide_video_progress_bar",
+      "hide_loading_line",
+      "see_through_search_bar",
       "hide_status_bar_in_clear_display",
       "black_live_button",
       "feed_button_color",
@@ -1960,6 +1964,12 @@
     "clear_display_fade_out": {
       "field": "CLEAR_DISPLAY_FADE_OUT",
       "key": "clear_display_fade_out",
+      "type": "boolean",
+      "default": false
+    },
+    "collapse_bottom_bar": {
+      "field": "COLLAPSE_BOTTOM_BAR",
+      "key": "collapse_bottom_bar",
       "type": "boolean",
       "default": false
     },
@@ -3968,6 +3978,12 @@
     "hide_live_service_plus": {
       "field": "HIDE_LIVE_SERVICE_PLUS",
       "key": "hide_live_service_plus",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_loading_line": {
+      "field": "HIDE_LOADING_LINE",
+      "key": "hide_loading_line",
       "type": "boolean",
       "default": false
     },
@@ -6109,6 +6125,12 @@
       "type": "boolean",
       "default": false
     },
+    "see_through_search_bar": {
+      "field": "SEE_THROUGH_SEARCH_BAR",
+      "key": "see_through_search_bar",
+      "type": "boolean",
+      "default": false
+    },
     "see_through_status_bar": {
       "field": "SEE_THROUGH_STATUS_BAR",
       "key": "see_through_status_bar",
@@ -6364,6 +6386,12 @@
     "shift_wide_videos": {
       "field": "SHIFT_WIDE_VIDEOS",
       "key": "shift_wide_videos",
+      "type": "boolean",
+      "default": false
+    },
+    "shop_bottom_tab": {
+      "field": "SHOP_BOTTOM_TAB",
+      "key": "shop_bottom_tab",
       "type": "boolean",
       "default": false
     },

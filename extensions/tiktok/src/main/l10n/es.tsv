@@ -3227,7 +3227,7 @@ Pinned videos take their place in the order instead of staying at the top, so Ne
 Hide or reorder profile tabs	Ocultar o reordenar las pestañas del perfil
 Pick the tabs to hide from the strip above a profile's videos, such as Reposts or Liked videos, and use the arrows to put the rest in your order. One tab always stays. Restart TikTok to apply this.	Elige las pestañas que quieres ocultar en la franja sobre los vídeos de un perfil, como Republicaciones o Vídeos que le gustaron, y usa las flechas para poner las demás en tu orden. Siempre se queda una pestaña. Reinicia TikTok para que se aplique.
 Hide tips on your profile	Ocultar consejos en tu perfil
-Hide the Add bio and Add college prompts and the tip bubbles TikTok points at things on your own profile. You can still add them from Edit profile.	Oculta los avisos Añadir biografía y Añadir universidad y las burbujas de consejos con las que TikTok señala cosas en tu propio perfil. Puedes seguir añadiéndolos desde Editar perfil.
+Hide the Add bio and Add college prompts, the post ideas above your videos and the tip bubbles TikTok points at things on your own profile. You can still add a bio or college from Edit profile.	Oculta los avisos Añadir biografía y Añadir universidad, las ideas de publicaciones que salen encima de tus vídeos y las burbujas de consejos con las que TikTok señala cosas en tu propio perfil. Puedes seguir añadiendo una biografía o universidad desde Editar perfil.
 Show the picture before saving	Mostrar la foto antes de guardarla
 With the long press save on, holding a profile picture opens it full screen at full size, with a Save button under it.	Con el guardado por pulsación larga activado, mantener pulsada una foto de perfil la abre a pantalla completa y a tamaño completo, con un botón Guardar debajo.
 The profile picture couldn't be loaded. Try again.	La foto de perfil no cargó. Inténtalo de nuevo.
@@ -4308,7 +4308,7 @@ Refresh your Inbox	Actualiza la bandeja de entrada
 200 chats saved. Reset one first.	Ya hay 200 chats. Restablece uno.
 0 to 999	De 0 a 999
 Comment translation languages	Idiomas de traducción de comentarios
-Enter codes like am, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	Escribe códigos como am, en. Toca Traducir debajo de un comentario o una respuesta para ver cada idioma. Déjalo en blanco para desactivar la opción.
+Enter codes like es, en. Tap Translate under a comment or reply to see each language. Leave blank to turn it off.	Escribe códigos como es, en. Toca Traducir debajo de un comentario o una respuesta para ver cada idioma. Déjalo en blanco para desactivar la opción.
 Translate	Traducir
 Hold a comment to share	Mantén pulsado un comentario para compartirlo
 Hide LIVE battles	Ocultar batallas LIVE
@@ -4703,3 +4703,22 @@ Find song	Buscar canción
 The picture couldn't be read. Try again.	No se pudo leer la imagen. Inténtalo de nuevo.
 # context: A short message after a tap on Translate, when the phone has no app that takes a picture
 No app here reads pictures. Install the Google app.	Ninguna app lee imágenes. Instala la app de Google.
+# context: Shown under a comment, beside the language's name, when TikTok answers a Translate tap with no text (it doesn't translate into every language)
+TikTok has no translation for this comment.	TikTok no tiene traducción para este comentario.
+# context: Settings > Share, Share actions in view. The actions run sideways, so a row holds only so many
+Choose how many actions to show at first, or as many as fit side by side. Zero keeps TikTok's layout. Full height takes priority.	Elige cuántas acciones se ven al principio, o las que quepan una junto a otra. Cero mantiene el diseño de TikTok. La altura completa tiene prioridad.
+# context: Settings > Feed screen, a switch. TikTok's thin line that grows from the middle of a video's bottom edge while it buffers
+Hide the loading line	Ocultar la línea de carga
+Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	Oculta la línea fina que se mueve en la parte inferior de un video mientras carga. La barra de progreso se queda.
+# context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
+See-through search bar	Barra de búsqueda transparente
+Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	Quita la franja oscura de la barra de búsqueda bajo los videos para que el video se vea detrás del texto. Puedes seguir tocándola para buscar.
+# context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
+Collapse the bottom bar	Contraer la barra inferior
+Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	Toca una flechita junto a Perfil para ocultar la barra inferior en el feed principal. La descripción y los botones bajan a su lugar, y la flecha trae la barra de vuelta.
+# context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
+Hide the bottom bar	Ocultar la barra inferior
+Show the bottom bar	Mostrar la barra inferior
+# context: Settings > Feed tabs, a switch. Shop is TikTok's own bottom tab with that name, TikTok Shop the service it opens
+Shop in the bottom bar	Tienda en la barra inferior
+Shop takes the second spot in the bottom bar, in place of Friends, Discover or Community. What it shows is up to TikTok Shop, so it can be empty in a country that doesn't have it.	Tienda ocupa el segundo lugar de la barra inferior, en vez de Amigos, Descubrir o Comunidad. Lo que muestra depende de TikTok Shop, así que puede estar vacía en un país donde no existe.

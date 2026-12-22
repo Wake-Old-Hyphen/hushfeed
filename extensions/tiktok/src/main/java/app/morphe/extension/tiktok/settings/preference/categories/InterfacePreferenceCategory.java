@@ -1135,6 +1135,9 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new TogglePreference(context, "Hide the progress bar",
                     "Hide the line on videos, even in Clear display. You can still drag to seek. This overrides Keep the progress bar.",
                     Settings.HIDE_VIDEO_PROGRESS_BAR));
+            addPreference(new TogglePreference(context, "Hide the loading line",
+                    "Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.",
+                    Settings.HIDE_LOADING_LINE));
             addPreference(new TogglePreference(context, "Hide the status bar in Clear display",
                     "Hide the clock and status icons until you leave Clear display.",
                     Settings.HIDE_STATUS_BAR_IN_CLEAR_DISPLAY));
@@ -1208,6 +1211,12 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "If the feed's video blinks as you swipe with See-through bottom bar on, this draws it inside TikTok instead of on a layer of its own. It can use a little more battery. Needs See-through bottom bar.",
                     Settings.SEE_THROUGH_VIDEO_IN_WINDOW
             ));
+            addPreference(new TogglePreference(
+                    context,
+                    "See-through search bar",
+                    "Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.",
+                    Settings.SEE_THROUGH_SEARCH_BAR
+            ));
             // #436: Community and the other pages that stop at the bar, under it.
             addPreference(new TogglePreference(
                     context,
@@ -1236,6 +1245,12 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     new String[]{"Standard", "Rounder", "Fully round"},
                     new String[]{"standard", "rounder", "round"})
                     .withNote("Round the corners of glass sheets, the floating bar and its lens. LIVE panels stay as they are."));
+            addPreference(new TogglePreference(
+                    context,
+                    "Collapse the bottom bar",
+                    "Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.",
+                    Settings.COLLAPSE_BOTTOM_BAR
+            ));
             addPreference(new TogglePreference(
                     context,
                     "Liquid glass look",
