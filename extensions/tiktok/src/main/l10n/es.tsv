@@ -899,7 +899,7 @@ Open a share sheet once, then return here to choose its actions.	Abre una vez el
 Open comments	Abrir los comentarios
 Open external links directly	Abrir los enlaces externos directamente
 Open messages	Abrir los mensajes
-Open profile and story website links in your system browser instead of TikTok's in-app browser.	Abrir los enlaces web de perfiles e historias en tu navegador del sistema en vez de en el navegador interno de TikTok.
+Open website links from profiles, stories, chats and videos in your system browser instead of TikTok's in-app browser.	Abrir los enlaces web de perfiles, historias, chats y videos en tu navegador del sistema en vez de en el navegador interno de TikTok.
 Open the feed anyway	Abrir el feed de todas formas
 Open the feed anyway, %1$d left today	Abrir el feed de todas formas, quedan %1$d hoy
 Open the feed anyway, the last time today	Abrir el feed de todas formas, por última vez hoy
@@ -4693,3 +4693,13 @@ Noticed %1$s	Notado: %1$s
 Blocked you, noticed %1$s	Te bloqueó, notado: %1$s
 # context: A line under a person's name. %1$s is the date and time this phone first saw it
 Unblocked you, noticed %1$s	Te desbloqueó, notado: %1$s
+Show Find song on paused videos	Mostrar Buscar canción en los videos en pausa
+Add a Find song button beside the play icon while a video is paused. It names the song with Shazam.	Agrega un botón Buscar canción junto al icono de reproducción mientras un video está en pausa. Identifica la canción con Shazam.
+Show Translate on paused videos	Mostrar Traducir en los videos en pausa
+Add a Translate button beside the play icon while a video is paused, and one on the screen where you crop its picture. The picture opens in Google Translate or Google Lens, so it goes to Google.	Agrega un botón Traducir junto al icono de reproducción mientras un video está en pausa, y otro en la pantalla donde recortas su imagen. La imagen se abre en el Traductor de Google o en Google Lens, así que llega a Google.
+# context: The label under a round button on a paused video, about 12 characters wide. A tap names the song that's playing
+Find song	Buscar canción
+# context: A short message after a tap on Translate, when the paused picture couldn't be copied
+The picture couldn't be read. Try again.	No se pudo leer la imagen. Inténtalo de nuevo.
+# context: A short message after a tap on Translate, when the phone has no app that takes a picture
+No app here reads pictures. Install the Google app.	Ninguna app lee imágenes. Instala la app de Google.

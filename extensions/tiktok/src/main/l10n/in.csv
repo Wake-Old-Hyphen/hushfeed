@@ -883,7 +883,7 @@ Only tabs TikTok has loaded on this device are shown here. This doesn't force un
 Open comments,Buka komentar
 Open external links directly,Buka tautan luar secara langsung
 Open messages,Buka pesan
-Open profile and story website links in your system browser instead of TikTok's in-app browser.,"Buka tautan situs di profil dan Story lewat peramban sistemmu, bukan peramban dalam aplikasi TikTok."
+"Open website links from profiles, stories, chats and videos in your system browser instead of TikTok's in-app browser.","Buka tautan situs di profil, Story, chat, dan video lewat peramban sistemmu, bukan peramban dalam aplikasi TikTok."
 Open the feed anyway,Tetap buka feed
 "Open the feed anyway, %1$d left today","Tetap buka feed, sisa %1$d hari ini"
 "Open the feed anyway, the last time today","Tetap buka feed, terakhir kali hari ini"
@@ -4084,3 +4084,10 @@ Unblocked you,Membuka blokir Anda
 Noticed %1$s,Terdeteksi %1$s
 "Blocked you, noticed %1$s","Memblokir Anda, terdeteksi %1$s"
 "Unblocked you, noticed %1$s","Membuka blokir Anda, terdeteksi %1$s"
+Show Find song on paused videos,Tampilkan Cari lagu di video yang dijeda
+Add a Find song button beside the play icon while a video is paused. It names the song with Shazam.,Menambahkan tombol Cari lagu di samping ikon putar saat video dijeda. Tombol ini mengenali lagunya dengan Shazam.
+Show Translate on paused videos,Tampilkan Terjemahkan di video yang dijeda
+"Add a Translate button beside the play icon while a video is paused, and one on the screen where you crop its picture. The picture opens in Google Translate or Google Lens, so it goes to Google.","Menambahkan tombol Terjemahkan di samping ikon putar saat video dijeda, dan satu lagi di layar tempat kamu memotong gambarnya. Gambar dibuka di Google Terjemahan atau Google Lens, jadi gambarnya dikirim ke Google."
+Find song,Cari lagu
+The picture couldn't be read. Try again.,Gambar tidak bisa dibaca. Coba lagi.
+No app here reads pictures. Install the Google app.,Tak ada pembaca gambar. Pasang aplikasi Google.

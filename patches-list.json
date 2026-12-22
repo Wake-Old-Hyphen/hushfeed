@@ -11403,7 +11403,7 @@
     },
     {
       "name": "Open external links directly",
-      "description": "Opens website links from profiles and stories in your phone's own browser instead of TikTok's built-in one. On by default. Turn it off in Hushfeed settings > Privacy.",
+      "description": "Opens website links from profiles, stories, chats and videos in your phone's own browser instead of TikTok's built-in one. On by default. Turn it off in Hushfeed settings > Privacy.",
       "category": "Interaction",
       "use": true,
       "dependencies": [
@@ -11504,6 +11504,65 @@
           "required": false,
           "type": "kotlin.String",
           "default": "off",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Paused video buttons",
+      "description": "Adds Find song and Translate buttons on either side of the play icon while a video is paused. Find song names the song with Shazam. Translate opens the picture in Google Translate or Google Lens, and the screen where you crop a picture gets a Translate button too. Starts off. Turn it on in Hushfeed settings > Feed screen.",
+      "category": "Interface",
+      "use": true,
+      "dependencies": [
+        "Block author button",
+        "Patch",
+        "Settings"
+      ],
+      "compatiblePackages": {
+        "com.zhiliaoapp.musically": [
+          "48.3.3"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "TikTok",
+          "packageName": "com.zhiliaoapp.musically",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "targets": [
+            {
+              "version": "48.3.3",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024803030,
+                "ARMEABI_V7A": 2024803030,
+                "X86": 2024803030,
+                "X86_64": 2024803030
+              }
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "paused_find_song",
+          "title": "Default: paused find song",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "paused_translate",
+          "title": "Default: paused translate",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         }
       ]
