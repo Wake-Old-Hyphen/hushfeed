@@ -233,19 +233,30 @@ jobs:
             "$NAI64_DOWNLOAD_URL" -o bundles/nai64.mpp
           test -s bundles/nai64.mpp
 
-      - name: Download kveld9 bundle and hosts blocklist (mirror)
+      - name: Download kveld9 bundle and hosts blocklist
         run: |
           set -euo pipefail
           mkdir -p bundles build
-          KVELD9_URL=$(curl --fail --show-error --silent --location \
-            "https://git.kvkdns.org/kveld9/kveld-morphe-patches/raw/branch/main/patches-bundle.json" |
-            jq -er '.download_url')
+          
+          # Fetch metadata directly from kveld9's restored GitHub repo
+          KVELD9_META=$(curl --fail --show-error --silent --location \
+            "https://raw.githubusercontent.com/kveld9/kveld-morphe-patches/main/patches-bundle.json")
+          KVELD9_URL=$(echo "$KVELD9_META" | jq -er '.download_url')
+          
+          if [ -z "$KVELD9_URL" ] || [ "$KVELD9_URL" = "null" ]; then
+            echo "::error::Could not extract download_url from kveld9 patches-bundle.json"
+            exit 1
+          fi
+          
           curl --fail --show-error --location -o bundles/kveld9.mpp "$KVELD9_URL"
+          test -s bundles/kveld9.mpp
 
+          # Download HaGeZi TikTok blocklist
           curl --fail --show-error --silent --location \
             -o build/hosts-blocklist.txt \
             https://hagezi-mirror.dnsbunker.org/hosts/native.tiktok.extended.txt
           test -s build/hosts-blocklist.txt
+          
           echo "kveld9 bundle ready; hosts blocklist: $(wc -l < build/hosts-blocklist.txt) rules"
 
       - name: Generate options
