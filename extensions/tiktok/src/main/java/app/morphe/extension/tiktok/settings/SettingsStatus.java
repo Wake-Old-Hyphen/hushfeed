@@ -198,6 +198,7 @@ public class SettingsStatus {
     public static boolean pausedVideoButtonsEnabled = false;
     public static boolean effectDeviceSpoofEnabled = false;
     public static boolean gameLiveDeviceEnabled = false;
+    public static boolean broadcastQualityEnabled = false;
     public static boolean launcherShortcutsEnabled = false;
     public static boolean firstLaunchSetupEnabled = false;
     public static boolean duetStitchEnabled = false;
@@ -850,6 +851,10 @@ public class SettingsStatus {
         gameLiveDeviceEnabled = true;
     }
 
+    public static void enableBroadcastQuality() {
+        broadcastQualityEnabled = true;
+    }
+
     public static void enableLauncherShortcuts() {
         launcherShortcutsEnabled = true;
     }
@@ -1110,6 +1115,13 @@ public class SettingsStatus {
 
     public static void enableFeedTextSize() {
         feedTextSizeEnabled = true;
+    }
+
+    /** Hide caption extras found where TikTok finishes a caption on this build and hooked it. */
+    public static boolean hideCaptionExtrasEnabled = false;
+
+    public static void enableHideCaptionExtras() {
+        hideCaptionExtrasEnabled = true;
     }
 
     /** Hide video overlays found the Footnotes banner's gate on this build and hooked it. */

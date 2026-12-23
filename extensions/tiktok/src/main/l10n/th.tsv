@@ -1015,7 +1015,15 @@ Lab settings put back	นำการตั้งค่า Lab กลับม�
 Restoring your settings	กำลังกู้คืนการตั้งค่าของคุณ
 Resume videos after scrolling	เล่นวิดีโอต่อหลังจากการเลื่อน
 Keep the For You list after a restart	เก็บรายการสำหรับคุณไว้หลังรีสตาร์ท
-For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below. Kept for two days.	สำหรับคุณจะเปิดที่วิดีโอที่คุณดูค้างไว้ แม้จะปิด TikTok ไปแล้ว วิดีโอที่อยู่ก่อนและหลังจะกลับมาด้วย และวิดีโอใหม่จะตามมาด้านล่าง เก็บไว้สองวัน
+For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below.	สำหรับคุณจะเปิดที่วิดีโอที่คุณดูค้างไว้ แม้จะปิด TikTok ไปแล้ว วิดีโอที่อยู่ก่อนและหลังจะกลับมาด้วย และวิดีโอใหม่จะตามมาด้านล่าง
+12 hours	12 ชั่วโมง
+2 days	2 วัน
+24 hours	24 ชั่วโมง
+3 days	3 วัน
+6 hours	6 ชั่วโมง
+Counted from the last video you watched. After that, For You starts over.	นับจากวิดีโอล่าสุดที่คุณดู หลังจากนั้นสำหรับคุณจะเริ่มใหม่
+How long the For You list is kept	ระยะเวลาที่เก็บรายการสำหรับคุณ
+Refresh For You	รีเฟรชสำหรับคุณ
 Retry	ลองใหม่
 Return a copy with the fields below changed	ส่งคืนสำเนาที่มีการเปลี่ยนแปลงช่องข้อมูลด้านล่าง
 Return after using a TikTok feature to see every gate read during the recording.	กลับมาหลังจากใช้ฟีเจอร์ TikTok เพื่อดูการอ่านเกตทั้งหมดระหว่างการบันทึก
@@ -4421,7 +4429,7 @@ How many collections to show before More.	จำนวนคอลเลกช�
 Collection order	ลำดับคอลเลกชัน
 Separate names with | to show them first in both lists. Other collections keep their order.	คั่นชื่อด้วย | เพื่อให้ขึ้นก่อนในทั้งสองรายการ คอลเลกชันอื่นจะเรียงตามเดิม
 Hide Create new collection	ซ่อนปุ่มสร้างคอลเลกชันใหม่
-Remove the create button from the full list.	นำปุ่มสร้างออกจากรายการทั้งหมด
+Remove the create button from the full list and from Collections on your profile.	นำปุ่มสร้างออกจากรายการทั้งหมดและจากคอลเลกชันในโปรไฟล์ของคุณ
 Glass feed tabs	แท็บฟีดแบบกระจก
 Show glass behind Following, For You and the other tabs at the top of the feed.	แสดงพื้นหลังกระจกใต้แท็บกำลังติดตาม สำหรับคุณ และแท็บอื่น ๆ ด้านบนของฟีด
 Choose streak friends	เลือกเพื่อนสำหรับสตรีก
@@ -4715,10 +4723,10 @@ Hide the loading line	ซ่อนเส้นการโหลด
 Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	ซ่อนเส้นบางที่เคลื่อนไหวตามขอบล่างของวิดีโอขณะโหลด แถบความคืบหน้ายังอยู่
 # context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
 See-through search bar	แถบค้นหาแบบโปร่งใส
-Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	เอาแถบสีเข้มหลังแถบค้นหาใต้วิดีโอออก เพื่อให้เห็นวิดีโออยู่หลังข้อความ ยังแตะเพื่อค้นหาได้เหมือนเดิม
+Take the dark band off the search bar and the other links below videos, so the video shows behind the words. You can still tap them.	เอาแถบสีเข้มหลังแถบค้นหาและลิงก์อื่น ๆ ใต้วิดีโอออก เพื่อให้เห็นวิดีโออยู่หลังข้อความ ยังแตะได้เหมือนเดิม
 # context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
 Collapse the bottom bar	ยุบแถบด้านล่าง
-Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	แตะลูกศรเล็กๆ ข้างโปรไฟล์เพื่อเลื่อนแถบด้านล่างออกไปในฟีดหลัก คำบรรยายและปุ่มจะเลื่อนลงมาแทนที่ และลูกศรเดิมจะนำแถบกลับมา
+Tap a small arrow beside Profile to slide the bottom bar away, on the feed and on every other tab. What's on the page moves down into the bar's place. The arrow brings the bar back.	แตะลูกศรเล็กๆ ข้างโปรไฟล์เพื่อเลื่อนแถบด้านล่างออกไป ทั้งบนฟีดและในทุกแท็บอื่น เนื้อหาในหน้านั้นจะเลื่อนลงมาแทนที่แถบ ลูกศรเดิมจะนำแถบกลับมา
 # context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
 Hide the bottom bar	ซ่อนแถบด้านล่าง
 Show the bottom bar	แสดงแถบด้านล่าง
@@ -4730,3 +4738,24 @@ Hide film, show and game tags	ซ่อนแท็กภาพยนตร์ �
 Hide the tags above a video's description that name the film, series, anime, book, podcast or game it's about. Location labels and effect tags have their own switches.	ซ่อนแท็กเหนือคำอธิบายวิดีโอที่บอกชื่อภาพยนตร์ ซีรีส์ อนิเมะ หนังสือ พอดแคสต์ หรือเกมที่วิดีโอพูดถึง ป้ายระบุตำแหน่งที่ตั้งและแท็กเอฟเฟกต์มีสวิตช์ของตัวเอง
 # context: search words for the bottom bar's see-through switches, never shown
 transparent navigation bar transparent bottom bar translucent bar	แถบนำทางโปร่งใส แถบด้านล่างโปร่งใส แถบโปร่งแสง
+# context: Settings > App, a switch and its description. It holds the picture size, frame rate and bitrate of a LIVE you broadcast yourself
+Keep your LIVE's quality up	รักษาคุณภาพ LIVE ของคุณให้สูงไว้
+TikTok lowers your LIVE's picture size, frame rate and bitrate when your upload slows down or your phone works too hard. With this on, it stays at the quality it started with. Turn it on before you go LIVE. It needs a fast, steady upload. On a slow one your LIVE may stutter for viewers, and your phone may get warmer.	TikTok จะลดขนาดภาพ อัตราเฟรม และบิตเรตของ LIVE ของคุณเมื่ออัปโหลดช้าลงหรือโทรศัพท์ทำงานหนักเกินไป เมื่อเปิดตัวเลือกนี้ LIVE จะคงคุณภาพเดิมตั้งแต่ตอนเริ่ม เปิดก่อนเริ่ม LIVE ต้องใช้อินเทอร์เน็ตที่อัปโหลดได้เร็วและเสถียร หากอัปโหลดช้า LIVE อาจกระตุกสำหรับผู้ชม และโทรศัพท์อาจร้อนขึ้น
+# context: Settings > Feed screen, a switch. A caption is the text under a video. TikTok links some of its words to a search
+Hide search words in captions	ซ่อนคำค้นหาในคำบรรยาย
+TikTok puts a dotted line under some words in a caption, and tapping one opens a search. With this on they're plain text, and a tap on them does what it does on the rest of the caption.	TikTok ใส่เส้นประใต้บางคำในคำบรรยาย และเมื่อแตะคำนั้นจะเปิดการค้นหา เมื่อเปิดตัวเลือกนี้ คำเหล่านั้นจะเป็นข้อความธรรมดา และการแตะจะทำงานเหมือนส่วนอื่นของคำบรรยาย
+# context: Settings > Feed screen, a switch. A caption is the text under a video or photo post
+Hide hashtags in captions	ซ่อนแฮชแท็กในคำบรรยาย
+Leave the hashtags out of captions, on videos and photo posts. The rest of the text stays, and a caption with nothing but hashtags takes no room.	ตัดแฮชแท็กออกจากคำบรรยาย ทั้งในวิดีโอและโพสต์รูปภาพ ข้อความส่วนที่เหลือยังอยู่ และคำบรรยายที่มีแต่แฮชแท็กจะไม่กินที่
+# context: Settings > Feed screen, a switch. The bottom bar holds TikTok's tabs, Home to Profile
+Hide the line above the bottom bar	ซ่อนเส้นเหนือแถบด้านล่าง
+Hide the thin light line along the top edge of the bottom bar, on the feed and on every other tab.	ซ่อนเส้นบางสีอ่อนตามขอบบนของแถบด้านล่าง ทั้งบนฟีดและในทุกแท็บอื่น
+# context: Settings > Comments, a switch. First comment is the small label TikTok puts under a comment
+Hide the First comment label	ซ่อนป้าย "ความคิดเห็นแรก"
+Hide the label TikTok puts under the first comment on a video. The comment stays.	ซ่อนป้ายที่ TikTok ใส่ไว้ใต้ความคิดเห็นแรกของวิดีโอ ตัวความคิดเห็นยังอยู่
+# context: Settings > Feed screen, a switch. See translation, Translating and See original are TikTok's own link texts under a caption
+Hide See translation under captions	ซ่อน "ดูคำแปล" ใต้คำบรรยาย
+Hide the See translation link under captions, on videos and photo posts, and the Translating and See original texts that take its place. A caption TikTok translates by itself still shows translated.	ซ่อนลิงก์ "ดูคำแปล" ใต้คำบรรยาย ทั้งในวิดีโอและโพสต์รูปภาพ รวมถึงข้อความ "กำลังแปล" และ "ดูต้นฉบับ" ที่ขึ้นมาแทน คำบรรยายที่ TikTok แปลให้เองยังแสดงเป็นคำแปลเหมือนเดิม
+# context: Settings > Comments, a slider from 0 to 100% under Comment sheet opacity, and its text
+Comment sheet blur	ความเบลอของแผงความคิดเห็น
+Blurs the video behind the comments, more as you raise it. It shows best with a lower Comment sheet opacity. If that's at 100, the sheet turns a little see-through while this is above 0. Needs Android 12 and up.	เบลอวิดีโอด้านหลังความคิดเห็น ยิ่งเพิ่มค่ายิ่งเบลอมากขึ้น จะเห็นได้ชัดที่สุดเมื่อลด "ความทึบของแผงความคิดเห็น" ถ้าค่านั้นอยู่ที่ 100 แผงจะโปร่งใสเล็กน้อยขณะที่ค่านี้มากกว่า 0 ต้องใช้ Android 12 ขึ้นไป

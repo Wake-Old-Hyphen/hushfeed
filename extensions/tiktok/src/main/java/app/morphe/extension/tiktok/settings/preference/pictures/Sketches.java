@@ -89,6 +89,9 @@ public final class Sketches {
         toggle("hide_bottom_search_bar", FeedSketches::hideBottomSearchBar);
         toggle("see_through_search_bar", FeedSketches::seeThroughSearchBar);
         toggle("hide_loading_line", FeedSketches::hideLoadingLine);
+        toggle("hide_caption_search_words", FeedSketches::hideCaptionSearchWords);
+        toggle("hide_caption_hashtags", FeedSketches::hideCaptionHashtags);
+        toggle("hide_caption_translate_link", FeedSketches::hideCaptionTranslateLink);
         toggle("hide_playlist_bar", FeedSketches::hidePlaylistBar);
         toggle("hide_location_labels", FeedSketches::hidePlaceTag);
         toggle("hide_creation_tags", FeedSketches::hideEffectTag);
@@ -112,6 +115,7 @@ public final class Sketches {
                 () -> L10n.t("Shorter"), () -> L10n.t("Taller"));
         toggle("hide_bottom_tab_labels", HushfeedSketches::hideBottomTabLabels);
         toggle("collapse_bottom_bar", HushfeedSketches::collapseBottomBar);
+        toggle("hide_bottom_bar_line", FeedSketches::hideBottomBarLine);
         toggle("tab_hold_menu", HushfeedSketches::tabHoldMenu);
         toggle("hide_tako_ai", HushfeedSketches::hideTakoBubble);
         // Playback: the progress bar and how a video fills the screen.
@@ -133,6 +137,7 @@ public final class Sketches {
         // Comments.
         toggle("comment_translate_button", PageSketches::commentTranslateButton);
         toggle("comment_sort_controls", PageSketches::commentSortOptions);
+        toggle("comment_sheet_blur", PageSketches::commentSheetBlur);
         toggle("comments_full_height", PageSketches::commentsFullHeight);
         toggle("show_commenter_handle", PageSketches::commenterHandles);
         toggle("show_commenter_region", PageSketches::commenterRegions);
@@ -140,6 +145,7 @@ public final class Sketches {
         toggle("find_commenter", PageSketches::onePersonsComments);
         toggle("hide_comment_quick_reactions", PageSketches::hideQuickReactions);
         toggle("hide_comment_eggs", PageSketches::hideCommentAds);
+        toggle("hide_first_comment_label", PageSketches::hideFirstCommentLabel);
         toggle("enable_voice_comments", PageSketches::voiceComments);
         // Inbox and chats.
         toggle("hide_inbox_new_followers", PageSketches::hideNewFollowers);

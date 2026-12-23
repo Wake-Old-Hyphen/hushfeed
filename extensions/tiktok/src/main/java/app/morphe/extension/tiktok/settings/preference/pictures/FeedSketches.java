@@ -342,6 +342,33 @@ final class FeedSketches {
         if (!on) p.rect(WIDTH / 2f - 24, TABS - 1.4f, WIDTH / 2f + 24, TABS, 0, p.accent);
     }
 
+    /** The dots under a few words of the caption's first line. */
+    static void hideCaptionSearchWords(Phone p, boolean on) {
+        feed(p, USUAL, 0);
+        if (on) return;
+        for (float x = 20; x < 42; x += 2.4f) p.circle(x, TABS - 11, 0.6f, p.accent);
+    }
+
+    /** A third line of the caption, three hashtags long. */
+    static void hideCaptionHashtags(Phone p, boolean on) {
+        feed(p, USUAL, 0);
+        if (on) return;
+        p.text(4, TABS - 4, 13, p.accent);
+        p.text(20, TABS - 4, 10, p.accent);
+        p.text(33, TABS - 4, 14, p.accent);
+    }
+
+    /** The link on a line of its own under the caption. */
+    static void hideCaptionTranslateLink(Phone p, boolean on) {
+        feed(p, USUAL, 0);
+        if (!on) p.text(4, TABS - 4, 24, p.accent);
+    }
+
+    static void hideBottomBarLine(Phone p, boolean on) {
+        feed(p, USUAL, 0);
+        if (!on) p.rect(0, TABS - 0.6f, WIDTH, TABS + 0.6f, 0, p.accent);
+    }
+
     static void hidePlaylistBar(Phone p, boolean on) {
         hides(p, on, PLAYLIST);
     }

@@ -48,6 +48,11 @@ import app.morphe.extension.tiktok.interaction.VideoFit;
  * a share of the page's height that it works out once, as the photo comes in, from the page as it
  * is then: down to the caption for a photo it shows whole. So the page has to have TikTok's height
  * before that, and gets the bar's rows only once a photo is in that covers all of it.
+ *
+ * <p>With the comments open TikTok draws the picture smaller and moves it up over the sheet. Read as
+ * the picture's own offset, that move took the padding away, the space changed its height, and TikTok
+ * answers a new height by putting the picture back in the middle of it: small, and behind the sheet
+ * (#791). So a cell keeps whatever it has until its picture is back at the size it rests at.
  */
 final class PicturePlace {
     /** A picture within this many px of its space's height fills it. */
@@ -56,6 +61,8 @@ final class PicturePlace {
     private static final Set<View> KEPT = Collections.newSetFromMap(new WeakHashMap<>());
     /** Columns this padded, with the padding TikTok had under them. */
     private static final Map<View, Integer> PADDED = new WeakHashMap<>();
+    /** How far TikTok had moved each column's picture when it was last placed. */
+    private static final Map<View, Float> RESTS = new WeakHashMap<>();
 
     /** One overlay pass's say on the bars around the video. */
     static final class Bars {
@@ -137,6 +144,10 @@ final class PicturePlace {
 
     private static void place(LinearLayout column, Bars bars, @Nullable View top, @Nullable View bottom,
                               @Nullable View player) {
+        if (shrunk(player) || movedOverComments(column, player)) return;
+        View picture = pictureIn(player);
+        if (picture == null) RESTS.remove(column);
+        else RESTS.put(column, moved(picture, player));
         boolean keep = (bars.topGoes || bars.bottomGoes) && keep(column, bars, top, bottom, player);
         if (keep) KEPT.add(column);
         else KEPT.remove(column);
@@ -145,6 +156,23 @@ final class PicturePlace {
         if (changed) layOutAgain(column);
         View stickers = stickersBeside(column, bars.stickersId);
         if (stickers != null && pad(stickers, under)) layOutAgain(stickers);
+    }
+
+    /** Whether TikTok has the picture in {@code player} drawn small, over its comments. */
+    private static boolean shrunk(@Nullable View player) {
+        View picture = pictureIn(player);
+        return picture != null && (SeeThroughStatusBar.shrunk(picture)
+                || picture != player && SeeThroughStatusBar.shrunk(player));
+    }
+
+    /**
+     * Whether TikTok has the picture in {@code player} moved up over its comments. One that's short
+     * enough for the room above the sheet goes up without being drawn any smaller.
+     */
+    private static boolean movedOverComments(View column, @Nullable View player) {
+        Float rest = RESTS.get(column);
+        View picture = pictureIn(player);
+        return rest != null && picture != null && moved(picture, player) < rest - 1f && GlassSheets.commentsOver(player);
     }
 
     /**

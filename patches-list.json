@@ -2751,6 +2751,15 @@
           "values": null
         },
         {
+          "key": "hide_first_comment_label",
+          "title": "Default: hide first comment label",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hide_comment_box_buttons",
           "title": "Default: hide comment box buttons",
           "description": null,
@@ -5802,6 +5811,24 @@
           "values": null
         },
         {
+          "key": "hold_home_refresh",
+          "title": "Default: hold home refresh",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hold_home_create",
+          "title": "Default: hold home create",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hold_home_settings",
           "title": "Default: hold home settings",
           "description": null,
@@ -6951,6 +6978,73 @@
         {
           "key": "profile_hold_opens_local_watch_history",
           "title": "Default: profile hold opens local watch history",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Hide caption extras",
+      "description": "Turns the words TikTok marks for a search in a caption back into plain text, and can leave out the hashtags and the See translation link, on videos and photo posts. All three switches start off in Hushfeed settings > Feed screen.",
+      "category": "Interface",
+      "use": true,
+      "dependencies": [
+        "Patch",
+        "Settings"
+      ],
+      "compatiblePackages": {
+        "com.zhiliaoapp.musically": [
+          "48.3.3"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "TikTok",
+          "packageName": "com.zhiliaoapp.musically",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "targets": [
+            {
+              "version": "48.3.3",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024803030,
+                "ARMEABI_V7A": 2024803030,
+                "X86": 2024803030,
+                "X86_64": 2024803030
+              }
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "hide_caption_search_words",
+          "title": "Default: hide caption search words",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hide_caption_hashtags",
+          "title": "Default: hide caption hashtags",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hide_caption_translate_link",
+          "title": "Default: hide caption translate link",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -8759,6 +8853,15 @@
           "values": null
         },
         {
+          "key": "hide_bottom_bar_line",
+          "title": "Default: hide bottom bar line",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "liquid_glass_bottom_bar",
           "title": "Default: liquid glass bottom bar",
           "description": null,
@@ -8792,6 +8895,15 @@
           "required": false,
           "type": "kotlin.Int",
           "default": 100,
+          "values": null
+        },
+        {
+          "key": "comment_sheet_blur",
+          "title": "Default: comment sheet blur",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Int",
+          "default": 0,
           "values": null
         },
         {
@@ -10110,6 +10222,55 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": true,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Keep your LIVE's quality up",
+      "description": "Keeps a LIVE you broadcast from your phone at the quality it started with. TikTok makes the picture smaller or rougher when your upload slows down or your phone works too hard. Needs a fast, steady upload. Starts off. Turn it on in Hushfeed settings > App.",
+      "category": "Interface",
+      "use": true,
+      "dependencies": [
+        "Patch",
+        "Settings"
+      ],
+      "compatiblePackages": {
+        "com.zhiliaoapp.musically": [
+          "48.3.3"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "TikTok",
+          "packageName": "com.zhiliaoapp.musically",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "targets": [
+            {
+              "version": "48.3.3",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024803030,
+                "ARMEABI_V7A": 2024803030,
+                "X86": 2024803030,
+                "X86_64": 2024803030
+              }
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "keep_live_quality_up",
+          "title": "Default: keep live quality up",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         }
       ]
@@ -12936,6 +13097,15 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": false,
+          "values": null
+        },
+        {
+          "key": "keep_for_you_list_hours",
+          "title": "Default: keep for you list hours",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "48",
           "values": null
         },
         {

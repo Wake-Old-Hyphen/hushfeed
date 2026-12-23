@@ -57,6 +57,11 @@ final class PageSketches {
     static final int SHORT_SORT = 1 << 11;
     /** One person's comments, under the bar that says so and with the highlight's edge. */
     static final int ONE_PERSON = 1 << 12;
+    /** The First comment label under the top comment's text. */
+    static final int FIRST = 1 << 13;
+    /** The video's shapes showing through the sheet, sharp or blurred. */
+    static final int SHARP = 1 << 14;
+    static final int BLURRED = 1 << 15;
 
     /** The comment sheet over a video, with [shown] parts and [changed] ones in the accent. */
     static void comments(Phone p, int shown, int changed) {
@@ -64,6 +69,14 @@ final class PageSketches {
         p.video(0, HEIGHT);
         p.statusBar(p.line);
         p.sheet(top, HEIGHT, 6, p.bar);
+        if ((shown & SHARP) != 0) {
+            p.circle(56, top + 34, 15, p.soft);
+            p.circle(27, top + 66, 12, p.soft);
+        }
+        if ((shown & BLURRED) != 0) {
+            p.glow(56, top + 34, 26, p.soft);
+            p.glow(27, top + 66, 22, p.soft);
+        }
         if ((changed & FULL) != 0) p.outline(0, top, WIDTH, HEIGHT + 6, 6, 1, p.accent);
         p.text(WIDTH / 2f - 9, top + 6, 18, p.line);
         if ((shown & TRANSLATE) != 0) {
@@ -98,7 +111,9 @@ final class PageSketches {
                 p.text(16, row - 4, 16, name);
             }
             p.text(16, row, 46, p.line);
-            p.text(16, row + 4, 8, p.block);
+            boolean first = index == 1 && (shown & FIRST) != 0;
+            if (first) p.rect(16, row + 2.4f, 38, row + 6.4f, 1.2f, color(p, changed, FIRST, p.block));
+            p.text(16, row + (first ? 9 : 4), 8, p.block);
             if ((shown & REGION) != 0) p.text(26, row + 4, 7, color(p, changed, REGION, p.block));
             p.circle(76, row, 1.8f, p.line);
         }
@@ -156,6 +171,10 @@ final class PageSketches {
         comments(p, on ? SORT : SHORT_SORT, SORT);
     }
 
+    static void commentSheetBlur(Phone p, boolean on) {
+        comments(p, on ? BLURRED : SHARP, 0);
+    }
+
     static void commentsFullHeight(Phone p, boolean on) {
         comments(p, on ? FULL : 0, FULL);
     }
@@ -182,6 +201,10 @@ final class PageSketches {
 
     static void hideCommentAds(Phone p, boolean on) {
         comments(p, on ? 0 : EGG, EGG);
+    }
+
+    static void hideFirstCommentLabel(Phone p, boolean on) {
+        comments(p, on ? 0 : FIRST, FIRST);
     }
 
     static void voiceComments(Phone p, boolean on) {

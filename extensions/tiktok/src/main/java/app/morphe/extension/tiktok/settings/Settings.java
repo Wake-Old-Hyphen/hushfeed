@@ -553,6 +553,12 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting REPORT_NEWER_PHONE_TO_GAME_LIVE =
             new BooleanSetting("report_newer_phone_to_game_live", FALSE);
+    /**
+     * Holds a LIVE you broadcast at the picture size, frame rate and bitrate it started with, where
+     * TikTok would lower them on a slow upload or a busy phone (issue #778).
+     */
+    public static final BooleanSetting KEEP_LIVE_QUALITY_UP =
+            new BooleanSetting("keep_live_quality_up", FALSE);
     // The four Performance patches, in the default selection because each hook asks one of these
     // first. Off until the reader turns one on, and a paused build answers off. The splash, update
     // and traffic hooks act on TikTok's startup tasks, so they need a restart. The animated image
@@ -1008,6 +1014,10 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting HOLD_HOME_FRIENDS = new BooleanSetting("hold_home_friends", TRUE);
     /** Every other feed tab TikTok's Home has: Community, STEM, Shop and the like. */
     public static final BooleanSetting HOLD_HOME_OTHER_TABS = new BooleanSetting("hold_home_other_tabs", TRUE);
+    /** A fresh For You, for a reader whose Home tap and pull down keep the feed (#790). */
+    public static final BooleanSetting HOLD_HOME_REFRESH = new BooleanSetting("hold_home_refresh", FALSE);
+    /** TikTok's camera, for a bottom bar without its Create button (#784). */
+    public static final BooleanSetting HOLD_HOME_CREATE = new BooleanSetting("hold_home_create", FALSE);
     /** On, since holding Home opens these settings without the menu. */
     public static final BooleanSetting HOLD_HOME_SETTINGS = new BooleanSetting("hold_home_settings", TRUE);
     /**
@@ -1465,6 +1475,9 @@ public class Settings extends BaseSettings {
     );
     /** Read as the app leaves the screen and again on the next start, so no restart (#761). */
     public static final BooleanSetting KEEP_FOR_YOU_LIST = new BooleanSetting("keep_for_you_list", FALSE);
+    /** How many hours the list is good for (#790). */
+    public static final StringSetting KEEP_FOR_YOU_LIST_HOURS =
+            new StringSetting("keep_for_you_list_hours", "48", false, Setting.parent(KEEP_FOR_YOU_LIST));
     public static final BooleanSetting OPEN_EXTERNAL_LINKS = new BooleanSetting("open_external_links", TRUE);
     public static final BooleanSetting ALWAYS_SHOW_PUBLISH_DATE = new BooleanSetting("always_show_publish_date", TRUE, true);
     public static final BooleanSetting PUBLISH_DATE_EXACT_TIME = new BooleanSetting("publish_date_exact_time", FALSE);
@@ -1770,6 +1783,12 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting MIX_AUDIO = new BooleanSetting("mix_audio", FALSE);
     public static final BooleanSetting HIDE_FEED_AUTHOR = new BooleanSetting("hide_feed_author", FALSE);
     public static final BooleanSetting HIDE_FEED_CAPTION = new BooleanSetting("hide_feed_caption", FALSE);
+    /** The caption words TikTok marks with a dotted line and opens a search for, back to plain text (#777). */
+    public static final BooleanSetting HIDE_CAPTION_SEARCH_WORDS = new BooleanSetting("hide_caption_search_words", FALSE);
+    /** Leaves the hashtags out of a caption's text before TikTok measures it (#777). */
+    public static final BooleanSetting HIDE_CAPTION_HASHTAGS = new BooleanSetting("hide_caption_hashtags", FALSE);
+    /** Keeps See translation, Translating and See original from showing under a caption (#777). */
+    public static final BooleanSetting HIDE_CAPTION_TRANSLATE_LINK = new BooleanSetting("hide_caption_translate_link", FALSE);
     /** Native description and creator name, independently of spoken subtitles. Zero keeps TikTok's size. */
     public static final IntegerSetting FEED_DESCRIPTION_TEXT_SIZE =
             new IntegerSetting("feed_description_text_size", 0).withRange(0, 48);
@@ -1912,11 +1931,13 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting FLOATING_BOTTOM_BAR = new BooleanSetting(
             "floating_bottom_bar", FALSE, false, Setting.parent(SEE_THROUGH_BOTTOM_BAR));
     /**
-     * A small arrow beside Profile that slides the bottom bar away on the feed and gives its height
-     * to the video, the caption and the buttons (#766, CollapsibleBar). Works with any of the bar's
-     * looks. Other pages always have the bar.
+     * A small arrow beside Profile that slides the bottom bar away and gives its height to the page:
+     * the video, the caption and the buttons, or Inbox's list (#766, #779, CollapsibleBar). Works
+     * on every tab and with any of the bar's looks.
      */
     public static final BooleanSetting COLLAPSE_BOTTOM_BAR = new BooleanSetting("collapse_bottom_bar", FALSE);
+    /** The thin light line along the bottom bar's top edge, clear while the bar itself stays (#777). */
+    public static final BooleanSetting HIDE_BOTTOM_BAR_LINE = new BooleanSetting("hide_bottom_bar_line", FALSE);
     /** Whether that arrow has the bar away. Where the reader left it, so a backup doesn't carry it. */
     public static final BooleanSetting BOTTOM_BAR_COLLAPSED = new BooleanSetting("bottom_bar_collapsed", FALSE, false, false);
     /**
@@ -1944,6 +1965,14 @@ public class Settings extends BaseSettings {
     /** At 100 the comment sheet keeps TikTok's background or the glass chosen for all sheets. */
     public static final IntegerSetting COMMENT_SHEET_OPACITY =
             new IntegerSetting("comment_sheet_opacity", 100).withRange(40, 100);
+
+    /**
+     * Blurs the video behind the comment sheet on Android 12 and newer (#792), more at higher
+     * values, with Glass sheets and menus on or off. At 0 the sheet is as Comment sheet opacity and
+     * the glass make it. Read as the comments open.
+     */
+    public static final IntegerSetting COMMENT_SHEET_BLUR =
+            new IntegerSetting("comment_sheet_blur", 0).withRange(0, 100);
     /**
      * With Liquid glass look on Android 12 and newer, blurs the strip of video behind the glass
      * pill instead of drawing a frost over it (#231). The strip is read back from the player's
@@ -2515,7 +2544,9 @@ public class Settings extends BaseSettings {
     /** A search field at the top of the Add to collection sheet (#623). */
     public static final BooleanSetting COLLECTION_SHEET_SEARCH = new BooleanSetting("collection_sheet_search", FALSE);
     public static final BooleanSetting OPEN_ALL_COLLECTIONS = new BooleanSetting("open_all_collections", FALSE);
-    public static final BooleanSetting HIDE_CREATE_COLLECTION = new BooleanSetting("hide_create_collection", FALSE);
+    // Collections on the profile counts its rows once, as the profile loads.
+    public static final BooleanSetting HIDE_CREATE_COLLECTION =
+            new BooleanSetting("hide_create_collection", FALSE, true);
     public static final IntegerSetting QUICK_COLLECTION_COUNT =
             new IntegerSetting("quick_collection_count", 3).withRange(1, 8);
     public static final StringSetting COLLECTION_ORDER = new StringSetting("collection_order", "");
@@ -2654,6 +2685,8 @@ public class Settings extends BaseSettings {
     /** Keeps the "Comment refined by AI" box with Post to feed from showing under your comments (#673). */
     public static final BooleanSetting HIDE_COMMENT_TO_POST_PROMPT =
             new BooleanSetting("hide_comment_to_post_prompt", FALSE);
+    /** Keeps the "First comment" label off the first comment on a video (#777). */
+    public static final BooleanSetting HIDE_FIRST_COMMENT_LABEL = new BooleanSetting("hide_first_comment_label", FALSE);
     /** Keeps the photo, @ and gift buttons in the comment box gone. Emoji and sending stay. */
     public static final BooleanSetting HIDE_COMMENT_BOX_BUTTONS = new BooleanSetting("hide_comment_box_buttons", FALSE);
     /** Keeps the "Add comment..." bar at the foot of the comment sheet gone, so the list takes its place (#622). */

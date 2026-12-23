@@ -1107,7 +1107,15 @@ Lab settings put back	تمت استعادة إعدادات Lab
 Restoring your settings	تتم استعادة إعداداتك
 Resume videos after scrolling	استئناف الفيديوهات بعد التمرير
 Keep the For You list after a restart	الاحتفاظ بقائمة «لك» بعد إعادة التشغيل
-For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below. Kept for two days.	تفتح «لك» عند الفيديو الذي توقفت عنده حتى بعد إغلاق TikTok. وتعود الفيديوهات المحيطة به أيضا، وتأتي الجديدة أسفلها. تُحفظ القائمة ليومين.
+For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below.	تفتح «لك» عند الفيديو الذي توقفت عنده حتى بعد إغلاق TikTok. وتعود الفيديوهات المحيطة به أيضا، وتأتي الجديدة أسفلها.
+12 hours	12 ساعة
+2 days	يومان
+24 hours	24 ساعة
+3 days	3 أيام
+6 hours	6 ساعات
+Counted from the last video you watched. After that, For You starts over.	تُحسب من آخر فيديو شاهدته. وبعدها تبدأ «لك» من جديد.
+How long the For You list is kept	مدة الاحتفاظ بقائمة «لك»
+Refresh For You	تحديث «لك»
 Retry	إعادة المحاولة
 Return a copy with the fields below changed	إرجاع نسخة مع تعديل الحقول أدناه
 Return after using a TikTok feature to see every gate read during the recording.	ارجع بعد استخدام ميزة في TikTok لرؤية كل بوابة تمت قراءتها أثناء التسجيل.
@@ -4705,7 +4713,7 @@ How many collections to show before More.	عدد المجموعات التي ت�
 Collection order	ترتيب المجموعات
 Separate names with | to show them first in both lists. Other collections keep their order.	افصل الأسماء بعلامة | لعرضها أولًا في القائمتين. تبقى المجموعات الأخرى بترتيبها.
 Hide Create new collection	إخفاء إنشاء مجموعة جديدة
-Remove the create button from the full list.	أزل زر الإنشاء من القائمة الكاملة.
+Remove the create button from the full list and from Collections on your profile.	أزل زر الإنشاء من القائمة الكاملة ومن المجموعات في ملفك الشخصي.
 Glass feed tabs	علامات تبويب زجاجية للخلاصة
 Show glass behind Following, For You and the other tabs at the top of the feed.	أظهر خلفية زجاجية خلف أتابعه ولك وعلامات التبويب الأخرى أعلى الخلاصة.
 Choose streak friends	اختيار أصدقاء السلسلة
@@ -4999,10 +5007,10 @@ Hide the loading line	إخفاء خط التحميل
 Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	إخفاء الخط الرفيع المتحرك أسفل الفيديو أثناء تحميله. يبقى شريط التقدم.
 # context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
 See-through search bar	شريط بحث شفاف
-Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	إزالة الشريط الداكن خلف شريط البحث أسفل الفيديوهات ليظهر الفيديو خلف كلماته. يمكنك النقر عليه للبحث كالمعتاد.
+Take the dark band off the search bar and the other links below videos, so the video shows behind the words. You can still tap them.	إزالة الشريط الداكن خلف شريط البحث والروابط الأخرى أسفل الفيديوهات ليظهر الفيديو خلف الكلمات. يمكنك النقر عليها كالمعتاد.
 # context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
 Collapse the bottom bar	طي الشريط السفلي
-Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	اضغط على سهم صغير بجانب الملف الشخصي لإخفاء الشريط السفلي في الخلاصة الرئيسية. ينزل الوصف والأزرار إلى مكانه، والسهم نفسه يعيد الشريط.
+Tap a small arrow beside Profile to slide the bottom bar away, on the feed and on every other tab. What's on the page moves down into the bar's place. The arrow brings the bar back.	اضغط على سهم صغير بجانب الملف الشخصي لإخفاء الشريط السفلي في الخلاصة وفي كل تبويب آخر. ينزل محتوى الصفحة إلى مكان الشريط. والسهم نفسه يعيد الشريط.
 # context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
 Hide the bottom bar	إخفاء الشريط السفلي
 Show the bottom bar	إظهار الشريط السفلي
@@ -5014,3 +5022,24 @@ Hide film, show and game tags	إخفاء وسوم الأفلام والمسلس�
 Hide the tags above a video's description that name the film, series, anime, book, podcast or game it's about. Location labels and effect tags have their own switches.	إخفاء الوسوم فوق وصف الفيديو التي تذكر اسم الفيلم أو المسلسل أو الأنمي أو الكتاب أو البودكاست أو اللعبة التي يتحدث عنها. لتسميات الموقع ووسوم المؤثرات مفاتيح خاصة بها.
 # context: search words for the bottom bar's see-through switches, never shown
 transparent navigation bar transparent bottom bar translucent bar	شريط تنقل شفاف شريط سفلي شفاف شريط نصف شفاف
+# context: Settings > App, a switch and its description. It holds the picture size, frame rate and bitrate of a LIVE you broadcast yourself
+Keep your LIVE's quality up	الحفاظ على جودة LIVE الخاص بك
+TikTok lowers your LIVE's picture size, frame rate and bitrate when your upload slows down or your phone works too hard. With this on, it stays at the quality it started with. Turn it on before you go LIVE. It needs a fast, steady upload. On a slow one your LIVE may stutter for viewers, and your phone may get warmer.	يخفض TikTok حجم الصورة ومعدل الإطارات ومعدل البت في LIVE الخاص بك عندما يبطؤ الرفع أو يُجهد هاتفك. عند تشغيل هذا، يبقى على الجودة التي بدأ بها. شغّله قبل أن تبدأ LIVE. يحتاج إلى رفع سريع ومستقر. مع رفع بطيء قد يتقطع LIVE لدى المشاهدين، وقد يسخن هاتفك أكثر.
+# context: Settings > Feed screen, a switch. A caption is the text under a video. TikTok links some of its words to a search
+Hide search words in captions	إخفاء كلمات البحث في الوصف
+TikTok puts a dotted line under some words in a caption, and tapping one opens a search. With this on they're plain text, and a tap on them does what it does on the rest of the caption.	يضع TikTok خطا منقطا تحت بعض كلمات الوصف، والنقر على إحداها يفتح بحثا. عند تفعيل هذا الخيار تصبح نصا عاديا، والنقر عليها يفعل ما يفعله في باقي الوصف.
+# context: Settings > Feed screen, a switch. A caption is the text under a video or photo post
+Hide hashtags in captions	إخفاء الوسوم في الوصف
+Leave the hashtags out of captions, on videos and photo posts. The rest of the text stays, and a caption with nothing but hashtags takes no room.	إزالة الوسوم من الوصف في الفيديوهات ومنشورات الصور. يبقى باقي النص، والوصف الذي لا يحتوي إلا على وسوم لا يأخذ أي مساحة.
+# context: Settings > Feed screen, a switch. The bottom bar holds TikTok's tabs, Home to Profile
+Hide the line above the bottom bar	إخفاء الخط فوق الشريط السفلي
+Hide the thin light line along the top edge of the bottom bar, on the feed and on every other tab.	إخفاء الخط الرفيع الفاتح على الحافة العلوية للشريط السفلي، في الخلاصة وفي كل تبويب آخر.
+# context: Settings > Comments, a switch. First comment is the small label TikTok puts under a comment
+Hide the First comment label	إخفاء علامة «أول تعليق»
+Hide the label TikTok puts under the first comment on a video. The comment stays.	إخفاء العلامة التي يضعها TikTok تحت أول تعليق على الفيديو. يبقى التعليق.
+# context: Settings > Feed screen, a switch. See translation, Translating and See original are TikTok's own link texts under a caption
+Hide See translation under captions	إخفاء «عرض الترجمة» تحت الوصف
+Hide the See translation link under captions, on videos and photo posts, and the Translating and See original texts that take its place. A caption TikTok translates by itself still shows translated.	إخفاء رابط «عرض الترجمة» تحت الوصف في الفيديوهات ومنشورات الصور، ومعه نصا «قيد الترجمة» و«انظر الأصلي» اللذان يحلان محله. الوصف الذي يترجمه TikTok تلقائيا يبقى مترجما.
+# context: Settings > Comments, a slider from 0 to 100% under Comment sheet opacity, and its text
+Comment sheet blur	ضبابية لوحة التعليقات
+Blurs the video behind the comments, more as you raise it. It shows best with a lower Comment sheet opacity. If that's at 100, the sheet turns a little see-through while this is above 0. Needs Android 12 and up.	يجعل الفيديو خلف التعليقات ضبابيا، وتزداد الضبابية كلما رفعت القيمة. يظهر بأوضح شكل مع قيمة أقل لخيار «عتامة لوحة التعليقات». إذا كانت تلك القيمة 100، تصبح اللوحة شفافة قليلا ما دامت هذه القيمة أعلى من 0. يتطلب Android 12 أو أحدث.

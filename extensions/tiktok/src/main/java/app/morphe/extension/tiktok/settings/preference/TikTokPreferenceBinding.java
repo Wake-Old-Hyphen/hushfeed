@@ -126,7 +126,7 @@ abstract class TikTokPreferenceBinding extends AbstractPreferenceFragment {
         }
         if (!applySettingToPreference && (setting == Settings.HIDE_FOLLOWING_STORY_COUNT
                 || setting == Settings.HIDE_VIDEO_PROGRESS_BAR || setting == Settings.HIDE_LOADING_LINE
-                || setting == Settings.SEE_THROUGH_SEARCH_BAR
+                || setting == Settings.SEE_THROUGH_SEARCH_BAR || setting == Settings.HIDE_BOTTOM_BAR_LINE
                 || setting == Settings.HIDE_STATUS_BAR_IN_CLEAR_DISPLAY)) {
             app.morphe.extension.tiktok.feed.VideoOverlayHider.refresh();
         }
@@ -154,6 +154,8 @@ abstract class TikTokPreferenceBinding extends AbstractPreferenceFragment {
         if (!applySettingToPreference && (setting == Settings.FEED_DESCRIPTION_TEXT_SIZE
                 || setting == Settings.FEED_AUTHOR_TEXT_SIZE || setting == Settings.HIDE_FEED_AUTHOR
                 || setting == Settings.FEED_TEXT_COLOR
+                || setting == Settings.HIDE_CAPTION_SEARCH_WORDS || setting == Settings.HIDE_CAPTION_HASHTAGS
+                || setting == Settings.HIDE_CAPTION_TRANSLATE_LINK
                 || setting == Settings.FEED_TEXT_BACKDROP || setting == BaseSettings.PAUSED)) {
             app.morphe.extension.tiktok.feed.FeedTextSize.onSettingChanged();
         }

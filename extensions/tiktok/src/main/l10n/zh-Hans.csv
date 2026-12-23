@@ -1473,7 +1473,15 @@ Restoring seen history,恢复看到的历史
 Restoring your settings,恢复你的设置
 Resume videos after scrolling,滚动后恢复视频
 Keep the For You list after a restart,重启后保留“推荐”列表
-"For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below. Kept for two days.",即使 TikTok 被关闭，“推荐”也会从你上次看到的视频开始。前后的视频也会恢复，新视频接在下面。列表保留两天.
+"For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below.",即使 TikTok 被关闭，“推荐”也会从你上次看到的视频开始。前后的视频也会恢复，新视频接在下面.
+12 hours,12 小时
+2 days,2 天
+24 hours,24 小时
+3 days,3 天
+6 hours,6 小时
+"Counted from the last video you watched. After that, For You starts over.",从你看的最后一个视频开始计算。之后“推荐”会重新开始.
+How long the For You list is kept,“推荐”列表保留多久
+Refresh For You,刷新“推荐”
 Retry,重试
 Return a copy with the fields below changed,返回以下字段已更改的副本
 Return after using a TikTok feature to see every gate read during the recording.,使用 TikTok 功能后返回以查看记录期间读取的每个门.
@@ -3841,7 +3849,7 @@ How many collections to show before More.,更多按钮前显示的收藏夹数�
 Collection order,收藏夹顺序
 Separate names with | to show them first in both lists. Other collections keep their order.,用 | 分隔名称，让它们在两个列表中都排在前面。其余收藏夹保持原有顺序.
 Hide Create new collection,隐藏新建收藏夹
-Remove the create button from the full list.,从完整列表中移除新建按钮.
+Remove the create button from the full list and from Collections on your profile.,从完整列表和个人主页的收藏夹中移除新建按钮.
 Glass feed tabs,信息流玻璃标签栏
 "Show glass behind Following, For You and the other tabs at the top of the feed.",为信息流顶部的关注、推荐和其他标签添加玻璃背景.
 Choose streak friends,选择续火花的好友
@@ -4094,9 +4102,9 @@ TikTok has no translation for this comment.,TikTok 没有这条评论的翻译.
 Hide the loading line,隐藏加载线
 Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.,隐藏视频加载时底部移动的细线。进度条保留.
 See-through search bar,透明搜索栏
-"Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.",去掉视频下方搜索栏的深色底带，让文字后面显示视频。仍可点按它进行搜索.
+"Take the dark band off the search bar and the other links below videos, so the video shows behind the words. You can still tap them.",去掉视频下方搜索栏和其他链接的深色底带，让文字后面显示视频。仍可点按它们.
 Collapse the bottom bar,收起底栏
-"Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.",点按“个人主页”旁边的小箭头，即可在主信息流中滑走底栏。文案和按钮会下移到它的位置，再点箭头底栏就会回来.
+"Tap a small arrow beside Profile to slide the bottom bar away, on the feed and on every other tab. What's on the page moves down into the bar's place. The arrow brings the bar back.",点按“个人主页”旁边的小箭头，即可在信息流和其他所有选项卡中滑走底栏。页面内容会下移到底栏的位置。再点箭头底栏就会回来.
 Hide the bottom bar,隐藏底栏
 Show the bottom bar,显示底栏
 Shop in the bottom bar,底部栏显示“商店”
@@ -4104,3 +4112,17 @@ Shop in the bottom bar,底部栏显示“商店”
 "Hide film, show and game tags",隐藏影视和游戏标签
 "Hide the tags above a video's description that name the film, series, anime, book, podcast or game it's about. Location labels and effect tags have their own switches.",隐藏视频描述上方写明相关电影、剧集、动漫、书籍、播客或游戏名称的标签。位置标签和效果标签有各自的开关.
 transparent navigation bar transparent bottom bar translucent bar,透明导航栏 透明底栏 半透明底栏
+Keep your LIVE's quality up,保持你的直播画质
+"TikTok lowers your LIVE's picture size, frame rate and bitrate when your upload slows down or your phone works too hard. With this on, it stays at the quality it started with. Turn it on before you go LIVE. It needs a fast, steady upload. On a slow one your LIVE may stutter for viewers, and your phone may get warmer.",当你的上传变慢或手机负担过重时，TikTok 会降低你直播的画面尺寸、帧率和码率。开启后，直播会保持开始时的画质。请在开播前开启。这需要快速稳定的上传网络。上传较慢时，观众看到的直播可能会卡顿，手机也可能更热.
+Hide search words in captions,隐藏文案中的搜索词
+"TikTok puts a dotted line under some words in a caption, and tapping one opens a search. With this on they're plain text, and a tap on them does what it does on the rest of the caption.",TikTok 会在文案中的一些词下面加上虚线，点按这些词会打开搜索。开启后它们只是普通文字，点按时与点按文案的其他部分效果相同.
+Hide hashtags in captions,隐藏文案中的话题标签
+"Leave the hashtags out of captions, on videos and photo posts. The rest of the text stays, and a caption with nothing but hashtags takes no room.",在视频和照片帖子的文案中去掉话题标签。其余文字保留，只有话题标签的文案不占位置.
+Hide the line above the bottom bar,隐藏底栏上方的细线
+"Hide the thin light line along the top edge of the bottom bar, on the feed and on every other tab.",隐藏底栏上边缘的浅色细线，在信息流和其他所有选项卡中都有效.
+Hide the First comment label,隐藏“首条评论”标签
+Hide the label TikTok puts under the first comment on a video. The comment stays.,隐藏 TikTok 在视频首条评论下方显示的标签。评论本身保留.
+Hide See translation under captions,隐藏文案下方的“查看翻译”
+"Hide the See translation link under captions, on videos and photo posts, and the Translating and See original texts that take its place. A caption TikTok translates by itself still shows translated.",隐藏视频和照片帖子文案下方的“查看翻译”链接，以及取代它的“正在翻译”和“查看原文”文字。TikTok 自动翻译的文案仍显示译文.
+Comment sheet blur,评论面板模糊
+"Blurs the video behind the comments, more as you raise it. It shows best with a lower Comment sheet opacity. If that's at 100, the sheet turns a little see-through while this is above 0. Needs Android 12 and up.",模糊评论后面的视频，数值越高越模糊。调低“评论面板不透明度”时效果最明显。如果该值为 100，只要此值大于 0，面板就会变得略微透明。需要 Android 12 及以上版本.

@@ -214,6 +214,7 @@
       "COMMENT_REPLY_PAGE_SIZE",
       "HIDE_COMMENT_SURVEYS",
       "HIDE_COMMENT_TO_POST_PROMPT",
+      "HIDE_FIRST_COMMENT_LABEL",
       "HIDE_COMMENT_BOX_BUTTONS",
       "HIDE_COMMENT_BAR",
       "SHOW_POLL_RESULTS",
@@ -461,6 +462,8 @@
       "HOLD_HOME_FOLLOWING",
       "HOLD_HOME_FRIENDS",
       "HOLD_HOME_OTHER_TABS",
+      "HOLD_HOME_REFRESH",
+      "HOLD_HOME_CREATE",
       "HOLD_HOME_SETTINGS",
       "HOLD_HOME_HIDDEN_TABS",
       "HOLD_INBOX_READ_RECEIPTS",
@@ -538,6 +541,11 @@
     ],
     "Hide CAPTCHA popups": [
       "HIDE_CAPTCHA_POPUPS"
+    ],
+    "Hide caption extras": [
+      "HIDE_CAPTION_SEARCH_WORDS",
+      "HIDE_CAPTION_HASHTAGS",
+      "HIDE_CAPTION_TRANSLATE_LINK"
     ],
     "Hide comment popup ads": [
       "HIDE_COMMENT_EGGS"
@@ -695,10 +703,12 @@
       "ONLY_FULL_VIDEOS_UNDER_BARS",
       "FLOATING_BOTTOM_BAR",
       "COLLAPSE_BOTTOM_BAR",
+      "HIDE_BOTTOM_BAR_LINE",
       "LIQUID_GLASS_BOTTOM_BAR",
       "GLASS_TAB_LENS",
       "GLASS_SHEETS",
       "COMMENT_SHEET_OPACITY",
+      "COMMENT_SHEET_BLUR",
       "GLASS_VIDEO_BLUR",
       "GLASS_REFRACTION",
       "GLASS_EDGE_LIGHT",
@@ -809,6 +819,9 @@
     "Keep unsent messages": [
       "KEEP_UNSENT_MESSAGES",
       "MARK_KEPT_UNSENT_MESSAGES"
+    ],
+    "Keep your LIVE's quality up": [
+      "KEEP_LIVE_QUALITY_UP"
     ],
     "Lift text length limits": [
       "LIFT_LENGTH_LIMITS"
@@ -1015,6 +1028,7 @@
     "Resume videos after scrolling": [
       "RESUME_VIDEO_AFTER_SCROLL",
       "KEEP_FOR_YOU_LIST",
+      "KEEP_FOR_YOU_LIST_HOURS",
       "DELAY_VIDEO_COVERS"
     ],
     "Sanitize sharing links": [

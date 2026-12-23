@@ -1012,7 +1012,15 @@ Lab settings put back	Configurações do Lab de volta
 Restoring your settings	Restaurando suas configurações
 Resume videos after scrolling	Continuar os vídeos depois de rolar
 Keep the For You list after a restart	Manter a lista do Para você depois de reiniciar
-For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below. Kept for two days.	O Para você abre no vídeo em que você parou, mesmo depois de o TikTok ser fechado. Os vídeos em volta dele também voltam, e os novos vêm logo abaixo. A lista fica guardada por dois dias.
+For You opens at the video you left, even after TikTok was closed. The videos around it come back too, and new ones follow below.	O Para você abre no vídeo em que você parou, mesmo depois de o TikTok ser fechado. Os vídeos em volta dele também voltam, e os novos vêm logo abaixo.
+12 hours	12 horas
+2 days	2 dias
+24 hours	24 horas
+3 days	3 dias
+6 hours	6 horas
+Counted from the last video you watched. After that, For You starts over.	Conta a partir do último vídeo que você viu. Depois disso, o Para você começa de novo.
+How long the For You list is kept	Por quanto tempo a lista do Para você fica guardada
+Refresh For You	Atualizar o Para você
 Retry	Tentar novamente
 Return a copy with the fields below changed	Devolver uma cópia com os campos abaixo alterados
 Return after using a TikTok feature to see every gate read during the recording.	Volte depois de usar um recurso do TikTok para ver cada leitura de gate durante a gravação.
@@ -4418,7 +4426,7 @@ How many collections to show before More.	Quantas coleções mostrar antes de Ma
 Collection order	Ordem das coleções
 Separate names with | to show them first in both lists. Other collections keep their order.	Separe os nomes com | para exibi-los primeiro nas duas listas. As outras coleções mantêm a ordem.
 Hide Create new collection	Ocultar Criar nova coleção
-Remove the create button from the full list.	Remove o botão de criar da lista completa.
+Remove the create button from the full list and from Collections on your profile.	Remove o botão de criar da lista completa e de Coleções no seu perfil.
 Glass feed tabs	Abas de vidro no feed
 Show glass behind Following, For You and the other tabs at the top of the feed.	Mostre um fundo de vidro em Seguindo, Para você e nas outras abas no topo do feed.
 Choose streak friends	Escolher amigos para a sequência
@@ -4712,10 +4720,10 @@ Hide the loading line	Ocultar a linha de carregamento
 Hide the thin moving line along the bottom of a video while it loads. The progress bar stays.	Esconda a linha fina que se move na parte de baixo do vídeo enquanto ele carrega. A barra de progresso continua.
 # context: Settings > Feed screen, a switch. The "Search ..." bar TikTok puts under a video, above the bottom tabs
 See-through search bar	Barra de pesquisa transparente
-Take the dark band off the search bar below videos, so the video shows behind its words. You can still tap it to search.	Tire a faixa escura da barra de pesquisa abaixo dos vídeos para o vídeo aparecer atrás do texto. Você ainda pode tocar nela para pesquisar.
+Take the dark band off the search bar and the other links below videos, so the video shows behind the words. You can still tap them.	Tire a faixa escura da barra de pesquisa e dos outros links abaixo dos vídeos para o vídeo aparecer atrás do texto. Você ainda pode tocar neles.
 # context: Feed screen page, a switch after the floating bar's rows (#766). Profile is TikTok's last bottom tab
 Collapse the bottom bar	Recolher a barra inferior
-Tap a small arrow beside Profile to slide the bottom bar away on the main feed. The caption and buttons move down into its place, and the arrow brings the bar back.	Toque em uma setinha ao lado de Perfil para recolher a barra inferior no feed principal. A legenda e os botões descem para o lugar dela, e a seta traz a barra de volta.
+Tap a small arrow beside Profile to slide the bottom bar away, on the feed and on every other tab. What's on the page moves down into the bar's place. The arrow brings the bar back.	Toque em uma setinha ao lado de Perfil para recolher a barra inferior, no feed e em todas as outras abas. O que está na página desce para o lugar da barra. A seta traz a barra de volta.
 # context: spoken label of the small arrow beside Profile (#766); a tap slides the bottom tab bar away or back
 Hide the bottom bar	Ocultar a barra inferior
 Show the bottom bar	Mostrar a barra inferior
@@ -4727,3 +4735,24 @@ Hide film, show and game tags	Ocultar etiquetas de filmes, séries e jogos
 Hide the tags above a video's description that name the film, series, anime, book, podcast or game it's about. Location labels and effect tags have their own switches.	Oculte as etiquetas acima da descrição de um vídeo que dão o nome do filme, da série, do anime, do livro, do podcast ou do jogo de que ele trata. As etiquetas de localização e de efeitos têm seus próprios botões.
 # context: search words for the bottom bar's see-through switches, never shown
 transparent navigation bar transparent bottom bar translucent bar	barra de navegação transparente barra inferior transparente barra translúcida
+# context: Settings > App, a switch and its description. It holds the picture size, frame rate and bitrate of a LIVE you broadcast yourself
+Keep your LIVE's quality up	Manter alta a qualidade da sua LIVE
+TikTok lowers your LIVE's picture size, frame rate and bitrate when your upload slows down or your phone works too hard. With this on, it stays at the quality it started with. Turn it on before you go LIVE. It needs a fast, steady upload. On a slow one your LIVE may stutter for viewers, and your phone may get warmer.	O TikTok reduz o tamanho da imagem, a taxa de quadros e a taxa de bits da sua LIVE quando o envio fica lento ou o celular trabalha demais. Com isso ativado, ela fica na qualidade em que começou. Ative antes de começar a LIVE. É preciso um envio rápido e estável. Com um envio lento, sua LIVE pode travar para quem assiste, e o celular pode esquentar mais.
+# context: Settings > Feed screen, a switch. A caption is the text under a video. TikTok links some of its words to a search
+Hide search words in captions	Esconder as palavras de busca nas legendas
+TikTok puts a dotted line under some words in a caption, and tapping one opens a search. With this on they're plain text, and a tap on them does what it does on the rest of the caption.	O TikTok coloca uma linha pontilhada embaixo de algumas palavras da legenda, e tocar em uma abre uma busca. Com isto ligado elas são texto comum, e tocar nelas faz o mesmo que no resto da legenda.
+# context: Settings > Feed screen, a switch. A caption is the text under a video or photo post
+Hide hashtags in captions	Esconder as hashtags nas legendas
+Leave the hashtags out of captions, on videos and photo posts. The rest of the text stays, and a caption with nothing but hashtags takes no room.	Tira as hashtags das legendas, em vídeos e publicações de fotos. O resto do texto fica, e uma legenda só com hashtags não ocupa espaço.
+# context: Settings > Feed screen, a switch. The bottom bar holds TikTok's tabs, Home to Profile
+Hide the line above the bottom bar	Esconder a linha acima da barra inferior
+Hide the thin light line along the top edge of the bottom bar, on the feed and on every other tab.	Esconde a linha fina e clara na borda de cima da barra inferior, no feed e em todas as outras abas.
+# context: Settings > Comments, a switch. First comment is the small label TikTok puts under a comment
+Hide the First comment label	Esconder a etiqueta "Primeiro comentário"
+Hide the label TikTok puts under the first comment on a video. The comment stays.	Esconde a etiqueta que o TikTok coloca embaixo do primeiro comentário de um vídeo. O comentário fica.
+# context: Settings > Feed screen, a switch. See translation, Translating and See original are TikTok's own link texts under a caption
+Hide See translation under captions	Esconder "Ver tradução" embaixo das legendas
+Hide the See translation link under captions, on videos and photo posts, and the Translating and See original texts that take its place. A caption TikTok translates by itself still shows translated.	Esconde o link "Ver tradução" embaixo das legendas, em vídeos e publicações de fotos, e os textos "Traduzindo" e "Ver original" que ficam no lugar dele. Uma legenda que o TikTok traduz sozinho continua traduzida.
+# context: Settings > Comments, a slider from 0 to 100% under Comment sheet opacity, and its text
+Comment sheet blur	Desfoque do painel de comentários
+Blurs the video behind the comments, more as you raise it. It shows best with a lower Comment sheet opacity. If that's at 100, the sheet turns a little see-through while this is above 0. Needs Android 12 and up.	Desfoca o vídeo atrás dos comentários, mais conforme você aumenta o valor. Aparece melhor com uma "Opacidade do painel de comentários" menor. Se ela estiver em 100, o painel fica um pouco transparente enquanto este valor estiver acima de 0. Precisa do Android 12 ou mais recente.
