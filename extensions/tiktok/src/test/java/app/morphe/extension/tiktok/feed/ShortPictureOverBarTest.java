@@ -192,6 +192,42 @@ public class ShortPictureOverBarTest {
         feed.surface.setTranslationY(0f);
     }
 
+    /**
+     * A 9:16 video TikTok moved to the edge of its space, shown whole under a clear status bar. Its
+     * upper blank was taken and given back on every pass, and the picture shook by half of it (#794).
+     */
+    @Test
+    public void aFittedPictureAtTheEdgeOfItsSpaceStandsStill() {
+        SettingsStatus.videoFitEnabled = true;
+        Settings.FIT_VIDEO_TO_SCREEN.save(true);
+        feed.playFull(WIDTH, 1920);
+        float edge = (HEIGHT - FeedCellTree.BAR - STATUS - 1920) / 2f;
+        Setting<?>[][] ways = {{Settings.SEE_THROUGH_STATUS_BAR}, {Settings.SEE_THROUGH_BOTTOM_BAR},
+                {Settings.SEE_THROUGH_STATUS_BAR, Settings.SEE_THROUGH_BOTTOM_BAR}};
+        for (Setting<?>[] way : ways) {
+            for (float moved : new float[] {-edge, 0f, edge}) {
+                feed.surface.setTranslationY(moved);
+                feed.settle();
+                float solid = feed.middle(feed.surface);
+                for (Setting<?> setting : way) ((app.morphe.extension.shared.settings.BooleanSetting) setting).save(true);
+                feed.settle();
+                float at = feed.middle(feed.surface);
+                if (way.length == 1 && way[0] == Settings.SEE_THROUGH_STATUS_BAR) {
+                    assertEquals("it left the place TikTok gives it, moved " + moved, solid, at, 1f);
+                }
+                for (int pass = 0; pass < 5; pass++) {
+                    VideoOverlayHider.applyTo(feed.activity);
+                    feed.layOut();
+                    assertEquals(way[0].key + ", moved " + moved + ", pass " + pass, at, feed.middle(feed.surface), 0f);
+                }
+                for (Setting<?> setting : way) setting.resetToDefault();
+                feed.settle();
+                assertEquals("off left it somewhere else", solid, feed.middle(feed.surface), 0f);
+            }
+        }
+        feed.surface.setTranslationY(0f);
+    }
+
     /** TikTok's step of the comments opening: the picture smaller, and moved up over the sheet. */
     private static void shrink(View picture, float scale, float up) {
         picture.setScaleX(scale);
@@ -247,6 +283,57 @@ public class ShortPictureOverBarTest {
                 feed.settle();
                 assertPlace(height + " with the comments closed", SOLID);
             }
+        } finally {
+            ((ViewGroup) sheet.getParent()).removeView(sheet);
+            GlassSheets.resetForTests();
+        }
+    }
+
+    /**
+     * Dragged slowly, the sheet moves the picture less than a pixel between two passes, and one
+     * opened from a notification is up before the cell was ever placed.
+     */
+    @Test
+    public void aSlowDragOrASheetThatWasThereFirstChangesNothingAroundItEither() {
+        GlassSheets.resetForTests();
+        View sheet = new View(controller.get());
+        ((ViewGroup) feed.root.getParent()).addView(sheet, 1, 1);
+        GlassSheets.commentSheetCreated(sheet);
+        try {
+            Settings.SEE_THROUGH_BOTTOM_BAR.save(true);
+            feed.playShort(WIDTH, 1080);
+            feed.settle();
+            int space = feed.space.getHeight();
+            for (int step = 1; step <= 520; step++) {
+                GlassSheets.commentShown(step * 2f);
+                shrink(feed.surface, 1f, step * 0.9f);
+                feed.settle();
+                assertEquals("up by " + step * 0.9f + ": the space's height", space, feed.space.getHeight());
+            }
+            GlassSheets.commentShown(0f);
+            shrink(feed.surface, 1f, 0f);
+            feed.settle();
+            assertPlace("with the comments closed", SOLID);
+
+            Settings.SEE_THROUGH_BOTTOM_BAR.save(false);
+            feed.settle();
+            SeeThroughBottomBar.reset();
+            PicturePlace.resetForTests();
+            GlassSheets.commentShown(1200f);
+            shrink(feed.surface, 1f, 468f);
+            Settings.SEE_THROUGH_BOTTOM_BAR.save(true);
+            feed.settle();
+            int first = feed.space.getHeight();
+            for (float up : new float[] {400f, 300f, 200f, 100f, 300f}) {
+                GlassSheets.commentShown(up * 2.5f);
+                shrink(feed.surface, 1f, up);
+                feed.settle();
+                assertEquals("a cell the sheet was over first, up by " + up, first, feed.space.getHeight());
+            }
+            GlassSheets.commentShown(0f);
+            shrink(feed.surface, 1f, 0f);
+            feed.settle();
+            assertPlace("with that sheet closed", SOLID);
         } finally {
             ((ViewGroup) sheet.getParent()).removeView(sheet);
             GlassSheets.resetForTests();

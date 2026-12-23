@@ -4378,8 +4378,8 @@ Sticker blocked	Sticker blockiert
 Sticker unblocked	Sticker wieder zugelassen
 Replies per tap	Antworten pro Tippen
 TikTok may show fewer replies.	TikTok zeigt eventuell weniger Antworten an.
-Newest stories first in Following	Neueste Storys zuerst in „Folge ich“
-Sort the circles by each account's latest story. Your circle and LIVEs stay in place.	Sortiere die Kreise nach der neuesten Story jedes Kontos. Dein Kreis und die LIVEs bleiben an ihrem Platz.
+Newest stories first	Neueste Storys zuerst
+Sort the circles in the Inbox and the Following feed by each account's latest story. Your circle and LIVEs stay in place.	Sortiere die Kreise im Posteingang und im Folge ich-Feed nach der neuesten Story jedes Kontos. Dein Kreis und die LIVEs bleiben an ihrem Platz.
 Classic comment emoji	Klassische Emojis in Kommentaren
 Hold the emoji button while writing a comment to pick a face. Codes like [proud] show as emoji on your phone. Other people may see the code.	Halte beim Schreiben eines Kommentars die Emoji-Taste gedrückt, um ein Gesicht auszuwählen. Codes wie [proud] erscheinen auf deinem Handy als Emojis. Andere sehen vielleicht den Code.
 That emoji won't fit in this comment	Dieses Emoji passt nicht mehr in den Kommentar
@@ -4646,6 +4646,8 @@ For OLED screens. Each landscape or square video sits a little higher or lower t
 # context: Playback page: a switch that fills the black space around a landscape or square video with a blurred still of it (#756)
 Blurred backdrop for wide videos	Unscharfer Hintergrund für breite Videos
 Fill the black space above and below a landscape or square video with a blurred, darkened picture of it. It's one tiny still per video, taken as the video starts, so it doesn't move and costs next to no battery.	Füllt den schwarzen Bereich über und unter einem Querformat- oder quadratischen Video mit einem unscharfen, abgedunkelten Bild davon. Es ist ein winziges Standbild pro Video, aufgenommen beim Start. Es bewegt sich also nicht und braucht kaum Akku.
+Center tall videos	Hohe Videos mittig zeigen
+TikTok moves most tall videos up to the top of their space, or down to the bottom on some phones, and leaves one black strip. Turn this on to put them in the middle, with the black split evenly above and below.	TikTok schiebt die meisten hohen Videos an den oberen Rand ihres Platzes, auf manchen Handys an den unteren, und lässt einen schwarzen Streifen. Damit sitzen sie in der Mitte, mit gleich viel Schwarz darüber und darunter.
 # context: #754 Show when messages were seen, an Inbox switch; Seen is TikTok's own line under a chat whose last message was read, which counts from when the message was sent
 Show when messages were seen	Anzeigen, wann Nachrichten gesehen wurden
 # context: Summary of the row above; Seen and Seen by read the same as the two lines below

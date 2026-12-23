@@ -4662,8 +4662,8 @@ Sticker blocked	تم حظر الملصق
 Sticker unblocked	تم إلغاء حظر الملصق
 Replies per tap	عدد الردود لكل نقرة
 TikTok may show fewer replies.	قد يعرض TikTok عددًا أقل من الردود.
-Newest stories first in Following	أحدث القصص أولًا في «المتابَعون»
-Sort the circles by each account's latest story. Your circle and LIVEs stay in place.	رتّب الدوائر حسب أحدث قصة لكل حساب. تبقى دائرتك ودوائر البث المباشر في مكانها.
+Newest stories first	أحدث القصص أولًا
+Sort the circles in the Inbox and the Following feed by each account's latest story. Your circle and LIVEs stay in place.	رتّب الدوائر في البريد الوارد وموجز المتابَعين حسب أحدث قصة لكل حساب. تبقى دائرتك ودوائر البث المباشر في مكانها.
 Classic comment emoji	رموز التعبيرات الكلاسيكية في التعليقات
 Hold the emoji button while writing a comment to pick a face. Codes like [proud] show as emoji on your phone. Other people may see the code.	اضغط مطوّلًا على زر الرموز التعبيرية أثناء كتابة تعليق لاختيار وجه. تظهر الرموز مثل [proud] كوجوه على هاتفك. قد يرى الآخرون الرمز المكتوب.
 That emoji won't fit in this comment	لم تعد هناك مساحة لهذا الرمز التعبيري في التعليق
@@ -4930,6 +4930,8 @@ For OLED screens. Each landscape or square video sits a little higher or lower t
 # context: Playback page: a switch that fills the black space around a landscape or square video with a blurred still of it (#756)
 Blurred backdrop for wide videos	خلفية ضبابية للفيديوهات العريضة
 Fill the black space above and below a landscape or square video with a blurred, darkened picture of it. It's one tiny still per video, taken as the video starts, so it doesn't move and costs next to no battery.	يملأ المساحة السوداء أعلى الفيديو الأفقي أو المربع وأسفله بصورة منه ضبابية وداكنة. هي لقطة ثابتة صغيرة واحدة لكل فيديو تُؤخذ عند بدئه، فلا تتحرك ولا تكاد تستهلك البطارية.
+Center tall videos	توسيط الفيديوهات الطويلة
+TikTok moves most tall videos up to the top of their space, or down to the bottom on some phones, and leaves one black strip. Turn this on to put them in the middle, with the black split evenly above and below.	ينقل TikTok معظم الفيديوهات الطويلة إلى أعلى مساحتها، أو إلى أسفلها على بعض الهواتف، ويترك شريطًا أسود واحدًا. فعّل هذا لوضعها في الوسط مع توزيع السواد بالتساوي أعلى الفيديو وأسفله.
 # context: #754 Show when messages were seen, an Inbox switch; Seen is TikTok's own line under a chat whose last message was read, which counts from when the message was sent
 Show when messages were seen	إظهار وقت قراءة الرسائل
 # context: Summary of the row above; Seen and Seen by read the same as the two lines below
