@@ -1,5 +1,5 @@
 {
-  "version": "v0.88.0",
+  "version": "v0.89.0",
   "appNames": {
     "com.zhiliaoapp.musically": "TikTok",
     "com.zhiliaoapp.musically.go": "TikTok Lite"
@@ -9148,6 +9148,15 @@
         {
           "key": "hide_creation_tags",
           "title": "Default: hide creation tags",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hide_title_tags",
+          "title": "Default: hide title tags",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",

@@ -202,10 +202,12 @@ public final class VideoOverlayHider {
      */
     private static final String[] SEARCH_BAR_IDS = {"48.3.3:n15"};
     /**
-     * The search bar itself inside that container: the root of each of the four layouts TikTok has
-     * for it, which paints the dark band behind the words (#770).
+     * The frame inside that container TikTok puts whatever strip a video has: the search bar, a
+     * playlist, a shop. TikTok paints it as the dark band behind the words (S22, #770).
      */
-    private static final String[] SEARCH_STRIP_IDS = {"48.3.3:jx2"};
+    private static final String[] SEARCH_STRIP_IDS = {"48.3.3:gk3"};
+    /** The search bar in that frame, the root of each of the four layouts TikTok has for it. */
+    private static final String[] SEARCH_ROW_IDS = {"48.3.3:jx2"};
     /**
      * What {@link #beforeClearDisplay} notes before TikTok's Clear display: the wrappers the rail's
      * buttons and the search bar sit in, and the frames the anchor row and the music disc sit in.
@@ -299,6 +301,13 @@ public final class VideoOverlayHider {
      * {@link SeeThroughStatusBar#fill}.
      */
     private static final String COVER_STILL_ID = "cover";
+    /**
+     * The column that lays a creator's stickers over the picture, beside the video's own column in
+     * the cell and with the same blanks around its space. See {@link PicturePlace}.
+     */
+    private static final String STICKER_COLUMN_ID = "video_sticker_container_area";
+    /** The pager a photo post slides its photos in. No video's cell has one. */
+    private static final String PHOTO_PAGER_ID = "48.3.3:srx";
     /**
      * The column the detail pager shares with the comment strip under it. The strip's id isn't
      * its own: on 47.1.4 it also names a Space in twenty other layouts, any of which
@@ -871,7 +880,7 @@ public final class VideoOverlayHider {
                     || skylight || hideStoryCount || storiesGlassNow || Settings.GLASS_FEED_TABS.get() || StoriesPillGlass.holdsAny()
                     || clearControls || hideProgress || detailSearchBox
                     || hideLoading || clearSearchBand || !SEARCH_BANDS_CLEARED.isEmpty()
-                    || statusBar || seeThroughStatusBar || SeeThroughStatusBar.anyFilled()
+                    || statusBar || seeThroughStatusBar || SeeThroughStatusBar.anyFilled() || PicturePlace.holdsAny()
                     || seeThroughBar || lensBarNow || fillUnderBar || SeeThroughBottomBar.holdsBackground()
                     || openedBar != null || VideoUnderGestureBar.holdsAny() || PageUnderBar.holds()
                     || anyRail || animatedCounts || !HIDDEN_HERE.isEmpty() || !FADED_HERE.isEmpty() || !WIDGETS_LIFTED.isEmpty()
@@ -1006,8 +1015,8 @@ public final class VideoOverlayHider {
                     rise = Math.round(barLeft * rise);
                     pillLiftNow = pillLift;
                     boolean pagesUnder = seeThroughBar && Settings.PAGES_UNDER_BOTTOM_BAR.get();
-                    boolean feedInFront = seeThroughBar && FeedVisibility.isOnFeed(activity)
-                            && feedCellOnScreen(root, cellId);
+                    boolean feedShown = seeThroughBar && feedCellOnScreen(root, cellId);
+                    boolean feedInFront = feedShown && FeedVisibility.isOnFeed(activity);
                     // With Pages under the bar, a page that stops at the bar's top, Home's
                     // Community grid or another tab's, runs on under it instead, its last row
                     // still clear of the tabs (#436). The feed's own pager is never one.
@@ -1021,15 +1030,20 @@ public final class VideoOverlayHider {
                     // A video playing on under the bar off the feed, a LIVE on Home's LIVE tab,
                     // keeps the bar clear over it like the feed's own: neither the fill nor the
                     // pill's painted strip goes over the bottom of its picture (#656).
-                    boolean videoUnder = !feedInFront && !pageUnder && (rise > 0 || stopAtBar)
+                    boolean videoUnder = seeThroughBar && !feedInFront && !pageUnder
                             && PageUnderBar.videoRunsUnder(bottomTabs);
-                    boolean runsUnder = !feedInFront && !pageUnder && !videoUnder && (rise > 0 || stopAtBar)
+                    boolean runsUnder = seeThroughBar && !feedInFront && !pageUnder && !videoUnder
                             && PageUnderBar.runsUnder(bottomTabs, cellId);
                     SeeThroughBottomBar.paintRiseStrip(tabs,
                             rise > 0 && !feedInFront && !pageUnder && !runsUnder && !videoUnder);
                     // With Pages under the bar off, that page stops at the bar like the others: the
                     // bar is filled the color around it, under the pill or as the clear bar (#582).
-                    SeeThroughBottomBar.fillUnder(bottomTabs, stopAtBar && runsUnder);
+                    // A page that does stop there keeps TikTok's color behind the clear bar's tabs,
+                    // with nothing of its own to show through them (#776).
+                    boolean stopsShort = seeThroughBar && !floatingBarNow && !feedShown
+                            && !pageUnder && !videoUnder && !runsUnder
+                            && PageUnderBar.pageShown(bottomTabs, cellId, FeedVisibility.isOnFeed(activity));
+                    SeeThroughBottomBar.fillUnder(bottomTabs, stopAtBar && runsUnder || stopsShort);
                     GlassBarMotion.followFeed(tabs, feedPagerUnder(tabs, activity, root, cellId));
                     // The feed goes on under the gesture bar too, while it's the page in front: the
                     // tab host's other pages keep the room TikTok gives them (#408), but for one
@@ -1059,9 +1073,10 @@ public final class VideoOverlayHider {
                             bottoms.addAll(selectedViews(found, TRAVERSAL.selected, target));
                         }
                     }
+                    int captionId = resolveIdentifier(activity, activity.getPackageName(), ANCHOR_IDS[0], false);
                     // Before the guard, so it measures the caption where this pass leaves it.
                     liftWidgetLayers(strips, liftForStrip, layerId, cellId, infoIds, cardHintId, pillLift, roomLayers,
-                            roomAbove, raise, seeThroughStatusBar, bottoms, bottomTabs);
+                            roomAbove, raise, seeThroughStatusBar, bottoms, bottomTabs, captionId);
                     // With the bar away there's nothing for the caption to end up under.
                     guardBottomSpacer(hidden, found, TRAVERSAL.selected, seeThroughBar && !barAway, cellId);
                     gateClearControls(hidden, found, TRAVERSAL.selected, carry || hideProgress, hideLoading);
@@ -1070,25 +1085,29 @@ public final class VideoOverlayHider {
                             ? identifier(activity, activity.getPackageName(), COVER_STILL_ID) : 0;
                     // A picture too short to be grown stays where TikTok puts it over a solid bar,
                     // and comes down to the middle as the bar is put away (#771).
+                    PicturePlace.Bars bars = new PicturePlace.Bars();
                     View floorBar = fillUnderBar ? openedBar : stripForBar && !detailPager ? bottomTabs : null;
-                    boolean overBar = floorBar != null && floorBar.getHeight() > 0;
+                    if (floorBar != null && floorBar.getHeight() > 0) {
+                        bars.floor = detailPager ? SeeThroughBottomBar.topInWindow(floorBar) : CollapsibleBar.edge(floorBar);
+                    }
                     // Only videos that fill the screen go under the bars (#582): a picture shorter
                     // than its cell keeps to the rows between a clear status bar and the tabs, or
                     // the pill over them. Fill the video to the screen wins, as it asks for the fill.
-                    boolean onlyFull = seeThroughBar && Settings.ONLY_FULL_VIDEOS_UNDER_BARS.get() && !VideoFit.fillsScreen();
-                    if (overBar || onlyFull) {
-                        SeeThroughStatusBar.barsOver(root, !overBar ? Float.POSITIVE_INFINITY
-                                        : detailPager ? SeeThroughBottomBar.topInWindow(floorBar) : CollapsibleBar.edge(floorBar),
-                                VideoFit.fitsWhole() ? VideoFit.topTabsBottom(activity, root) : 0f, cellId);
-                    } else {
-                        SeeThroughStatusBar.noBarsOver(root);
+                    bars.onlyFull = seeThroughBar && Settings.ONLY_FULL_VIDEOS_UNDER_BARS.get() && !VideoFit.fillsScreen();
+                    if (bars.onlyFull && bottomTabs != null && bottomTabs.isShown()) {
+                        bars.cover = CollapsibleBar.edge(bottomTabs) - rise;
                     }
-                    if (onlyFull) {
-                        SeeThroughStatusBar.keepClearOfBars(root,
-                                seeThroughStatusBar ? SeeThroughStatusBar.statusBarHeight(root) : Float.NEGATIVE_INFINITY,
-                                bottomTabs != null && bottomTabs.isShown()
-                                        ? CollapsibleBar.edge(bottomTabs) - rise : Float.POSITIVE_INFINITY);
+                    if (VideoFit.fitsWhole()) bars.tabs = VideoFit.topTabsBottom(activity, root);
+                    bars.topGoes = hides(hidden, TRAVERSAL.selected, STATUS_BAR_SPACER_TARGET);
+                    bars.bottomGoes = hides(hidden, TRAVERSAL.selected, BOTTOM_SPACER_TARGET);
+                    bars.fills = wanted[PLAYER_VIEW_TARGET];
+                    bars.strips = strips;
+                    bars.cellId = cellId;
+                    if (bars.topGoes || bars.bottomGoes) {
+                        bars.stickersId = resolveIdentifier(activity, activity.getPackageName(), STICKER_COLUMN_ID, false);
+                        bars.photosId = resolveIdentifier(activity, activity.getPackageName(), PHOTO_PAGER_ID, false);
                     }
+                    placePictures(root, bars, found, TRAVERSAL.selected);
                     applySelectedTargets(ids, hidden, found, TRAVERSAL.selected,
                             touchScale != 1f, detailPager, coverId);
                     // After every target, so the like count is already gone when its row is weighed.
@@ -1098,9 +1117,14 @@ public final class VideoOverlayHider {
                     // layers down. With the room given back here, they go up again before this
                     // frame is drawn, or the caption, the buttons and the search bar sat a strip's
                     // height low over the tabs until a later layout (#232).
+                    // A short picture's own room under it is judged by the same height.
                     if (settleStripColumns(strips) && liftForStrip) {
                         liftWidgetLayers(strips, true, layerId, cellId, infoIds, cardHintId, pillLift, roomLayers,
-                                roomAbove, raise, seeThroughStatusBar, bottoms, bottomTabs);
+                                roomAbove, raise, seeThroughStatusBar, bottoms, bottomTabs, captionId);
+                        placePictures(root, bars, found, TRAVERSAL.selected);
+                        for (View player : selectedViews(found, TRAVERSAL.selected, PLAYER_VIEW_TARGET)) {
+                            SeeThroughStatusBar.fill(player, bars.fills, coverId);
+                        }
                     }
                     // Both the LIVE picture and its caption need the final pager height.
                     liftLiveCaptions(activity, root, seeThroughBar || barAway, cellId);
@@ -1717,21 +1741,46 @@ public final class VideoOverlayHider {
         if (bar != null && bar.getWidth() > 0) clearSolidGrounds(bar, bar.getWidth());
     }
 
-    /** Search bars See-through search bar took the dark band off (#770), each with that band. */
+    /** What See-through search bar took the paint off (#770), each with what TikTok painted there. */
     private static final Map<View, Drawable> SEARCH_BANDS_CLEARED = new WeakHashMap<>();
 
+    /** Stands where a band was, so one TikTok took off itself is told from one taken here. */
+    private static final class NoBand extends ColorDrawable {
+        NoBand() {
+            super(Color.TRANSPARENT);
+        }
+    }
+
     /**
-     * Takes the band off a search bar, or puts back the one this class took. Every pass asks
-     * again, since TikTok paints the bar as it binds it to the next video.
+     * Takes the band off {@code frame} and the search bar in it, or puts back what this class took.
+     * Every pass asks again: TikTok paints them as it binds the next video, and that video can have
+     * a playlist or a shop strip in the same frame, whose band stays.
      */
-    private static void clearSearchBand(View strip, boolean clear) {
-        Drawable band = strip.getBackground();
-        if (!clear) {
-            Drawable before = SEARCH_BANDS_CLEARED.remove(strip);
-            if (before != null && band == null) strip.setBackground(before);
-        } else if (band != null) {
-            SEARCH_BANDS_CLEARED.put(strip, band);
-            strip.setBackground(null);
+    private static void clearSearchBand(View frame, boolean clear) {
+        View row = null;
+        if (frame instanceof ViewGroup) {
+            ViewGroup group = (ViewGroup) frame;
+            for (String name : SEARCH_ROW_IDS) {
+                int id = RESOURCE_IDS.resolve(frame.getResources(), frame.getContext().getPackageName(), name, false);
+                for (int i = 0; id != 0 && row == null && i < group.getChildCount(); i++) {
+                    if (group.getChildAt(i).getId() == id) row = group.getChildAt(i);
+                }
+            }
+        }
+        boolean searching = clear && row != null && row.getVisibility() == View.VISIBLE;
+        clearBand(frame, searching);
+        if (row != null) clearBand(row, searching);
+    }
+
+    private static void clearBand(View view, boolean clear) {
+        Drawable band = view.getBackground();
+        if (band instanceof NoBand) {
+            if (!clear) view.setBackground(SEARCH_BANDS_CLEARED.remove(view));
+        } else if (clear && band != null) {
+            SEARCH_BANDS_CLEARED.put(view, band);
+            view.setBackground(new NoBand());
+        } else {
+            SEARCH_BANDS_CLEARED.remove(view);
         }
     }
 
@@ -2029,7 +2078,7 @@ public final class VideoOverlayHider {
     private static void liftWidgetLayers(List<View> strips, boolean liftForStrip, int layerId, int cellId,
                                          int[] infoIds, int cardHintId, int pillLift, List<View> roomLayers,
                                          int room, int raise, boolean seeThroughStatusBar,
-                                         List<View> bottoms, @Nullable View bar) {
+                                         List<View> bottoms, @Nullable View bar, int captionId) {
         Map<View, Float> lifts = new HashMap<>();
         // How far layers that TikTok holds up over the bar itself come down once it's away.
         Map<View, Float> drops = new HashMap<>();
@@ -2103,6 +2152,7 @@ public final class VideoOverlayHider {
                 if (roomAtTop < 0) lifts.put(control, (float) roomAtTop);
             }
         }
+        FullScreenEntry.stayUnderPicture(lifts, captionId);
         for (Map.Entry<View, Float> lift : lifts.entrySet()) {
             offsetOwned(WIDGETS_LIFTED, lift.getKey(), -lift.getValue());
         }
@@ -3218,6 +3268,21 @@ public final class VideoOverlayHider {
         }
     }
 
+    /** Whether the view {@code target} settled on goes in this pass; the pass's own say, the guard's included. */
+    private static boolean hides(boolean[] hidden, int[] selected, int target) {
+        return selected[target] >= 0 && hidden[selected[target]];
+    }
+
+    private static void placePictures(View root, PicturePlace.Bars bars, List<List<View>> found, int[] selected) {
+        PicturePlace.apply(root, bars, selectedViews(found, selected, STATUS_BAR_SPACER_TARGET),
+                selectedViews(found, selected, BOTTOM_SPACER_TARGET), selectedViews(found, selected, PLAYER_VIEW_TARGET));
+    }
+
+    /** Whether a view this class hid is still hidden by it, whatever TikTok has made of it since. */
+    static boolean hidesHere(View view) {
+        return HIDDEN_HERE.containsKey(view);
+    }
+
     /** Applies each logical switch only to its selected version-specific candidate. */
     private static void applySelectedTargets(int[] ids, boolean[] hidden,
             List<List<View>> found, int[] selected, boolean scaling, boolean detailPager, int coverId) {
@@ -3236,6 +3301,8 @@ public final class VideoOverlayHider {
                     // so the pre-draw pass keeps the transparent row out of sight too.
                     if (target == PLAYER_VIEW_TARGET) {
                         SeeThroughStatusBar.fill(view, wanted, coverId);
+                    } else if (target == STATUS_BAR_SPACER_TARGET || target == BOTTOM_SPACER_TARGET) {
+                        setHidden(view, wanted && !PicturePlace.keepsBlank(view));
                     } else if (target == CLEAR_SEEK_BAR_TARGET) {
                         // TikTok lays the progress line on the bar's top edge, so a floating pill
                         // standing above the bar would cover it: it goes up by the pill's rise

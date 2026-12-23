@@ -329,9 +329,19 @@ public class CollapsibleBarTest {
      * the middle of the whole page. It gets from one to the other with the bar, whether the page
      * already ran on under a see-through bar or grew as the bar went (#771).
      */
+    /** TikTok hangs the button again on each layout. */
+    private void hang(FullScreenPill pill, View video) {
+        for (int i = 0; i < 2; i++) {
+            pill.place(video, FeedCellTree.BLANK);
+            settle();
+        }
+    }
+
     @Test
     public void aShortPictureComesDownWithTheBar() {
         VideoOverlayHider.resolveForTests("player_view", 0x7f0a7690);
+        VideoOverlayHider.resolveForTests("48.3.3:fkz", FeedCellTree.TOP_ID);
+        VideoOverlayHider.resolveForTests("48.3.3:fkj", FeedCellTree.BOTTOM_ID);
         try {
             for (boolean seeThrough : new boolean[] {true, false}) {
                 CollapsibleBar.resetForTests();
@@ -341,10 +351,14 @@ public class CollapsibleBarTest {
                 player.setId(0x7f0a7690);
                 android.view.SurfaceView video = new android.view.SurfaceView(activity);
                 player.addView(video, new FrameLayout.LayoutParams(WIDTH, WIDTH, Gravity.CENTER));
-                cell.root.addView(player, 0);
+                LinearLayout column = FeedCellTree.videoColumn(activity, player);
+                cell.root.addView(column, 0);
+                FullScreenPill pill = new FullScreenPill(activity, cell.layer, id("48.3.3:dis"), 161, 0);
                 Settings.SEE_THROUGH_BOTTOM_BAR.save(seeThrough);
                 turnOn();
                 float up = (HEIGHT - BAR - WIDTH) / 2f;
+                hang(pill, video);
+                assertEquals("the full screen button isn't under it", up + WIDTH + pill.gap, top(pill.pill), 1f);
                 assertEquals("see-through " + seeThrough, up, top(video), 1f);
 
                 ShadowChoreographer.setPaused(true);
@@ -368,6 +382,8 @@ public class CollapsibleBarTest {
                 assertTrue("it didn't move with the bar", moves > 2);
                 assertAway();
                 assertEquals("not in the middle of the page", (HEIGHT - WIDTH) / 2f, top(video), 1f);
+                hang(pill, video);
+                assertEquals("the full screen button didn't come along", top(video) + WIDTH + pill.gap, top(pill.pill), 1f);
 
                 tapArrow();
                 assertUp();
@@ -375,10 +391,13 @@ public class CollapsibleBarTest {
                 Settings.COLLAPSE_BOTTOM_BAR.save(false);
                 Settings.SEE_THROUGH_BOTTOM_BAR.save(false);
                 settle();
-                assertFalse("the video was left moved", SeeThroughStatusBar.anyFilled());
+                assertEquals("the video's column was left padded", 0, column.getPaddingBottom());
+                assertEquals("a blank was left hidden", View.INVISIBLE, column.getChildAt(2).getVisibility());
             }
         } finally {
-            VideoOverlayHider.resolveForTests("player_view", 0);
+            for (String name : new String[] {"player_view", "48.3.3:fkz", "48.3.3:fkj"}) {
+                VideoOverlayHider.resolveForTests(name, 0);
+            }
         }
     }
 
