@@ -4,6 +4,8 @@ Every Hushfeed release, newest first.
 
 ## Unreleased
 
+## 0.90.0 (2026-12-23)
+
 ### Features
 
 * `Keep your LIVE's quality up` is a new switch in Hushfeed settings > App. TikTok lowers the picture size, frame rate and bitrate of a LIVE you broadcast when your upload slows down or your phone gets busy. This holds them where they started. With guests on, TikTok picks new sizes for the layout, and it holds those. It needs a fast, steady upload, and your phone may run warmer. Starts off (#778).
@@ -17,6 +19,11 @@ Every Hushfeed release, newest first.
 * New `Hide See translation under captions` switch on the Feed screen page, for videos and photo posts. The Translating and See original texts that take its place go too. A caption TikTok translates by itself still shows translated (#777).
 * New `Center tall videos` switch on the Playback page. TikTok pushes most tall videos up to the top of their space, or down to the bottom on some phones, with one black strip on the other side. This puts them in the middle (#796).
 * New `Comment sheet blur` slider on the Comments page, right under `Comment sheet opacity`. It blurs the video behind the comments, more as you raise it, with `Glass sheets and menus` on or off. It shows best with the opacity lowered, and it needs Android 12 or newer (#792).
+* `Keep comments moderators delete in LIVE` is a new switch under `Hide LIVE chat`. When a moderator deletes a comment, it stays in the chat, dimmed, with `Deleted` in front. Comments deleted before you joined can't come back. Starts off (#798).
+* `Slower swipes in the feed` is a new slider on the Playback page. It makes the next video take 1.25 to 3 times as long to slide in after a swipe, with a softer stop. The feed still follows your finger, and you can swipe again while a video is sliding. Starts off (#799).
+* The menu on a held Home tab can have a `Search this image` row. It opens TikTok's own image search with the video frame or photo you're looking at. Pick it in `In the Home menu`, where you can also take out rows like `Your other feed tabs` and `Hushfeed settings` (#784).
+* New `Hide the + on my profile photo` switch takes the small blue plus button off your picture on your own profile (#783).
+* New `Hide the AI label` in Feed screen takes away the line on a video that says it contains AI-generated media, and TikTok's two AI banners. The video stays. Starts off (#777).
 
 ### Changes
 
@@ -24,6 +31,7 @@ Every Hushfeed release, newest first.
 * `See-through search bar` clears the band behind the other links TikTok puts in that spot too, like "Related drama" and the election notice. They still open with a tap (#770).
 * `Stop analytics and tracking` also stops TikTok's monitoring from asking its server for commands every few minutes. Those could turn on more logging or ask for logs kept on your phone.
 * With `AMOLED dark mode` and `Dark LIVE panels in dark mode` both on, the LIVE daily ranking is fully black, its rows and the strip along the top too, and so is the fan club's page. They were dark gray among black panels (#159).
+* The diagnostic report lists which bars, labels and buttons TikTok wanted on the videos you watched, so a report about one of them says what it is.
 
 ### Bug Fixes
 
@@ -33,7 +41,7 @@ Every Hushfeed release, newest first.
 * `Move video buttons to the bottom` keeps the buttons between the Search row and the bottom bar on every video. From the second video on they dropped onto the bar's icons with a see-through or floating bar (#781).
 * With `Move video buttons to the bottom` on, the page no longer lays itself out over and over, which made the "reposted" note above the creator's name flicker and stretch (#781).
 * `Move video buttons to the bottom` spreads the buttons evenly across the screen. With some of them hidden, Like and Save sat close together and Share was off to the right (#781).
-* With `Override SIM details` on and a VPN running, or a SIM from a country where TikTok is restricted, TikTok's security check gets the country you picked again. In 0.89.0 it got your real network while the rest of TikTok got your pick, and videos sent to you in a chat could show as unavailable (#523).
+* With `Override SIM details` on and a VPN running, or a SIM from a country where TikTok is restricted, TikTok's security check gets the country you picked again, and so does the network country the rest of its requests carry. In 0.89.0 they named your real network while the rest of TikTok got your pick, which is the likely reason videos shared in a chat showed as unavailable (#523).
 * `Collapse the bottom bar` works on every tab. The arrow was only on Home, and Shop, Inbox and Profile had an empty spot where it should be. The page under the bar now moves down into its place there too, and the bar stays the way you left it from one tab to the next (#779).
 * With `Collapse the bottom bar` and the bar put away, a LIVE in For You reaches the bottom of the screen. A black strip was left under its picture.
 * `Keep the For You list after a restart` comes back to the video you left after you swipe TikTok out of Recents. TikTok was putting the videos you hadn't seen yet in front of the kept list (#761).
@@ -65,6 +73,12 @@ Every Hushfeed release, newest first.
 * `Blur the video` takes about half the extra drawing it did on every frame while you scroll, so a 120 Hz feed has more room to keep up. With `Stop the blink under the bar` on as well, it no longer copies the video off the screen 20 times a second (#797).
 * The Thoughts bubbles in the Inbox follow `Story circle size` along with their text, so they don't lie over each other at Small (#796).
 * `Hide the search bar below videos` catches the bar on every video now. Some videos kept it, because TikTok adds it there in a second way (#777).
+* `Hide surveys` now also hides the Follow button TikTok puts by itself under some videos, and its help names the buttons it covers (#777).
+* `Newest stories first` puts everybody in order, however many people you follow. TikTok loads a story tray one page at a time, and each page used to start over from its own newest, so a story from 2 hours ago could sit in front of one from 5 minutes ago. The rest of the pages load right behind the first one now (#738).
+* `Show when messages were seen` works inside a one-on-one chat too. The Seen under the last message they read gets the same time as in the Inbox (#754).
+* `Say when someone blocks you` covers a lot more people. If TikTok has shown you someone before, in a comment, a follower list, your activity, a feed or a profile you opened, and a later answer from TikTok says they've blocked you, you get the same note and they're added to `Show who blocked you`. It still asks TikTok for nothing extra, so some blocks never show (#550).
+* With `Show exact counts` or `Show exact LIVE battle scores` on, the Viewer rankings sheet in a LIVE shows the whole scores TikTok sends. It said 10+ or 100+ even for viewers whose full number was in the header (#552).
+* `Show exact LIVE battle scores` works in a battle's contributors sheet too. The top row and the points at the top could still say 1M+ (#552).
 
 ## 0.89.0 (2026-12-22)
 

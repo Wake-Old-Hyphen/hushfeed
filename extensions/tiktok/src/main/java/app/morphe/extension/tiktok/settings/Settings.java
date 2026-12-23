@@ -1020,6 +1020,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting HOLD_HOME_REFRESH = new BooleanSetting("hold_home_refresh", FALSE);
     /** TikTok's camera, for a bottom bar without its Create button (#784). */
     public static final BooleanSetting HOLD_HOME_CREATE = new BooleanSetting("hold_home_create", FALSE);
+    /** TikTok's visual search on the picture on screen, for someone who hides its button (#784). */
+    public static final BooleanSetting HOLD_HOME_IMAGE_SEARCH = new BooleanSetting("hold_home_image_search", FALSE);
     /** On, since holding Home opens these settings without the menu. */
     public static final BooleanSetting HOLD_HOME_SETTINGS = new BooleanSetting("hold_home_settings", TRUE);
     /**
@@ -1290,6 +1292,12 @@ public class Settings extends BaseSettings {
      * time the room draws. See LiveChat.
      */
     public static final BooleanSetting HIDE_LIVE_CHAT = new BooleanSetting("hide_live_chat", FALSE);
+    /**
+     * Leaves a comment a moderator deletes in a LIVE's chat, dimmed and labeled (#798); the LIVE
+     * controls patch. Read as the delete arrives, so a change covers the next one. See
+     * LiveDeletedComments.
+     */
+    public static final BooleanSetting KEEP_DELETED_LIVE_COMMENTS = new BooleanSetting("keep_deleted_live_comments", FALSE);
     public static final StringSetting LIVE_CHAT_TRANSLATION = new StringSetting("live_chat_translation", "default");
     /**
      * Gives every LIVE room TikTok's full screen button, which it attaches only in LIVE Studio
@@ -1602,6 +1610,11 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting AUTO_ADVANCE_SEARCH = new BooleanSetting(
             "auto_advance_search", FALSE, true, Setting.parent(AUTO_ADVANCE));
+    /**
+     * How many times as long as TikTok's own the slide to the next video takes after a swipe, from
+     * 1.25 to 3, or off (#799). Read as each slide starts.
+     */
+    public static final StringSetting SLOWER_FEED_SWIPES = new StringSetting("slower_feed_swipes", "off");
     /**
      * Quietens the feed while a comment sheet is open, and gives the sound back when it closes.
      * Off by default.
@@ -2315,8 +2328,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting ACTIVITY_LOG =
             new BooleanSetting("activity_log", FALSE);
     /**
-     * #550: a note when somebody you follow or chat with blocks or unblocks you, from the contacts and
-     * profiles TikTok loads anyway. What's noticed is kept on this phone. See BlockNotices.
+     * #550: a note when somebody you follow or chat with, or anybody TikTok has shown you before, blocks
+     * or unblocks you, from what TikTok loads anyway. What's noticed is kept on this phone. See BlockNotices.
      */
     public static final BooleanSetting SAY_WHEN_BLOCKED =
             new BooleanSetting("say_when_blocked", FALSE);
@@ -2591,6 +2604,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting HIDE_CREATION_TAGS = new BooleanSetting("hide_creation_tags", FALSE);
     // The same strips' film, show, book and game tags (#774).
     public static final BooleanSetting HIDE_TITLE_TAGS = new BooleanSetting("hide_title_tags", FALSE);
+    // Read each time TikTok binds a video, so no restart (#777).
+    public static final BooleanSetting HIDE_AI_LABEL = new BooleanSetting("hide_ai_label", FALSE);
     // Restart: the search page keeps the "You may like" list and the trending card it loaded
     // before the switch changed. Only the hint word in the box follows it straight away.
     public static final BooleanSetting HIDE_SEARCH_SUGGESTIONS = new BooleanSetting("hide_search_suggestions", FALSE, true);
@@ -2837,6 +2852,8 @@ public class Settings extends BaseSettings {
     public static final StringSetting LOCAL_PROFILE_COUNT_VALUES =
             new StringSetting("local_profile_count_values", "", true, false);
     public static final BooleanSetting HIDE_MY_PROFILE_PHOTO = new BooleanSetting("hide_my_profile_photo", FALSE);
+    /** The blue "+" at the corner of your own picture, on your own profile (#783). */
+    public static final BooleanSetting HIDE_PROFILE_PHOTO_PLUS = new BooleanSetting("hide_profile_photo_plus", FALSE);
     // An Edit on this phone button on someone else's profile: counts, a profile picture and a cover
     // drawn only on this phone, kept by account ID (#549). The counts stay out of settings backups.
     public static final BooleanSetting LOCAL_OTHER_PROFILES = new BooleanSetting("local_other_profiles", FALSE);

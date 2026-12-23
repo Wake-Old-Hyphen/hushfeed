@@ -124,7 +124,8 @@
       "auto_advance_hide_panel_action",
       "auto_advance_hide_indicator",
       "auto_scroll_in_menu",
-      "auto_advance_search"
+      "auto_advance_search",
+      "slower_feed_swipes"
     ],
     "Block author button": [
       "no_resume_on_foreground",
@@ -464,6 +465,7 @@
       "hold_home_other_tabs",
       "hold_home_refresh",
       "hold_home_create",
+      "hold_home_image_search",
       "hold_home_settings",
       "hold_home_hidden_tabs",
       "hold_inbox_read_receipts",
@@ -688,6 +690,7 @@
       "hide_repost_chip",
       "hide_quick_comment_bar",
       "hide_quick_share_bar",
+      "hide_ai_label",
       "hide_detail_comment_bar",
       "hide_clear_display_controls",
       "keep_clear_display_seek_bar",
@@ -845,6 +848,7 @@
       "keep_live_clear_screen",
       "pinch_live_zoom",
       "hide_live_chat",
+      "keep_deleted_live_comments",
       "live_chat_translation",
       "offer_live_full_screen",
       "dark_live_panels",
@@ -1143,7 +1147,8 @@
       "follow_history",
       "local_profile_count_values",
       "local_other_profile_values",
-      "hide_my_profile_photo"
+      "hide_my_profile_photo",
+      "hide_profile_photo_plus"
     ],
     "Show the progress bar": [
       "show_seekbar",
@@ -3351,6 +3356,12 @@
       "type": "boolean",
       "default": false
     },
+    "hide_ai_label": {
+      "field": "HIDE_AI_LABEL",
+      "key": "hide_ai_label",
+      "type": "boolean",
+      "default": false
+    },
     "hide_blocked_sounds": {
       "field": "HIDE_BLOCKED_SOUNDS",
       "key": "hide_blocked_sounds",
@@ -4149,6 +4160,12 @@
       "type": "boolean",
       "default": false
     },
+    "hide_profile_photo_plus": {
+      "field": "HIDE_PROFILE_PHOTO_PLUS",
+      "key": "hide_profile_photo_plus",
+      "type": "boolean",
+      "default": false
+    },
     "hide_profile_rewards_shortcut": {
       "field": "HIDE_PROFILE_REWARDS_SHORTCUT",
       "key": "hide_profile_rewards_shortcut",
@@ -4557,6 +4574,12 @@
       "type": "boolean",
       "default": false
     },
+    "hold_home_image_search": {
+      "field": "HOLD_HOME_IMAGE_SEARCH",
+      "key": "hold_home_image_search",
+      "type": "boolean",
+      "default": false
+    },
     "hold_home_other_tabs": {
       "field": "HOLD_HOME_OTHER_TABS",
       "key": "hold_home_other_tabs",
@@ -4792,6 +4815,12 @@
     "keep_clear_display_seek_bar": {
       "field": "KEEP_CLEAR_DISPLAY_SEEK_BAR",
       "key": "keep_clear_display_seek_bar",
+      "type": "boolean",
+      "default": false
+    },
+    "keep_deleted_live_comments": {
+      "field": "KEEP_DELETED_LIVE_COMMENTS",
+      "key": "keep_deleted_live_comments",
       "type": "boolean",
       "default": false
     },
@@ -6706,6 +6735,12 @@
       "key": "skip_update_checks",
       "type": "boolean",
       "default": false
+    },
+    "slower_feed_swipes": {
+      "field": "SLOWER_FEED_SWIPES",
+      "key": "slower_feed_swipes",
+      "type": "string",
+      "default": "off"
     },
     "smaller_text_size_level": {
       "field": "SMALLER_TEXT_SIZE_LEVEL",

@@ -660,7 +660,7 @@ Hide the playlist bar,Sembunyikan bilah playlist
 Hide the playlist bar along the bottom of videos that belong to a series.,Sembunyikan bilah playlist di bagian bawah video yang termasuk sebuah seri.
 Hide the plus button under the creator's picture in the right column. Ticking Avatar and follow button above hides the picture with it.,Sembunyikan tombol plus di bawah foto kreator di kolom kanan. Mencentang Avatar dan tombol ikuti di atas ikut menyembunyikan fotonya.
 Hide the purple rewards button beside Add friends on your profile.,Sembunyikan tombol hadiah ungu di samping Tambah teman di profilmu.
-"Hide the question cards TikTok slides over a video near its end, and the buttons that ask if you're interested in it.","Sembunyikan kartu pertanyaan yang TikTok munculkan menjelang akhir video, serta tombol yang menanyakan apakah kamu tertarik dengan video itu."
+"Hide the question cards TikTok slides over a video near its end, and the Not interested, Interested and Follow buttons it puts under some videos.","Sembunyikan kartu pertanyaan yang TikTok munculkan menjelang akhir video, serta tombol Tidak tertarik, Tertarik, dan Ikuti yang ditaruh di bawah beberapa video."
 Hide the rewards shortcut,Sembunyikan pintasan hadiah
 Hide the right column,Sembunyikan kolom kanan
 The row of story avatars across the top of the Inbox goes. Stories still play from the feed and from profiles.,Baris foto profil Story di bagian atas Kotak Masuk hilang. Story tetap bisa diputar dari feed dan dari profil.
@@ -1907,6 +1907,9 @@ Keep clear screen in the next LIVE,Pertahankan layar bersih di LIVE berikutnya
 "A LIVE you swipe to comes back with its chat, gifts and buttons showing. This keeps clear screen on from room to room until you turn it off.","LIVE yang kamu geser akan kembali menampilkan obrolan, hadiah, dan tombolnya. Ini membuat layar bersih tetap aktif dari ruang ke ruang sampai kamu mematikannya."
 Hide LIVE chat,Sembunyikan obrolan LIVE
 Hides the chat messages that scroll over a LIVE's video. The comment box and the room's buttons stay.,Menyembunyikan pesan obrolan yang bergulir di atas video LIVE. Kotak komentar dan tombol ruang tetap ada.
+Keep comments moderators delete in LIVE,Simpan komentar LIVE yang dihapus moderator
+"When a moderator deletes a comment from a LIVE's chat, it stays in place, dimmed, with Deleted in front. Comments deleted before you joined can't come back.","Saat moderator menghapus komentar dari obrolan LIVE, komentar itu tetap di tempatnya, diredupkan, dengan tulisan Dihapus di depannya. Komentar yang dihapus sebelum kamu bergabung tidak bisa kembali."
+Deleted,Dihapus
 Offer full screen in more LIVEs,Tawarkan layar penuh di lebih banyak LIVE
 TikTok shows its full screen button only in LIVEs streamed from a computer or a shared screen. This shows it in every other LIVE with a wide video.,TikTok hanya menampilkan tombol layar penuh di LIVE yang disiarkan dari komputer atau layar yang dibagikan. Ini menampilkannya di setiap LIVE lain dengan video lebar.
 Keep watching in a small window,Tetap menonton di jendela kecil
@@ -2026,6 +2029,8 @@ Hide the LIVE bubble,Sembunyikan gelembung LIVE
 Stop the bubble TikTok floats at the top of the feed to point you to a LIVE.,Hentikan gelembung yang dimunculkan TikTok di atas feed untuk mengarahkanmu ke sebuah LIVE.
 Auto-advance in search results,Maju otomatis di hasil pencarian
 Also turns on TikTok's own Auto scroll for videos opened from search. Restart TikTok to apply this.,Juga menyalakan gulir otomatis TikTok sendiri untuk video yang dibuka dari pencarian. Mulai ulang TikTok untuk menerapkannya.
+Slower swipes in the feed,Geseran lebih lambat di feed
+"After you swipe, the next video takes this much longer to slide in, with a softer stop. It still follows your finger, and you can swipe again while it moves. Off is TikTok's own speed.","Setelah kamu menggeser, video berikutnya masuk selambat ini dan berhenti lebih halus. Video tetap mengikuti jarimu, dan kamu bisa menggeser lagi saat video bergerak. Mati berarti kecepatan bawaan TikTok."
 Use system emoji,Gunakan emoji sistem
 Shows every emoji in your phone's own emoji font. The newest emoji your phone doesn't have yet may show as a box or in pieces.,Menampilkan semua emoji dengan font emoji ponselmu sendiri. Emoji terbaru yang belum ada di ponselmu bisa tampil sebagai kotak atau terpecah.
 Open shared videos alone,Buka video yang dibagikan secara terpisah
@@ -4066,7 +4071,7 @@ Blurred backdrop for wide videos,Latar buram untuk video lebar
 Center tall videos,Tengahkan video tinggi
 "TikTok moves most tall videos up to the top of their space, or down to the bottom on some phones, and leaves one black strip. Turn this on to put them in the middle, with the black split evenly above and below.","TikTok memindahkan sebagian besar video tinggi ke bagian atas ruangnya, atau ke bagian bawah di beberapa ponsel, dan menyisakan satu strip hitam. Aktifkan ini agar video berada di tengah, dengan bagian hitam terbagi rata di atas dan di bawah."
 Show when messages were seen,Tampilkan kapan pesan dilihat
-"Seen in the Inbox shows the time your message was read, instead of counting from when you sent it. Seen by 3:40 PM means it was read some time before then, while TikTok was closed or in the background. Messages read before you turn this on only say Seen. The times stay on this phone.","""Dilihat"" di Kotak Masuk menampilkan jam pesanmu dibaca, bukan menghitung dari saat kamu mengirimnya. ""Dilihat sebelum 15.40"" berarti pesan dibaca sebelum jam itu, saat TikTok ditutup atau di latar belakang. Pesan yang dibaca sebelum opsi ini diaktifkan hanya bertuliskan ""Dilihat"". Jamnya tetap di ponsel ini."
+"Seen shows the time your message was read, in the Inbox and inside a one-on-one chat, instead of counting from when you sent it. Seen by 3:40 PM means it was read some time before then, while TikTok was closed or in the background. Messages read before you turn this on only say Seen. The times stay on this phone.","""Dilihat"" di Kotak Masuk dan di dalam chat pribadi menampilkan jam pesanmu dibaca, bukan menghitung dari saat kamu mengirimnya. ""Dilihat sebelum 15.40"" berarti pesan dibaca sebelum jam itu, saat TikTok ditutup atau di latar belakang. Pesan yang dibaca sebelum opsi ini diaktifkan hanya bertuliskan ""Dilihat"". Jamnya tetap di ponsel ini."
 Seen %s,Dilihat %s
 Seen by %s,Dilihat sebelum %s
 Find one person's comments,Temukan komentar satu orang
@@ -4081,9 +4086,9 @@ Couldn't filter these comments. Open them again.,Komentar ini tidak bisa disarin
 "Always open TikTok's full menu when you hold a comment, so you can send it to a chat. The rows Hushfeed adds stay there.","Selalu buka menu lengkap TikTok saat Anda menahan komentar, agar bisa dikirim ke chat. Baris yang ditambahkan Hushfeed tetap ada di sana."
 Blocks,Blokir
 Say when someone blocks you,Beri tahu saat seseorang memblokir Anda
-"When someone you follow or chat with blocks or unblocks you, a short note says so. It uses what TikTok already loads for your chats and profiles, so the note can come later than the block. Account facts shows it too.","Saat orang yang Anda ikuti atau ajak mengobrol memblokir atau membuka blokir Anda, sebuah pesan singkat memberi tahu. Ini memakai data yang memang sudah dimuat TikTok untuk chat dan profil, jadi pesannya bisa muncul lebih lambat daripada blokirnya. Fakta akun juga menampilkannya."
+"When someone blocks or unblocks you, a short note says so. It covers people you follow or chat with, and anyone else TikTok has shown you before, like commenters, followers and profiles you opened. It only uses what TikTok loads anyway, so a note can come late, and some blocks never show. Account facts shows it too.","Saat seseorang memblokir atau membuka blokir Anda, sebuah pesan singkat memberi tahu. Ini mencakup orang yang Anda ikuti atau ajak mengobrol, dan siapa pun yang pernah ditampilkan TikTok kepada Anda, seperti pemberi komentar, pengikut, dan profil yang Anda buka. Ini hanya memakai data yang memang dimuat TikTok, jadi pesannya bisa terlambat, dan sebagian blokir tidak pernah terlihat. Fakta akun juga menampilkannya."
 Show who blocked you,Tampilkan siapa yang memblokir Anda
-"Lists people you follow or chat with who blocked or unblocked you, newest first.","Menampilkan orang yang Anda ikuti atau ajak mengobrol yang memblokir atau membuka blokir Anda, mulai dari yang terbaru."
+"Lists people who blocked or unblocked you, newest first.","Menampilkan orang yang memblokir atau membuka blokir Anda, mulai dari yang terbaru."
 No blocks noticed yet,Belum ada blokir yang terdeteksi
 Who blocked you,Siapa yang memblokir Anda
 Someone you know,Seseorang yang Anda kenal
@@ -4130,3 +4135,9 @@ Hide See translation under captions,"Sembunyikan ""Lihat terjemahan"" di bawah k
 "Hide the See translation link under captions, on videos and photo posts, and the Translating and See original texts that take its place. A caption TikTok translates by itself still shows translated.","Sembunyikan tautan ""Lihat terjemahan"" di bawah keterangan, di video dan postingan foto, beserta teks ""Menerjemahkan"" dan ""Lihat asli"" yang menggantikannya. Keterangan yang diterjemahkan TikTok sendiri tetap tampil dalam terjemahan."
 Comment sheet blur,Keburaman panel komentar
 "Blurs the video behind the comments, more as you raise it. It shows best with a lower Comment sheet opacity. If that's at 100, the sheet turns a little see-through while this is above 0. Needs Android 12 and up.","Memburamkan video di balik komentar, makin kuat saat nilainya dinaikkan. Paling terlihat dengan ""Opasitas panel komentar"" yang lebih rendah. Jika nilainya 100, panel menjadi sedikit tembus pandang selama nilai ini di atas 0. Perlu Android 12 ke atas."
+Hide the AI label,Sembunyikan label AI
+"Hide the line on a video that says it contains AI-generated media. The video stays. To skip those videos, use Hide AI-generated videos.","Sembunyikan baris di video yang bilang isinya media buatan AI. Videonya tetap ada. Untuk melewati video seperti itu, pakai Sembunyikan video buatan AI."
+Search this image,Cari gambar ini
+Image search is off for this post,Pencarian gambar nonaktif di postingan ini
+Hide the + on my profile photo,Sembunyikan + di foto profil saya
+Take the small blue plus button off your picture on your own profile.,Hilangkan tombol plus biru kecil dari fotomu di profilmu sendiri.
