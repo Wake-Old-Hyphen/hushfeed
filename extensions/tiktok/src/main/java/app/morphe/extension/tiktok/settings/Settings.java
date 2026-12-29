@@ -850,6 +850,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting SKIP_PROMO_LINES = new BooleanSetting("skip_promo_lines", FALSE);
     public static final StringSetting SKIP_PROMO_WORDS =
             new FeedRuleStringSetting("skip_promo_words", false);
+    /** Skip sponsor reads (#853): seek past English and Russian sponsor reads the captions spell out. */
+    public static final BooleanSetting SKIP_SPONSOR_READS = new BooleanSetting("skip_sponsor_reads", FALSE);
     public static final StringSetting BLOCKED_CREATORS =
             new FeedRuleStringSetting("blocked_creators", true);
     public static final StringSetting LOCAL_HIDDEN_CREATORS =
@@ -897,6 +899,9 @@ public class Settings extends BaseSettings {
     /** With the Share via row hidden, its Repost stays in it (#622). */
     public static final BooleanSetting KEEP_SHARE_REPOST =
             new BooleanSetting("keep_share_repost", FALSE, false, Setting.parent(HIDE_SHARE_CHANNELS));
+    /** With the Share via row hidden, its Copy link stays in it (#815). */
+    public static final BooleanSetting KEEP_SHARE_COPY_LINK =
+            new BooleanSetting("keep_share_copy_link", FALSE, false, Setting.parent(HIDE_SHARE_CHANNELS));
     public static final BooleanSetting HIDE_SHARE_ACTIONS = new BooleanSetting("hide_share_actions", FALSE);
     /** TikTok's Not interested action (key dislike) leaves the share sheet's actions row (#580). */
     public static final BooleanSetting HIDE_SHARE_NOT_INTERESTED = new BooleanSetting("hide_share_not_interested", FALSE);
@@ -1133,6 +1138,49 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting COMMENT_TRANSLATION_TURNED_OFF =
             new BooleanSetting("comment_translation_turned_off", FALSE, false, false);
+    /**
+     * Who writes a comment's translation (#852): TikTok's own translator, or the reader's DeepL,
+     * Google Cloud Translation or OpenAI-compatible account (ServiceTranslations). Read as each
+     * translation lands, so it takes no restart.
+     */
+    public static final StringSetting COMMENT_TRANSLATION_SERVICE =
+            new StringSetting("comment_translation_service", "tiktok");
+    private static final Setting.Availability ANOTHER_TRANSLATION_SERVICE = new Setting.Availability() {
+        @Override
+        public boolean isAvailable() {
+            return !"tiktok".equals(app.morphe.extension.tiktok.translation.TranslationService.named(
+                    COMMENT_TRANSLATION_SERVICE.savedValue()));
+        }
+
+        @Override
+        public java.util.List<Setting<?>> getParentSettings() {
+            return Collections.singletonList(COMMENT_TRANSLATION_SERVICE);
+        }
+    };
+    private static final Setting.Availability OPENAI_COMPATIBLE_SERVICE = new Setting.Availability() {
+        @Override
+        public boolean isAvailable() {
+            return "openai".equals(app.morphe.extension.tiktok.translation.TranslationService.named(
+                    COMMENT_TRANSLATION_SERVICE.savedValue()));
+        }
+
+        @Override
+        public java.util.List<Setting<?>> getParentSettings() {
+            return Collections.singletonList(COMMENT_TRANSLATION_SERVICE);
+        }
+    };
+    /**
+     * The reader's key for that service. Saved sealed with the phone's keystore key, and left out
+     * of backups, presets and the diagnostic report like the proxy password.
+     */
+    public static final StringSetting COMMENT_TRANSLATION_KEY = new StringSetting(
+            "comment_translation_key", "", false, false, null, ANOTHER_TRANSLATION_SERVICE);
+    /** Where an OpenAI-compatible service answers, up to its version (/v1). */
+    public static final StringSetting COMMENT_TRANSLATION_BASE_URL = new StringSetting(
+            "comment_translation_base_url", "", false, OPENAI_COMPATIBLE_SERVICE);
+    /** The model an OpenAI-compatible service is asked to translate with. */
+    public static final StringSetting COMMENT_TRANSLATION_MODEL = new StringSetting(
+            "comment_translation_model", "", false, OPENAI_COMPATIBLE_SERVICE);
     /**
      * TikTok's translation for accounts it takes it away from (#143): the rows on its own Settings
      * and privacy > Language page, and See translation on videos. Restart-gated: the Language page
@@ -2176,7 +2224,7 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting HIDE_RAIL_FOLLOW = new BooleanSetting("hide_rail_follow", FALSE);
     /** Retired for {@link #VIDEO_BUTTONS_PLACE}; read once by migrateVideoButtons. */
     public static final BooleanSetting BOTTOM_VIDEO_ACTIONS = new BooleanSetting("bottom_video_actions", FALSE);
-    /** Where the video's buttons go: "right" as TikTok has them, "left" or "below" the caption. */
+    /** Where the video's buttons go: "right" as TikTok has them, "left", "below" the caption or "hidden" (main feed only). */
     public static final StringSetting VIDEO_BUTTONS_PLACE = new StringSetting("video_buttons_place", "right");
     public static final BooleanSetting HIDE_RAIL_LIKE = new BooleanSetting("hide_rail_like", FALSE);
     public static final BooleanSetting HIDE_RAIL_COMMENTS = new BooleanSetting("hide_rail_comments", FALSE);

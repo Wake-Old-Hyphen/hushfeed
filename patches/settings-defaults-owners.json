@@ -1092,6 +1092,7 @@
     "Share sheet tools": [
       "HIDE_SHARE_CHANNELS",
       "KEEP_SHARE_REPOST",
+      "KEEP_SHARE_COPY_LINK",
       "HIDE_SHARE_ACTIONS",
       "SHARE_ACTION_LAYOUT",
       "LONG_PRESS_ACTION_LAYOUT",
@@ -1199,6 +1200,9 @@
     "Skip passkey sign-in": [
       "SKIP_PASSKEY_SIGN_IN"
     ],
+    "Skip sponsor reads": [
+      "SKIP_SPONSOR_READS"
+    ],
     "Skip the splash ad": [
       "SKIP_SPLASH_AD"
     ],
@@ -1267,6 +1271,10 @@
       "NO_VIDEO_AUTO_TRANSLATE",
       "TRANSLATE_INTO",
       "COMMENT_TRANSLATE_BUTTON",
+      "COMMENT_TRANSLATION_SERVICE",
+      "COMMENT_TRANSLATION_KEY",
+      "COMMENT_TRANSLATION_BASE_URL",
+      "COMMENT_TRANSLATION_MODEL",
       "SHOW_TRANSLATION_SETTINGS"
     ],
     "Translate one comment": [

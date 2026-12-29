@@ -93,6 +93,10 @@ public class AndroidTargetChangesGuardTest {
             new ReviewedWrites("comment/CommentTools.java", 1,
                     "safe: writes pollInfo on a comment model instance, and skips static fields "
                             + "where it reads them"),
+            new ReviewedWrites("comment/CommentFonts.java", 1,
+                    "safe: atSend writes the text of the publish parameters TikTok just handed "
+                            + "it, an instance field, since its field loop skips static fields "
+                            + "before it picks the one CharSequence"),
             new ReviewedWrites("comment/CommentMenuBlock.java", 4,
                     "safe: fields() rejects static fields before all four writes; the receivers "
                             + "are comment-menu instances or objects this class just created"),
@@ -249,6 +253,22 @@ public class AndroidTargetChangesGuardTest {
                         + "link it finds is the one TikTok put on the clipboard, and it is opened "
                         + "only when isShort takes its host (vm.tiktok.com, vt.tiktok.com or "
                         + "tiktok.com/t/), over https with the platform's own checks");
+        // Translation service (#852): the comment translation APIs a reader can pick instead of
+        // TikTok's translator. Each is asked only while that service is picked, one POST per
+        // batch of comments TikTok is translating, with the reader's own key and no redirect
+        // followed. DeepL's and Google's certificates are publicly logged, so CT enforcement
+        // passes them. An OpenAI-compatible server's address is typed by the reader, so it isn't
+        // a literal here.
+        REVIEWED_ADDRESSES.put("https://api-free.deepl.com/v2/translate",
+                "fetched: DeepL with a free plan key (one ending in :fx), only with DeepL picked "
+                        + "as the Translation service, one POST of the comments being translated "
+                        + "per batch, no redirect followed (#852)");
+        REVIEWED_ADDRESSES.put("https://api.deepl.com/v2/translate",
+                "fetched: DeepL with a Pro key, the same way (#852)");
+        REVIEWED_ADDRESSES.put("https://translation.googleapis.com/language/translate/v2",
+                "fetched: Google Cloud Translation, only with it picked as the Translation "
+                        + "service, one POST of the comments being translated per batch with the "
+                        + "key in a header, no redirect followed (#852)");
         // The XMP a story's Live Photo is saved with as a Motion Photo (#835) names its
         // vocabularies by these. They're identifiers the galleries compare, written into the file.
         for (String vocabulary : new String[]{"http://ns.adobe.com/xap/1.0/",
@@ -319,7 +339,8 @@ public class AndroidTargetChangesGuardTest {
         // row's LIVE order for #511 on 2026-11-23. Fix Spotify login's sign-in client hold for #569
         // on 2026-11-29. TikTok's block event after a Hushfeed block for #449 on 2026-12-05.
         // The LIVE room page letting go of its small window's dialog for #413 on 2026-12-23.
-        assertEquals("the audit counted thirty-three reflective writes on 2026-12-23", 33, total);
+        // Comment font's last word at send on 2026-12-29.
+        assertEquals("the audit counted thirty-four reflective writes on 2026-12-29", 34, total);
     }
 
     @Test

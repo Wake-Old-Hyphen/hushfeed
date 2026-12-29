@@ -981,6 +981,9 @@ Hide the Share via row.	ซ่อนแถว "แชร์ผ่าน"
 # context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Repost button in the hidden Share via row (#622)
 Keep Repost	เก็บปุ่มรีโพสต์ไว้
 With Hide sharing apps on, Repost stays in the Share via row and only the apps go.	เมื่อเปิดซ่อนแอปสำหรับแชร์ ปุ่มรีโพสต์จะยังอยู่ในแถว "แชร์ผ่าน" และซ่อนเฉพาะแอป
+# context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Copy link button in the hidden Share via row (#815). Use TikTok's own label for Copy link in this language
+Keep Copy link	เก็บปุ่มคัดลอกลิงก์ไว้
+With Hide sharing apps on, Copy link stays in the Share via row and only the apps go.	เมื่อเปิดซ่อนแอปสำหรับแชร์ ปุ่มคัดลอกลิงก์จะยังอยู่ในแถว "แชร์ผ่าน" และซ่อนเฉพาะแอป
 Hide the actions row of the share sheet.	ซ่อนแถวการดำเนินการของเมนูแชร์
 Cuts the tracking bits out of links you share.	ตัดพารามิเตอร์ติดตามออกจากลิงก์ที่คุณแชร์
 Remove watermark	ลบลายน้ำ
@@ -3315,6 +3318,12 @@ Skips the part of a video where a caption line has a word from Promo words, like
 Promo words	คำโปรโมต
 Separate words or phrases with commas, like casino, promo code. Capital letters don't matter, and "a" & "b" or "a" !& "b" work as they do for Blocked caption words.	คั่นคำหรือวลีด้วยเครื่องหมายจุลภาค เช่น casino, promo code ตัวพิมพ์ใหญ่ไม่มีผล และ "a" & "b" หรือ "a" !& "b" ใช้ได้เหมือนใน คำที่ถูกบล็อกในคำบรรยาย
 Skipped a promo line	ข้ามบรรทัดโปรโมตแล้ว
+# context: Feed filter settings row title, under Promo words: skips the part of a video where its captions read out a sponsor message
+Skip sponsor reads	ข้ามช่วงอ่านสปอนเซอร์
+# context: Summary of the row above; Promo words is the row just above it, Undo the button on the banner that brings the skipped part back
+Skips the part of a video where its English or Russian captions read out a sponsor message or ask you to use a promo code or link, and shows Undo. It works without Promo words. It can miss a read or skip the wrong part, and a video without captions plays as usual.	ข้ามช่วงของวิดีโอที่คำบรรยายภาษาอังกฤษหรือรัสเซียอ่านข้อความจากสปอนเซอร์ หรือขอให้คุณใช้โค้ดโปรโมชันหรือลิงก์ และแสดงเลิกทำ ใช้งานได้โดยไม่ต้องมีคำโปรโมต อาจพลาดบางช่วงหรือข้ามผิดช่วงได้ และวิดีโอที่ไม่มีคำบรรยายจะเล่นตามปกติ
+# context: Banner text after a sponsor read was skipped, shown with Undo
+Skipped a sponsor read	ข้ามช่วงสปอนเซอร์แล้ว
 Country and date text size	ขนาดข้อความประเทศและวันที่
 Use 0 for the usual size or %1$d to %2$d for the country and date, beside the name or under the caption.	ใช้ 0 สำหรับขนาดปกติ หรือเลือก %1$d ถึง %2$d สำหรับประเทศและวันที่ข้างชื่อหรือใต้คำบรรยาย
 Post date's size	ขนาดวันที่โพสต์
@@ -4896,6 +4905,8 @@ Right of the video	ด้านขวาของวิดีโอ
 Left of the video	ด้านซ้ายของวิดีโอ
 # context: A choice of Move video buttons: in a row under the caption
 Below the video	ใต้วิดีโอ
+# context: A choice of Move video buttons: off the main feed, opened videos keep theirs
+Hidden	ซ่อน
 # context: Help under Move video buttons
 Where the video buttons sit on the main feed.	ตำแหน่งของปุ่มวิดีโอในฟีดหลัก
 This phone couldn't lock the password away, so it wasn't saved. Try again.	โทรศัพท์นี้ล็อกรหัสผ่านเก็บไว้อย่างปลอดภัยไม่ได้ จึงไม่ได้บันทึก โปรดลองอีกครั้ง
@@ -4928,3 +4939,23 @@ Send them once I reply	ส่งเมื่อฉันตอบกลับ
 A chat stays unread for the other person until you send a message in it. For five minutes after each message you send there, they see when you've read the chat.	แชทจะยังไม่ถูกอ่านสำหรับอีกฝ่ายจนกว่าคุณจะส่งข้อความในแชทนั้น ภายในห้านาทีหลังจากแต่ละข้อความที่คุณส่งที่นั่น อีกฝ่ายจะเห็นว่าคุณอ่านแชทแล้วเมื่อใด
 Watch LIVEs signed out	ดู LIVE โดยไม่ต้องเข้าสู่ระบบ
 While you're signed out, a LIVE you tap plays on tiktok.com's page inside TikTok instead of TikTok's sign-in screen. Signed in, LIVEs open as usual.	ขณะที่คุณยังไม่ได้เข้าสู่ระบบ LIVE ที่คุณแตะจะเล่นบนหน้า tiktok.com ภายใน TikTok แทนหน้าจอเข้าสู่ระบบของ TikTok เมื่อเข้าสู่ระบบแล้ว LIVE จะเปิดตามปกติ
+Translation service	บริการแปล
+TikTok's own translator is the default. With another service picked, the text of each comment you translate goes to that service with your key, and nothing else does.	ค่าเริ่มต้นคือตัวแปลของ TikTok เอง เมื่อเลือกบริการอื่น ข้อความของแต่ละความคิดเห็นที่คุณแปลจะถูกส่งไปยังบริการนั้นพร้อมคีย์ของคุณ และไม่มีอะไรอื่นถูกส่งไป
+TikTok	TikTok
+DeepL	DeepL
+Google Cloud Translation	Google Cloud Translation
+OpenAI-compatible	เข้ากันได้กับ OpenAI
+API key	คีย์ API
+Your key for the service picked above. It isn't shown, logged or put in a backup.	คีย์ของคุณสำหรับบริการที่เลือกไว้ด้านบน ข้อมูลนี้จะไม่แสดง ไม่ถูกบันทึกลงในล็อก และไม่รวมอยู่ในการสำรองข้อมูล
+Base URL	URL หลัก
+Where your OpenAI-compatible service answers, up to /v1. Use https, or plain http only for this phone or your home network.	ที่อยู่ที่บริการที่เข้ากันได้กับ OpenAI ของคุณตอบกลับ จนถึง /v1 ใช้ https หรือใช้ http ธรรมดาได้เฉพาะกับโทรศัพท์เครื่องนี้หรือเครือข่ายในบ้านของคุณ
+Model	โมเดล
+The model name your service expects, like gpt-4o-mini.	ชื่อโมเดลที่บริการของคุณต้องการ เช่น gpt-4o-mini
+Use an https address. Plain http works only for this phone or your home network.	ใช้ที่อยู่ https ใช้ http ธรรมดาได้เฉพาะกับโทรศัพท์เครื่องนี้หรือเครือข่ายในบ้านของคุณ
+Pick a service other than TikTok in %1$s first.	เลือกบริการอื่นที่ไม่ใช่ TikTok ใน %1$s ก่อน
+Pick %1$s in %2$s first.	เลือก %1$s ใน %2$s ก่อน
+No API key set. Using TikTok.	ไม่ได้ตั้งคีย์ API ใช้ TikTok แทน
+Check the base URL and model. Using TikTok.	ตรวจสอบ URL หลักและโมเดล ใช้ TikTok แทน
+Translator error %1$s. Using TikTok.	ตัวแปลผิดพลาด %1$s ใช้ TikTok แทน
+Unreadable translation. Using TikTok.	อ่านคำแปลไม่ได้ ใช้ TikTok แทน
+Translator didn't answer. Using TikTok.	ตัวแปลไม่ตอบ ใช้ TikTok แทน

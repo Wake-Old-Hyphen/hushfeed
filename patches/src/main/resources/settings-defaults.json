@@ -1101,6 +1101,7 @@
     "Share sheet tools": [
       "hide_share_channels",
       "keep_share_repost",
+      "keep_share_copy_link",
       "hide_share_actions",
       "share_action_layout",
       "long_press_action_layout",
@@ -1199,6 +1200,9 @@
     "Skip passkey sign-in": [
       "skip_passkey_sign_in"
     ],
+    "Skip sponsor reads": [
+      "skip_sponsor_reads"
+    ],
     "Skip the splash ad": [
       "skip_splash_ad"
     ],
@@ -1267,6 +1271,10 @@
       "no_video_auto_translate",
       "translate_into",
       "comment_translate_button",
+      "comment_translation_service",
+      "comment_translation_key",
+      "comment_translation_base_url",
+      "comment_translation_model",
       "show_translation_settings"
     ],
     "Translate one comment": [
@@ -2174,11 +2182,35 @@
       "type": "boolean",
       "default": false
     },
+    "comment_translation_base_url": {
+      "field": "COMMENT_TRANSLATION_BASE_URL",
+      "key": "comment_translation_base_url",
+      "type": "string",
+      "default": ""
+    },
+    "comment_translation_key": {
+      "field": "COMMENT_TRANSLATION_KEY",
+      "key": "comment_translation_key",
+      "type": "string",
+      "default": ""
+    },
     "comment_translation_languages": {
       "field": "COMMENT_TRANSLATION_LANGUAGES",
       "key": "comment_translation_languages",
       "type": "string",
       "default": ""
+    },
+    "comment_translation_model": {
+      "field": "COMMENT_TRANSLATION_MODEL",
+      "key": "comment_translation_model",
+      "type": "string",
+      "default": ""
+    },
+    "comment_translation_service": {
+      "field": "COMMENT_TRANSLATION_SERVICE",
+      "key": "comment_translation_service",
+      "type": "string",
+      "default": "tiktok"
     },
     "comments_full_height": {
       "field": "COMMENTS_FULL_HEIGHT",
@@ -4994,6 +5026,12 @@
       "type": "boolean",
       "default": false
     },
+    "keep_share_copy_link": {
+      "field": "KEEP_SHARE_COPY_LINK",
+      "key": "keep_share_copy_link",
+      "type": "boolean",
+      "default": false
+    },
     "keep_share_repost": {
       "field": "KEEP_SHARE_REPOST",
       "key": "keep_share_repost",
@@ -6883,6 +6921,12 @@
     "skip_splash_ad": {
       "field": "SKIP_SPLASH_AD",
       "key": "skip_splash_ad",
+      "type": "boolean",
+      "default": false
+    },
+    "skip_sponsor_reads": {
+      "field": "SKIP_SPONSOR_READS",
+      "key": "skip_sponsor_reads",
       "type": "boolean",
       "default": false
     },

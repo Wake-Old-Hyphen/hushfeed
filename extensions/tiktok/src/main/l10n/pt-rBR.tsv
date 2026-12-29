@@ -978,6 +978,9 @@ Hide the Share via row.	Esconder a linha Compartilhar via.
 # context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Repost button in the hidden Share via row (#622)
 Keep Repost	Manter Republicar
 With Hide sharing apps on, Repost stays in the Share via row and only the apps go.	Com Esconder os apps de compartilhamento ligado, Republicar continua na linha Compartilhar via e só os apps somem.
+# context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Copy link button in the hidden Share via row (#815). Use TikTok's own label for Copy link in this language
+Keep Copy link	Manter Copiar link
+With Hide sharing apps on, Copy link stays in the Share via row and only the apps go.	Com Esconder os apps de compartilhamento ligado, Copiar link continua na linha Compartilhar via e só os apps somem.
 Hide the actions row of the share sheet.	Esconder a linha de ações da folha de compartilhamento.
 Cuts the tracking bits out of links you share.	Remove as partes de rastreamento dos links que você compartilha.
 Remove watermark	Remover a marca d'água
@@ -3312,6 +3315,12 @@ Skips the part of a video where a caption line has a word from Promo words, like
 Promo words	Palavras promocionais
 Separate words or phrases with commas, like casino, promo code. Capital letters don't matter, and "a" & "b" or "a" !& "b" work as they do for Blocked caption words.	Separe palavras ou frases com vírgulas, como casino, promo code. Maiúsculas não fazem diferença, e "a" & "b" ou "a" !& "b" funcionam como em Palavras bloqueadas nas legendas.
 Skipped a promo line	Linha promocional pulada
+# context: Feed filter settings row title, under Promo words: skips the part of a video where its captions read out a sponsor message
+Skip sponsor reads	Pular mensagens de patrocinadores
+# context: Summary of the row above; Promo words is the row just above it, Undo the button on the banner that brings the skipped part back
+Skips the part of a video where its English or Russian captions read out a sponsor message or ask you to use a promo code or link, and shows Undo. It works without Promo words. It can miss a read or skip the wrong part, and a video without captions plays as usual.	Pula a parte de um vídeo em que as legendas em inglês ou russo leem uma mensagem de patrocinador ou pedem para você usar um código promocional ou link, e mostra Desfazer. Funciona sem Palavras promocionais. Pode deixar passar uma mensagem ou pular a parte errada, e um vídeo sem legendas toca normalmente.
+# context: Banner text after a sponsor read was skipped, shown with Undo
+Skipped a sponsor read	Mensagem de patrocinador pulada
 Country and date text size	Tamanho do texto do país e da data
 Use 0 for the usual size or %1$d to %2$d for the country and date, beside the name or under the caption.	Use 0 para o tamanho habitual ou de %1$d a %2$d para o país e a data ao lado do nome ou abaixo da legenda.
 Post date's size	Tamanho da data da publicação
@@ -4893,6 +4902,8 @@ Right of the video	À direita do vídeo
 Left of the video	À esquerda do vídeo
 # context: A choice of Move video buttons: in a row under the caption
 Below the video	Abaixo do vídeo
+# context: A choice of Move video buttons: off the main feed, opened videos keep theirs
+Hidden	Ocultos
 # context: Help under Move video buttons
 Where the video buttons sit on the main feed.	Onde os botões do vídeo ficam no feed principal.
 This phone couldn't lock the password away, so it wasn't saved. Try again.	Este celular não conseguiu guardar a senha com segurança, então ela não foi salva. Tente de novo.
@@ -4925,3 +4936,23 @@ Send them once I reply	Enviar só quando eu responder
 A chat stays unread for the other person until you send a message in it. For five minutes after each message you send there, they see when you've read the chat.	A conversa continua não lida para a outra pessoa até você enviar uma mensagem nela. Por cinco minutos depois de cada mensagem que você envia ali, ela vê quando você leu a conversa.
 Watch LIVEs signed out	Assistir LIVEs sem entrar
 While you're signed out, a LIVE you tap plays on tiktok.com's page inside TikTok instead of TikTok's sign-in screen. Signed in, LIVEs open as usual.	Quando você não está conectado, a LIVE que você toca é reproduzida na página do tiktok.com dentro do TikTok em vez da tela de login do TikTok. Conectado, as LIVEs abrem normalmente.
+Translation service	Serviço de tradução
+TikTok's own translator is the default. With another service picked, the text of each comment you translate goes to that service with your key, and nothing else does.	O tradutor do TikTok é o padrão. Com outro serviço escolhido, o texto de cada comentário que você traduz vai para esse serviço com a sua chave, e nada mais.
+TikTok	TikTok
+DeepL	DeepL
+Google Cloud Translation	Google Cloud Translation
+OpenAI-compatible	Compatível com OpenAI
+API key	Chave de API
+Your key for the service picked above. It isn't shown, logged or put in a backup.	Sua chave para o serviço escolhido acima. Ela não é mostrada, registrada nem colocada em um backup.
+Base URL	URL base
+Where your OpenAI-compatible service answers, up to /v1. Use https, or plain http only for this phone or your home network.	Onde o seu serviço compatível com OpenAI responde, até /v1. Use https, ou http simples só para este celular ou a sua rede de casa.
+Model	Modelo
+The model name your service expects, like gpt-4o-mini.	O nome do modelo que o seu serviço espera, como gpt-4o-mini.
+Use an https address. Plain http works only for this phone or your home network.	Use um endereço https. O http simples só funciona para este celular ou a sua rede de casa.
+Pick a service other than TikTok in %1$s first.	Primeiro escolha em %1$s um serviço que não seja o TikTok.
+Pick %1$s in %2$s first.	Primeiro escolha %1$s em %2$s.
+No API key set. Using TikTok.	Sem chave de API. Usando o TikTok.
+Check the base URL and model. Using TikTok.	Confira a URL base e o modelo. Usando o TikTok.
+Translator error %1$s. Using TikTok.	Erro do tradutor %1$s. Usando o TikTok.
+Unreadable translation. Using TikTok.	Tradução ilegível. Usando o TikTok.
+Translator didn't answer. Using TikTok.	O tradutor não respondeu. Usando o TikTok.

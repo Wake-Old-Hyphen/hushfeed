@@ -7,17 +7,22 @@ package app.morphe.extension.tiktok.interaction;
 import static org.junit.Assert.*;
 
 import android.app.Activity;
+import android.app.Dialog;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
 import android.view.ContextThemeWrapper;
 import android.view.View;
 import android.widget.FrameLayout;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.ss.android.ugc.aweme.common.widget.VerticalViewPager;
 import com.ss.android.ugc.aweme.feed.landscape.LandscapeFeedActivity;
 import com.ss.android.ugc.aweme.feed.model.Aweme;
 import com.ss.android.ugc.aweme.feed.model.VideoItemParams;
+import com.ss.android.ugc.aweme.share.base.model.BaseSharePackage;
 
 import org.junit.After;
 import org.junit.Rule;
@@ -178,9 +183,15 @@ public class LandscapeControlsTest {
     /** TikTok's share panel layout enum (48.4.2 {@code 1H8q}); only its constant names survive. */
     private enum ShowStyle { HORIZONTAL, HORIZONTAL_WITH_FILLMODE, VERTICAL }
 
-    /** TikTok's share action panel view ({@code 1HAt}): the three-dot side panel says VERTICAL. */
+    /** The panel's config (48.4.2 {@code 0Qbe}): it holds the package the panel was built from. */
+    private static final class Config {
+        final BaseSharePackage LJIJJ = new BaseSharePackage();
+    }
+
+    /** TikTok's share action panel view ({@code 1HAt}), with its config in {@code LLJLLIL}. */
     private static final class SharePanel extends FrameLayout {
         final ShowStyle style;
+        final Config LLJLLIL = new Config();
         SharePanel(android.content.Context context, ShowStyle style) {
             super(context);
             this.style = style;
@@ -188,31 +199,116 @@ public class LandscapeControlsTest {
         public ShowStyle getShowStyle() { return style; }
     }
 
-    /** #732: the hold sheet's horizontal row already has TikTok's Clear display; a bar there hid it. */
-    @Test public void theHoldSheetRowIsNeverCoveredByTheClearDisplayBar() {
+    /** The landscape three-dot menu: its row reads HORIZONTAL and the share click says not portrait. */
+    private static SharePanel threeDotMenu(android.content.Context context) {
+        SharePanel panel = new SharePanel(context, ShowStyle.HORIZONTAL);
+        panel.LLJLLIL.LJIJJ.extras.putBoolean("is_portrait", false);
+        return panel;
+    }
+
+    /**
+     * #732: a hold sheet already has TikTok's Clear display in its rows, and the S22's list style
+     * hold sheet reads VERTICAL, so the show style can't pick the menu. Hold sheets, list or share
+     * style, never get the row; the three-dot menu gets it whatever its style.
+     */
+    @Test public void onlyTheThreeDotMenuGetsTheClearDisplayRow() {
         Activity viewer = Robolectric.buildActivity(LandscapeFeedActivity.class).setup().visible().get();
         Utils.setActivity(viewer);
         Settings.FULL_SCREEN_BLACK_MENU.save(true);
-        for (ShowStyle style : new ShowStyle[] {ShowStyle.HORIZONTAL, ShowStyle.HORIZONTAL_WITH_FILLMODE}) {
-            FrameLayout sheet = new SharePanel(viewer, style);
-            View actions = new View(viewer);
-            sheet.addView(actions);
-            LandscapeControls.menu(sheet);
-            assertEquals(1, sheet.getChildCount());
-            assertEquals(0, ((FrameLayout.LayoutParams) actions.getLayoutParams()).topMargin);
-            assertEquals(Color.BLACK, ((ColorDrawable) sheet.getBackground()).getColor());
+        for (ShowStyle style : ShowStyle.values()) {
+            for (Boolean portrait : new Boolean[] {null, true}) {
+                SharePanel sheet = new SharePanel(viewer, style);
+                if (portrait != null) sheet.LLJLLIL.LJIJJ.extras.putBoolean("is_portrait", portrait);
+                View actions = new View(viewer);
+                sheet.addView(actions);
+                LandscapeControls.menu(sheet);
+                assertEquals(style + " hold sheet, is_portrait " + portrait, 1, sheet.getChildCount());
+                assertEquals(0, ((FrameLayout.LayoutParams) actions.getLayoutParams()).topMargin);
+                assertEquals(Color.BLACK, ((ColorDrawable) sheet.getBackground()).getColor());
+            }
+            SharePanel menu = new SharePanel(viewer, style);
+            menu.LLJLLIL.LJIJJ.extras.putBoolean("is_portrait", false);
+            menu.addView(new View(viewer));
+            LandscapeControls.menu(menu);
+            assertEquals(style + " three-dot menu", 2, menu.getChildCount());
+            assertEquals("Clear display", ((TextView) menu.getChildAt(1)).getText().toString());
         }
-        FrameLayout side = new SharePanel(viewer, ShowStyle.VERTICAL);
-        side.addView(new View(viewer));
-        LandscapeControls.menu(side);
-        assertEquals(2, side.getChildCount());
+    }
+
+    /** TikTok's see-through gray (48.4.2 attribute ss) as the landscape share dialog's shape (avx). */
+    private static final int GRAY = 0xB3161823;
+
+    private static GradientDrawable gray() {
+        GradientDrawable shape = new GradientDrawable();
+        shape.setCornerRadii(new float[] {24, 24, 0, 0, 0, 0, 24, 24});
+        shape.setColor(GRAY);
+        return shape;
+    }
+
+    /**
+     * #732 point 1: the three-dot menu is TikTok's share dialog, with no skeleton tag, so Black
+     * landscape menu only reached the action row and the gray panel stayed see-through. Built like
+     * 48.4.2 layout dlm: a root, the panel and the list in it each filled with the same gray shape,
+     * the frames around the row. On, both gray layers go black with their corners, the white title
+     * stays white and the row keeps its Clear display row. The dialog's window, which spans the
+     * video, and the gray shape other sheets share are left alone. Off, or for a portrait package
+     * (a hold sheet), the gray stays.
+     */
+    @Test public void blackMenuReachesTheWholeThreeDotPanel() {
+        Activity viewer = Robolectric.buildActivity(LandscapeFeedActivity.class).setup().visible().get();
+        Utils.setActivity(viewer);
+        for (boolean on : new boolean[] {true, false}) {
+            for (Boolean portrait : new Boolean[] {false, null, true}) {
+                Settings.FULL_SCREEN_BLACK_MENU.save(on);
+                GradientDrawable shared = gray();
+                Dialog dialog = new Dialog(viewer);
+                android.content.Context context = dialog.getContext();
+                FrameLayout root = new FrameLayout(context);
+                FrameLayout panel = new FrameLayout(context);
+                panel.setBackground(shared.getConstantState().newDrawable());
+                TextView title = new TextView(context);
+                title.setTextColor(Color.WHITE);
+                LinearLayout list = new LinearLayout(context);
+                list.setBackground(shared.getConstantState().newDrawable());
+                FrameLayout rows = new FrameLayout(context);
+                SharePanel bar = new SharePanel(context, ShowStyle.HORIZONTAL);
+                if (portrait != null) bar.LLJLLIL.LJIJJ.extras.putBoolean("is_portrait", portrait);
+                bar.addView(new View(context));
+                rows.addView(bar);
+                list.addView(rows);
+                panel.addView(title);
+                panel.addView(list);
+                root.addView(panel);
+                dialog.setContentView(root);
+                dialog.show();
+                View decor = dialog.getWindow().getDecorView();
+                Drawable window = decor.getBackground();
+                LandscapeControls.menu(bar);
+                String what = (on ? "on" : "off") + ", is_portrait " + portrait;
+                boolean threeDot = Boolean.FALSE.equals(portrait);
+                int fill = on && threeDot ? Color.BLACK : GRAY;
+                for (View layer : new View[] {panel, list}) {
+                    GradientDrawable shape = (GradientDrawable) layer.getBackground();
+                    assertEquals(what, fill, shape.getColor().getDefaultColor());
+                    assertEquals(what, 24f, shape.getCornerRadii()[0], 0f);
+                }
+                assertEquals(what, GRAY, shared.getColor().getDefaultColor());
+                assertNull(what, root.getBackground());
+                assertNull(what, rows.getBackground());
+                assertNull(what, decor.findViewById(android.R.id.content).getBackground());
+                assertSame(what, window, decor.getBackground());
+                assertEquals(what, Color.WHITE, title.getCurrentTextColor());
+                assertEquals(what, threeDot ? 2 : 1, bar.getChildCount());
+                dialog.dismiss();
+            }
+        }
     }
 
     /** #732: the row stays after leaving Clear display, so the same menu turns it back on. */
     @Test public void landscapeMenuTurnsClearDisplayOffAndBackOnWithoutDuplicatingTheRow() {
         Activity viewer = Robolectric.buildActivity(LandscapeFeedActivity.class).setup().visible().get();
         Utils.setActivity(viewer);
-        FrameLayout panel = new SharePanel(new ContextThemeWrapper(viewer, android.R.style.Theme_Material), ShowStyle.VERTICAL);
+        FrameLayout panel = threeDotMenu(new ContextThemeWrapper(viewer, android.R.style.Theme_Material));
         FrameLayout window = new FrameLayout(viewer);
         FrameLayout sheet = new FrameLayout(viewer);
         sheet.setTag("SKELETON_SHARE_FRAGMENT_ROOT_VIEW");
@@ -307,7 +403,7 @@ public class LandscapeControlsTest {
         View second = new View(viewer);
         pager.addView(first);
         pager.addView(second);
-        FrameLayout panel = new SharePanel(viewer, ShowStyle.VERTICAL);
+        FrameLayout panel = threeDotMenu(viewer);
         panel.setBackgroundColor(Color.BLACK);
         panel.addView(new View(viewer));
         window.addView(panel);

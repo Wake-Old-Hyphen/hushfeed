@@ -1041,6 +1041,9 @@ Hide the Share via row.	Скрывать строку «Поделиться ч�
 # context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Repost button in the hidden Share via row (#622)
 Keep Repost	Оставлять «Репост»
 With Hide sharing apps on, Repost stays in the Share via row and only the apps go.	Когда включено «Скрывать приложения для «Поделиться»», «Репост» остаётся в строке «Поделиться через», а уходят только приложения.
+# context: Share sheet page: a switch under Hide sharing apps that keeps TikTok's Copy link button in the hidden Share via row (#815). Use TikTok's own label for Copy link in this language
+Keep Copy link	Оставлять «Копировать ссылку»
+With Hide sharing apps on, Copy link stays in the Share via row and only the apps go.	Когда включено «Скрывать приложения для «Поделиться»», «Копировать ссылку» остаётся в строке «Поделиться через», а уходят только приложения.
 Hide the actions row of the share sheet.	Скрывать строку действий в меню «Поделиться».
 Cuts the tracking bits out of links you share.	Убирает из отправляемых ссылок части, которые нужны для слежки.
 Remove watermark	Убирать водяной знак
@@ -3513,6 +3516,12 @@ Skips the part of a video where a caption line has a word from Promo words, like
 Promo words	Рекламные слова
 Separate words or phrases with commas, like casino, promo code. Capital letters don't matter, and "a" & "b" or "a" !& "b" work as they do for Blocked caption words.	Разделяйте слова или фразы запятыми, например casino, promo code. Регистр не важен, а "a" & "b" или "a" !& "b" работают так же, как в Заблокированные слова в подписях.
 Skipped a promo line	Рекламная строка пропущена
+# context: Feed filter settings row title, under Promo words: skips the part of a video where its captions read out a sponsor message
+Skip sponsor reads	Пропускать вставки спонсоров
+# context: Summary of the row above; Promo words is the row just above it, Undo the button on the banner that brings the skipped part back
+Skips the part of a video where its English or Russian captions read out a sponsor message or ask you to use a promo code or link, and shows Undo. It works without Promo words. It can miss a read or skip the wrong part, and a video without captions plays as usual.	Пропускает часть видео, где его английские или русские субтитры зачитывают сообщение спонсора или просят использовать промокод или ссылку, и показывает Отменить. Работает и без списка Рекламные слова. Может не заметить вставку или пропустить не ту часть, а видео без субтитров воспроизводится как обычно.
+# context: Banner text after a sponsor read was skipped, shown with Undo
+Skipped a sponsor read	Вставка спонсора пропущена
 Country and date text size	Размер текста страны и даты
 Use 0 for the usual size or %1$d to %2$d for the country and date, beside the name or under the caption.	Укажите 0 для обычного размера или от %1$d до %2$d для страны и даты рядом с именем или под описанием.
 Post date's size	Размер даты публикации
@@ -5106,6 +5115,8 @@ Right of the video	Справа на видео
 Left of the video	Слева на видео
 # context: A choice of Move video buttons: in a row under the caption
 Below the video	Под видео
+# context: A choice of Move video buttons: off the main feed, opened videos keep theirs
+Hidden	Скрыты
 # context: Help under Move video buttons
 Where the video buttons sit on the main feed.	Где находятся кнопки видео в основной ленте.
 This phone couldn't lock the password away, so it wasn't saved. Try again.	Телефон не смог надёжно спрятать пароль, поэтому он не сохранён. Попробуйте снова.
@@ -5186,3 +5197,23 @@ Send them once I reply	Отправлять после моего ответа
 A chat stays unread for the other person until you send a message in it. For five minutes after each message you send there, they see when you've read the chat.	Чат остаётся непрочитанным для собеседника, пока вы не отправите в нём сообщение. В течение пяти минут после каждого вашего сообщения там он видит, когда вы прочитали чат.
 Watch LIVEs signed out	Смотреть LIVE без входа
 While you're signed out, a LIVE you tap plays on tiktok.com's page inside TikTok instead of TikTok's sign-in screen. Signed in, LIVEs open as usual.	Пока вы не вошли в аккаунт, LIVE, на который вы нажали, воспроизводится на странице tiktok.com внутри TikTok вместо экрана входа TikTok. После входа LIVE открываются как обычно.
+Translation service	Сервис перевода
+TikTok's own translator is the default. With another service picked, the text of each comment you translate goes to that service with your key, and nothing else does.	По умолчанию работает переводчик TikTok. Если выбран другой сервис, текст каждого переводимого комментария уходит в этот сервис с вашим ключом, и больше ничего.
+TikTok	TikTok
+DeepL	DeepL
+Google Cloud Translation	Google Cloud Translation
+OpenAI-compatible	Совместимый с OpenAI
+API key	Ключ API
+Your key for the service picked above. It isn't shown, logged or put in a backup.	Ваш ключ для выбранного выше сервиса. Он не показывается, не пишется в журнал и не попадает в резервную копию.
+Base URL	Базовый URL
+Where your OpenAI-compatible service answers, up to /v1. Use https, or plain http only for this phone or your home network.	Где отвечает ваш сервис, совместимый с OpenAI, вплоть до /v1. Используйте https, а простой http только для этого телефона или домашней сети.
+Model	Модель
+The model name your service expects, like gpt-4o-mini.	Название модели, которое ожидает ваш сервис, например gpt-4o-mini.
+Use an https address. Plain http works only for this phone or your home network.	Используйте адрес https. Простой http работает только для этого телефона или домашней сети.
+Pick a service other than TikTok in %1$s first.	Сначала выберите в %1$s сервис, отличный от TikTok.
+Pick %1$s in %2$s first.	Сначала выберите %1$s в %2$s.
+No API key set. Using TikTok.	Нет ключа API. Перевод от TikTok.
+Check the base URL and model. Using TikTok.	Проверьте базовый URL и модель. Перевод от TikTok.
+Translator error %1$s. Using TikTok.	Ошибка переводчика %1$s. Перевод от TikTok.
+Unreadable translation. Using TikTok.	Перевод не читается. Перевод от TikTok.
+Translator didn't answer. Using TikTok.	Переводчик не ответил. Перевод от TikTok.
