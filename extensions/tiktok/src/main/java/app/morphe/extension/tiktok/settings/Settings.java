@@ -1238,6 +1238,11 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting STOP_LIVE_AUTO_ENTER = new BooleanSetting("stop_live_auto_enter", FALSE);
     /**
+     * Signed out, a tapped LIVE opens its web page in the browser instead of TikTok's sign-in
+     * screen (#823); the Disable login requirement patch. Read on every tap, so no restart.
+     */
+    public static final BooleanSetting LIVE_SIGNED_OUT = new BooleanSetting("live_signed_out", FALSE);
+    /**
      * Hides the Service+ row under a LIVE preview in the feed; the LIVE controls patch. Read each
      * time the row would show, so no restart.
      */
@@ -1653,7 +1658,9 @@ public class Settings extends BaseSettings {
      * Shows TikTok's own Auto scroll row in the press-and-hold menu, for accounts outside its
      * rollout, without Auto-advance (#674, #638). Auto-advance shows the row too, but it also turns
      * auto scroll on by itself every time TikTok starts; with this alone nothing scrolls until you
-     * pick Auto scroll in the menu, and TikTok runs it from there. The hide switch above wins.
+     * pick Auto scroll in the menu, and TikTok runs it from there. Picking it there also sets
+     * Auto-advance to match, so the choice lasts after TikTok closes (#732, see
+     * AutoAdvance.menuAutoScroll). The hide switch above wins.
      */
     public static final BooleanSetting AUTO_SCROLL_IN_MENU = new BooleanSetting(
             "auto_scroll_in_menu", FALSE, true, Setting.parentNot(AUTO_ADVANCE_HIDE_PANEL_ACTION));
