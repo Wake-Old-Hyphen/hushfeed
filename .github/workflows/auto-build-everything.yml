@@ -262,12 +262,13 @@ jobs:
               exit 1
             fi
 
-            curl --fail --show-error --location -o bundles/kveld9.mpp "$KVELD9_URL"
+            # Force HTTP/1.1 to prevent stream cancellation on large files
+            curl --http1.1 --fail --show-error --location -o bundles/kveld9.mpp "$KVELD9_URL"
             test -s bundles/kveld9.mpp
             echo "kveld9 v$KVELD9_VER downloaded successfully"
           else
             echo "All kveld9 mirrors failed. Falling back to pinned copy in this repo..."
-            curl --fail --show-error --location \
+            curl --http1.1 --fail --show-error --location \
               -o bundles/kveld9.mpp \
               "https://github.com/${{ github.repository }}/raw/main/patches-2.15.0.mpp"
             test -s bundles/kveld9.mpp
@@ -422,22 +423,27 @@ jobs:
             fi
           done
 
-          if [ -z "$KVELD9_META" ]; then
-            echo "::error::Could not fetch kveld9 metadata from any source."
-            exit 1
+          if [ -n "$KVELD9_META" ]; then
+            KVELD9_URL=$(echo "$KVELD9_META" | jq -er '.download_url // empty')
+            KVELD9_VER=$(echo "$KVELD9_META" | jq -er '.version // "unknown"')
+
+            if [ -z "$KVELD9_URL" ]; then
+              echo "::error::Could not extract download_url from kveld9 patches-bundle.json"
+              exit 1
+            fi
+
+            # Force HTTP/1.1 to prevent stream cancellation on large files
+            curl --http1.1 --fail --show-error --location -o bundles/kveld9.mpp "$KVELD9_URL"
+            test -s bundles/kveld9.mpp
+            echo "kveld9 v$KVELD9_VER downloaded successfully"
+          else
+            echo "All kveld9 mirrors failed. Falling back to pinned copy in this repo..."
+            curl --http1.1 --fail --show-error --location \
+              -o bundles/kveld9.mpp \
+              "https://github.com/${{ github.repository }}/raw/main/patches-2.15.0.mpp"
+            test -s bundles/kveld9.mpp
+            echo "kveld9 v2.15.0 downloaded from fallback (pinned in repo)"
           fi
-
-          KVELD9_URL=$(echo "$KVELD9_META" | jq -er '.download_url // empty')
-          KVELD9_VER=$(echo "$KVELD9_META" | jq -er '.version // "unknown"')
-
-          if [ -z "$KVELD9_URL" ]; then
-            echo "::error::Could not extract download_url from kveld9 patches-bundle.json"
-            exit 1
-          fi
-
-          curl --fail --show-error --location -o bundles/kveld9.mpp "$KVELD9_URL"
-          test -s bundles/kveld9.mpp
-          echo "kveld9 v$KVELD9_VER downloaded successfully"
 
       - name: Regenerate options for notes
         run: |
