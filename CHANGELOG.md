@@ -17,10 +17,13 @@ Every Hushfeed release, newest first.
 * `Playback quality` works in TikTok Lite now. Pick Highest, a size like 720p or a lighter one for mobile data, set a bitrate limit, or let the phone's video decoder run from the first video, all in Hushfeed settings > Playback (#860).
 * `Sort loaded videos on profile grids` works in TikTok Lite now. Pick Newest first, Most viewed first or another order in Hushfeed settings > Feed screen and the videos a profile has loaded line up that way, more of them as you scroll. Your drafts and story tiles stay where Lite put them (#860).
 * `Resume videos after scrolling` works in TikTok Lite now. Scroll back to a video you left halfway and it picks up where you were, in this session. A video you watched to the end starts over. It's on by default, and the switch is in Hushfeed settings > Playback (#860).
+* Find song's YouTube Music button opens Morphe's YouTube Music when Google's app isn't installed. With both installed, Google's still opens (#865).
 * `My profile photo on this phone` takes an animated GIF or WebP now, and it moves on your phone (Android 9 and up, with animations turned on). Like a still one it's never uploaded, so everyone else still sees your real photo (Discussion #816).
 
 ### Bug Fixes
 
+* `Hide picture comments` reaches the replies that "View replies" opens now. Those came in on their own page that the comment filters never looked at, so picture and sticker replies still showed under a comment. Your own stay. `Filter comments by keyword`, `Hide voice comments` and `Hide spam comments` cover those replies now too (#858).
+* `Hide already seen videos` now counts a clip that's exactly one second long. TikTok loops it just before the one-second mark, so it never got marked as seen, and it came back every time. Clips of a second or less now count once half of them has played. The idea comes from icysymmetra's TikTok patches.
 * A strong `Share sheet blur` no longer leaves a faint row of blocks under bright text, like the For You header on a dark video. The blur over the screen copy is wider now, so small bright details fade out smoothly (#784).
 * A settings page opened from the chips at the top of another page now greys out the rows that wait on a switch, with the "Turn on ... first." line, the same as when it's opened from the settings home.
 * Feature Gate Lab follows `Settings theme` now. With Dark picked and TikTok in light mode it drew light, and the settings you went back to stayed light with an unreadable status bar until you reopened them.
@@ -40,7 +43,7 @@ Every Hushfeed release, newest first.
 * That fingerprint also skips the commission and paid partnership labels while `Hide creator commission posts` or `Hide paid partnerships` is off. Paid partnerships is off by default, so most feeds stop reading that label on every list.
 * The progress bar's `Full width` no longer keeps old video rows in memory after TikTok recycles them.
 * Video buttons added to the bottom bar now share one look at the video on screen, where each button used to search the window twice, four times a second (#859).
-* A feed capture's frame report now has a 120 Hz line (frames over 8.3 ms), the screen's refresh rate, and how long each Hushfeed feature's layout work took. Layout listeners are named after their feature, where all of them used to show up under one shared name (#859).
+* A feed capture's frame report now has a 120 Hz line (frames over 8.3 ms), the screen's refresh rate, and how long each Hushfeed feature's layout work took. Layout listeners are named after their feature, where all of them used to show up under one shared name. The work the video overlay settings redo before every frame (button size and colors, fades, lifted captions) gets its own `.preDraw` entry in that list too (#859).
 
 ### Build
 
@@ -48,6 +51,7 @@ Every Hushfeed release, newest first.
 * The repo's own release script is gone. Releases run from the maintainer's release command, which cut 0.91.0, and the docs that named the old script now describe the steps instead.
 * **Docs:** The README's patch table is down to what each patch does, whether it starts on or off, and where its switch is (Morphe Manager still shows the full description). Help is a third shorter, with the same headings and steps.
 * **Docs:** The README's settings pictures show the redesigned settings pages, taken again on the S22.
+* **Tooling:** The Bouncy Castle note in `settings.gradle.kts` now names CVE-2026-5598 and CVE-2026-12860 too. The 1.87 force already covered both.
 
 ## 0.91.0 (2026-12-30)
 
