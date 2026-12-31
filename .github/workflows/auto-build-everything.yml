@@ -238,7 +238,7 @@ jobs:
           set -euo pipefail
           mkdir -p bundles build
 
-          # Fetch metadata from kveld9 with fallback sources
+          # Fetch metadata from kveld9 with fallback sources (corrected repo name)
           KVELD9_META=""
           for url in \
             "https://codeberg.org/kveld9/kveld-morphe-patches/raw/branch/main/patches-bundle.json" \
