@@ -6,6 +6,11 @@ Every Hushfeed release, newest first.
 
 ### Features
 
+* `Export your account lists` in Hushfeed settings > Privacy saves a copy of your reposts, likes, Favorites, comments, following and blocked accounts before you clear anything. Pick the lists you want and each one lands in Download/Hushfeed as its own CSV file, with links, usernames, dates and captions where TikTok gives them. It reads at a person's pace, shows a running count with Stop, and never removes a thing (#863).
+* `Import creators to hide` in Hushfeed settings > Feed filter fills `Creators hidden on this phone` from a file. Pick a following or blocked list Hushfeed saved, a text file with one @username or profile link per line, or the JSON file from TikTok's Download your data, whose block list is read. Names already hidden are skipped, the notice says how many were added, and Undo puts the list back. It all stays on your phone, so nobody is blocked or followed on TikTok (#863).
+* `Separate settings for @name` gives a TikTok account its own Hushfeed settings. Turn it on in Hushfeed settings > Backup and restore and the account starts from what's set now, while your other accounts keep the shared settings. After you switch accounts in TikTok, the green restart button says whose settings the restart loads. Safe mode and Pause stay the same for every account (#864).
+* `Hide stories tray` works in TikTok Lite's Inbox now. Turn it on in Hushfeed settings > Inbox and the row of story circles folds away (#860).
+* `Playback quality` works in TikTok Lite now. Pick Highest, a size like 720p or a lighter one for mobile data, set a bitrate limit, or let the phone's video decoder run from the first video, all in Hushfeed settings > Playback (#860).
 * `My profile photo on this phone` takes an animated GIF or WebP now, and it moves on your phone (Android 9 and up, with animations turned on). Like a still one it's never uploaded, so everyone else still sees your real photo (Discussion #816).
 
 ### Bug Fixes
@@ -14,8 +19,12 @@ Every Hushfeed release, newest first.
 * A settings page opened from the chips at the top of another page now greys out the rows that wait on a switch, with the "Turn on ... first." line, the same as when it's opened from the settings home.
 * Feature Gate Lab follows `Settings theme` now. With Dark picked and TikTok in light mode it drew light, and the settings you went back to stayed light with an unreadable status bar until you reopened them.
 * With `Button size` on Normal, the like and save buttons' own bounce plays untouched again. Every layout used to write the normal size and a bottom pivot back onto those icons, which could cut the bounce short and make the right column jump (#784).
+* With `Collapse the bottom bar` on, the right column comes down with the bar as it slides away. It used to reach its spot above the arrow in the slide's first few frames and wait there, which looked like the buttons jumping, and on the way back it stayed put until the bar was nearly up (#784).
 * `Animated text` on comments and counts, `Promo words`, `Share sheet height` and the two `Visible actions` rows grey out with a "Turn on ... first." or "Turn off ... first." line while the switch they depend on leaves them doing nothing.
 * The ads filter's quick "same list again" check now notices when TikTok marks an item it already sent as a pseudo ad, a third-party ad slot or a Lemon8 card, so that item gets removed on the second read instead of slipping through.
+* With TikTok's `Always translate posts` on, `Keep captions available` also covers the check TikTok makes to decide whether a video has captions at all. On 0.91.0 that check still treated a video with no translation into your language as captionless, so its own captions could vanish anyway (#786).
+* In TikTok Lite the feed filter works again. Since 0.89.0 a check meant only for TikTok's landscape player broke on every Lite feed read, so the view and like ranges, `Remove feed ads`, `Hide LIVE videos` and the rest of the Lite feed rules quietly let everything through (#862).
+* In Chinese, `Block location`, `Block motion sensors` and `Block from a comment's menu` now say what they do. They had been machine-translated as a city block, a chunk and blocking the menu itself.
 
 ### Performance Improvements
 
@@ -29,8 +38,10 @@ Every Hushfeed release, newest first.
 
 ### Build
 
+* **Tooling:** The patched-reference check now also reads instanceof, casts, `new` and class literals, and on TikTok Lite one of those needs its presence check in its own method. It used to pass any class that named the missing class somewhere, which let the #862 feed filter break through three releases. Run on a pre-fix Lite build it names `openedAid`; on current builds of both apps it finds nothing. Android's own XML pull parser now counts as part of the system, so reading TikTok's account file no longer trips it.
 * The repo's own release script is gone. Releases run from the maintainer's release command, which cut 0.91.0, and the docs that named the old script now describe the steps instead.
 * **Docs:** The README's patch table is down to what each patch does, whether it starts on or off, and where its switch is (Morphe Manager still shows the full description). Help is a third shorter, with the same headings and steps.
+* **Docs:** The README's settings pictures show the redesigned settings pages, taken again on the S22.
 
 ## 0.91.0 (2026-12-30)
 
