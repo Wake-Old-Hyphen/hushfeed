@@ -4778,7 +4778,7 @@ Remove my photo on this phone	Mein Bild auf diesem Handy entfernen
 Your real profile photo shows again on this phone.	Dein echtes Profilbild erscheint wieder auf diesem Handy.
 Your real photo is back	Dein echtes Bild ist zurück
 Keep a notification log	Benachrichtigungsprotokoll führen
-Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.	Speichert Zeit, Titel und Text jeder Benachrichtigung, die TikTok zeigt, nur auf diesem Handy. Ein zurückgenommenes Like oder eine zurückgezogene Folgeanfrage bleibt im Protokoll, auch nachdem TikTok die Benachrichtigung entfernt. Uploads, LIVEs und andere laufende Benachrichtigungen werden nicht gespeichert.
+Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.	Speichert nur auf diesem Handy, was TikTok dir meldet, mit Uhrzeit: Benachrichtigungen, die Hinweise, die bei geöffnetem TikTok hereinrutschen, und was deine Aktivitätenliste zeigt. Ein zurückgenommenes Like oder eine zurückgezogene Folgeanfrage bleibt im Protokoll, außer es wurde zurückgenommen, bevor dieses Handy davon erfuhr.
 Show the notification log	Benachrichtigungsprotokoll anzeigen
 Lists the notifications kept, newest first.	Zeigt die gespeicherten Benachrichtigungen, die neuesten zuerst.
 The notification log is empty	Das Benachrichtigungsprotokoll ist leer
@@ -5034,3 +5034,29 @@ Restart to use this account's settings	Neu starten, um die Einstellungen dieses 
 Restart to use the shared settings	Neu starten, um die gemeinsamen Einstellungen zu nutzen
 # context: Note under Sort loaded videos on profile grids in TikTok Lite, whose grid has no automatic loading or grid button
 Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.	Sortiert die geladenen Videos eines Profilrasters, angeheftete Videos bleiben vorn. Videos, die beim Scrollen nachladen, werden mit den übrigen einsortiert.
+audio delay, audio drift, out of sync, lip sync	Tonverzögerung, Tonversatz, nicht synchron, Lippensynchronität
+Start every launch muted	Bei jedem Start stumm beginnen
+Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.	Bei jedem Start von TikTok beginnt der Feed stumm, auch wenn du den Ton zuletzt eingeschaltet hast.
+Taken back at %1$s	Zurückgenommen am %1$s
+Heart for the likes count	Herz für die Likes-Zahl
+On a profile, a heart goes with the likes count instead of the word Likes.	In einem Profil steht bei der Likes-Zahl ein Herz statt des Wortes Likes.
+Keep a video zoomed	Video vergrößert lassen
+Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.	Ziehe ein Video mit zwei Fingern größer und es bleibt beim Loslassen so, bis du es wieder kleiner ziehst oder zum nächsten gehst. Starte TikTok neu, damit es wirkt.
+Hide age-restricted LIVEs	LIVEs mit Altersbeschränkung ausblenden
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.	Überspringt LIVEs, die TikTok als nur für Erwachsene kennzeichnet. Ein LIVE ohne diese Kennzeichnung bleibt im Feed.
+Hide the PineDrama button	PineDrama-Schaltfläche ausblenden
+In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.	In der Folgenliste eines Mini-Dramas kommt TikToks eigenes Zu Favoriten hinzufügen zurück, anstelle der Schaltfläche, die die PineDrama-App öffnet.
+Hold Like to repost	Like halten zum Reposten
+Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.	Halte Like gedrückt, um TikToks eigenes Repost-Feld zu öffnen, das TikTok nur manchen Konten gibt. Konten mit einer Repost-Schaltfläche in der rechten Spalte nutzen weiter diese.
+Move them on opened videos too	Auch bei geöffneten Videos verschieben
+A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.	Ein Video, das du aus einem Profil, deinen Favoriten oder einer Nachricht öffnest, hat seine Schaltflächen am selben Platz wie im Feed.
+Hide the publish date	Veröffentlichungsdatum ausblenden
+No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.	Nirgends ein Datum neben dem Namen des Erstellers, auch nicht bei Videos, die du aus einem Profil oder der Suche öffnest. Hat Vorrang vor „Veröffentlichungsdatum immer anzeigen“.
+Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.	Foto oder Live Photo, Effekte und Vorlagen wie CapCut sowie Übersetzung anzeigen, auch wenn sie im Feed ausgeblendet sind.
+Live Photo	Live Photo
+See translation	Übersetzung anzeigen
+Caption labels above comments	Beschreibungslabels über den Kommentaren
+Compact Share sheet	Kompaktes Teilen-Menü
+Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.	Blendet die Leiste über den Zeilen mit Titel, Suche und Schließen-Schaltfläche aus. Zum Schließen Zurück nutzen oder nach unten wischen.
+Show the suggested search on paused videos	Vorgeschlagene Suche auf pausierten Videos anzeigen
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.	Zeigt die Wörter, nach denen TikTok zu suchen vorschlägt, unter dem Abspielsymbol, solange ein Video pausiert ist. Zum Suchen antippen. Sie erscheinen auch, wenn die Suchleiste unter Videos ausgeblendet ist.

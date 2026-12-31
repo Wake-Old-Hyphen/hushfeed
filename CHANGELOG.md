@@ -19,9 +19,28 @@ Every Hushfeed release, newest first.
 * `Resume videos after scrolling` works in TikTok Lite now. Scroll back to a video you left halfway and it picks up where you were, in this session. A video you watched to the end starts over. It's on by default, and the switch is in Hushfeed settings > Playback (#860).
 * Find song's YouTube Music button opens Morphe's YouTube Music when Google's app isn't installed. With both installed, Google's still opens (#865).
 * `My profile photo on this phone` takes an animated GIF or WebP now, and it moves on your phone (Android 9 and up, with animations turned on). Like a still one it's never uploaded, so everyone else still sees your real photo (Discussion #816).
+* Searching Hushfeed settings for "audio delay", "out of sync" or "lip sync" now finds `Allow hardware decoding at startup`.
+* New `Switch off TikTok's report services` patch, which isn't picked for you. It turns off TikTok's network traffic report service, and in TikTok Lite it adds the six flags that keep Google's Firebase Analytics from collecting, the ones TikTok already ships in its main app. It's set while patching, so Pause can't undo it. Patch again without it to get them back.
+* When `Allow hardware decoding at startup` has nothing to change, the diagnostic report says so now. TikTok only starts videos in software after a restart when its server asks for that, and on many accounts it never does.
+* `Feed tabs to keep` has up and down arrows beside each feed tab now, so you can put Following or Explore ahead of For You along the top of the feed. Save, then restart TikTok when Hushfeed asks (#867).
+* `Start every launch muted` in Hushfeed settings > Playback starts the feed muted each time TikTok opens, even if you turned the sound on last time. Turn the sound on and it stays on until you close TikTok. It's off by default.
+* `Keep a video zoomed` in Hushfeed settings > Playback leaves a feed video at the size you pinched it to when you let go. Pinch it back or move to another video to see the usual size again. It's off to start, and TikTok needs a restart to apply it (#732).
+* `Heart for the likes count` puts a heart with the likes count on a profile instead of the word Likes. It's in Hushfeed settings > App and off to start (#732).
+* `Hide the publish date` leaves the date out by the creator's name everywhere, also on videos opened from a profile, your favorites or search, where TikTok always adds one. It's in Hushfeed settings > Feed screen and off to start (#784).
+* `Show the suggested search on paused videos` in Hushfeed settings > Feed screen puts the words TikTok suggests searching for under the play icon while a video is paused, and a tap searches for them. They show even with the search bar below videos hidden. It's off to start (#784).
+* `Compact Share sheet` in Hushfeed settings > Share sheet hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share. It's off to start (#784).
+* `Caption labels above comments` in Hushfeed settings > Comments adds a line under the caption that `Caption above comments` shows: Photo or Live Photo, effects and templates like CapCut, and See translation. They're there even when you hide them on the feed. It's off to start (#784).
+* `Move them on opened videos too` under `Move video buttons` puts the buttons in the same place on a video you open from a profile, your favorites or a message. It's off to start (#784).
+* `Hide age-restricted LIVEs` in Hushfeed settings > Feed filter skips a LIVE TikTok marks as only for adults. A LIVE TikTok says nothing about stays, and it's off to start (#57).
+* `Hide the PineDrama button` in Hushfeed settings > Feed filter puts TikTok's own Add to Favorites back in a mini drama's episode list, where a button that opens the PineDrama app took its place. It's off to start (#463).
+* `Hold Like to repost` in Hushfeed settings > Feed screen opens TikTok's own repost panel when you press and hold Like. TikTok only gives that to some accounts, and it's off to start (#675).
 
 ### Bug Fixes
 
+* `Comment sheet blur` fills the whole sheet again on square and landscape videos. The blur used to stop where the picture ended, leaving the sheet's lower part over the black bar plain. Now the picture's edge carries on down to the bottom (#866).
+* With Ghost mode's `Hide story views` on, someone's stories open on the next one you haven't watched, like they do without Ghost mode. TikTok never hears about the stories Ghost mode keeps quiet, so it used to start you on the first story every time (#866).
+* With `Keep the For You list after a restart` on, refreshing For You after a restart no longer brings back videos you'd already seen. TikTok keeps the rest of its cached list under the fresh page, and the restored list counted as that cache, so after about ten new videos the ones above where you'd left off came back. Those are taken out now, and the restored videos you hadn't reached yet still follow the new page (#761).
+* `Disable telemetry` also stops TikTok's heap dump upload. TikTok's memory monitor can save a heap dump, a copy of what the app holds in memory, and upload it later, and that upload still ran with the switch on.
 * `Hide picture comments` reaches the replies that "View replies" opens now. Those came in on their own page that the comment filters never looked at, so picture and sticker replies still showed under a comment. Your own stay. `Filter comments by keyword`, `Hide voice comments` and `Hide spam comments` cover those replies now too (#858).
 * `Hide already seen videos` now counts a clip that's exactly one second long. TikTok loops it just before the one-second mark, so it never got marked as seen, and it came back every time. Clips of a second or less now count once half of them has played. The idea comes from icysymmetra's TikTok patches.
 * A strong `Share sheet blur` no longer leaves a faint row of blocks under bright text, like the For You header on a dark video. The blur over the screen copy is wider now, so small bright details fade out smoothly (#784).
@@ -34,6 +53,16 @@ Every Hushfeed release, newest first.
 * With TikTok's `Always translate posts` on, `Keep captions available` also covers the check TikTok makes to decide whether a video has captions at all. On 0.91.0 that check still treated a video with no translation into your language as captionless, so its own captions could vanish anyway (#786).
 * In TikTok Lite the feed filter works again. Since 0.89.0 a check meant only for TikTok's landscape player broke on every Lite feed read, so the view and like ranges, `Remove feed ads`, `Hide LIVE videos` and the rest of the Lite feed rules quietly let everything through (#862).
 * In Chinese, `Block location`, `Block motion sensors` and `Block from a comment's menu` now say what they do. They had been machine-translated as a city block, a chunk and blocking the menu itself.
+* TikTok's own `Add to music app` finds Morphe's YouTube Music when Google's app isn't installed. TikTok only ever asked for Google's, so YouTube Music stayed off its list. With both installed nothing changes (#865).
+* `Keep a notification log` now keeps what TikTok tells you about, where it used to see only the notifications that reached Android's list. The alerts that slide in while TikTok is open, pushes that never show because notifications are off, and the rows of your Activity list are in it too, each once. When TikTok takes a notification back, its entry says when (#814).
+* With `Keep For You on a pull down` on, pulling down at the top of For You does nothing at all now. The feed already stayed where it was, but the spinner still came down and Home still turned into its refresh arrow for a moment (#761).
+* The dark or colored background behind a landscape video's description ends where the text ends. It used to run on to the edge when the longest line was short (#732).
+* The signal icon in the landscape player shows on 5G and with no signal too. TikTok leaves it out on 5G, and at zero bars it was too faint to see (#732).
+* A profile name, count or button text set much bigger than normal isn't cut off at the top and bottom anymore, and a long one shrinks a little to fit its space (#732).
+* `Dark LIVE panels` also darkens a panel when TikTok has no dark look ready for it. That could leave dark text on a dark LIVE ranking, or a white one. When a panel stays light, the diagnostic report now says why (#159).
+* With `See-through status bar` or `See-through bottom bar` on, a tall video shrinks from its full size as you open the comments and comes back to it as you close them. It dropped to a smaller size first and showed two dark bands for a moment after closing (#777).
+* A creator's poll in the comments goes see-through with the rest of the comments. Its answers stayed solid black boxes before (#784).
+* With your own `Double tap` action picked, a double tap on the black around a photo runs it too, not only one on the picture (#784).
 
 ### Performance Improvements
 
@@ -43,7 +72,7 @@ Every Hushfeed release, newest first.
 * That fingerprint also skips the commission and paid partnership labels while `Hide creator commission posts` or `Hide paid partnerships` is off. Paid partnerships is off by default, so most feeds stop reading that label on every list.
 * The progress bar's `Full width` no longer keeps old video rows in memory after TikTok recycles them.
 * Video buttons added to the bottom bar now share one look at the video on screen, where each button used to search the window twice, four times a second (#859).
-* A feed capture's frame report now has a 120 Hz line (frames over 8.3 ms), the screen's refresh rate, and how long each Hushfeed feature's layout work took. Layout listeners are named after their feature, where all of them used to show up under one shared name. The work the video overlay settings redo before every frame (button size and colors, fades, lifted captions) gets its own `.preDraw` entry in that list too (#859).
+* A feed capture's frame report now has a 120 Hz line (frames over 8.3 ms), the screen's refresh rate, and how long each Hushfeed feature's layout work took. Layout listeners are named after their feature, where all of them used to show up under one shared name. The work the video overlay settings redo before every frame (button size and colors, fades, lifted captions) gets its own `.preDraw` entry in that list too, and so does the share sheet's, which runs before every frame while the sheet is open. On Android 12 and up the report also counts frames that missed their own deadline, which on a screen that changes its refresh rate says more than a fixed 8.3 ms line, and every phone gets each stage's average time side by side (#859).
 
 ### Build
 
@@ -52,6 +81,7 @@ Every Hushfeed release, newest first.
 * **Docs:** The README's patch table is down to what each patch does, whether it starts on or off, and where its switch is (Morphe Manager still shows the full description). Help is a third shorter, with the same headings and steps.
 * **Docs:** The README's settings pictures show the redesigned settings pages, taken again on the S22.
 * **Tooling:** The Bouncy Castle note in `settings.gradle.kts` now names CVE-2026-5598 and CVE-2026-12860 too. The 1.87 force already covered both.
+* **Tooling:** Building on a computer that has never built Hushfeed before works again. Dependency verification had no checksums for the Bouncy Castle version list that Robolectric's description imports, so a fresh Gradle cache stopped the extension tests.
 
 ## 0.91.0 (2026-12-30)
 

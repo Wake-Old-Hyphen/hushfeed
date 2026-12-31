@@ -4135,7 +4135,7 @@ Remove my photo on this phone,移除我在这部手机上的头像
 Your real profile photo shows again on this phone.,这部手机上会重新显示你真正的头像.
 Your real photo is back,已恢复你真正的头像
 Keep a notification log,保留通知记录
-"Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.",只在这部手机上保存 TikTok 显示的每条通知的时间、标题和内容。被撤回的点赞或关注请求在 TikTok 移除通知后仍会留在记录里。上传、LIVE 和其他进行中的通知不会保存.
+"Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.",只在这部手机上保存 TikTok 告诉你的内容和时间：通知、TikTok 打开时滑入的提醒，以及动态列表里显示的内容。被撤回的点赞或关注请求会留在记录里，除非在这部手机收到之前就已撤回.
 Show the notification log,查看通知记录
 "Lists the notifications kept, newest first.",列出保存的通知，最新的在前.
 The notification log is empty,通知记录为空
@@ -4347,3 +4347,29 @@ Restart to use @%1$s's settings,重新启动以使用 @%1$s 的设置
 Restart to use this account's settings,重新启动以使用此账号的设置
 Restart to use the shared settings,重新启动以使用共享设置
 "Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.","对个人资料网格已加载的视频排序，置顶视频排在最前。滚动时加载的视频也会一起排序."
+"audio delay, audio drift, out of sync, lip sync",声音延迟，音频漂移，不同步，口型同步
+Start every launch muted,每次启动都静音
+"Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.",每次启动 TikTok 时，信息流都会以静音开始，即使你上次打开了声音.
+Taken back at %1$s,已于 %1$s 撤回
+Heart for the likes count,用爱心表示获赞数
+"On a profile, a heart goes with the likes count instead of the word Likes.",在个人主页上，获赞数旁显示爱心，而不是“获赞”二字.
+Keep a video zoomed,保持视频放大
+"Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.",用双指放大视频，松手后视频会保持该大小，直到你缩小回去或切换到其他视频。重新启动 TikTok 以应用此操作.
+Hide age-restricted LIVEs,隐藏有年龄限制的直播
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.,跳过 TikTok 标记为仅限成人的直播。没有标记的直播会留在推荐中.
+Hide the PineDrama button,隐藏 PineDrama 按钮
+"In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.",在迷你剧的剧集列表中，TikTok 自己的“加入收藏”会取代打开 PineDrama 应用的按钮.
+Hold Like to repost,长按点赞进行转发
+"Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.",长按点赞可打开 TikTok 自己的转发面板，TikTok 只向部分账号提供该面板。右侧栏有转发按钮的账号会继续使用该按钮.
+Move them on opened videos too,在打开的视频中也移动
+"A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.",从个人主页、收藏或消息中打开的视频，按钮位置与信息流中相同.
+Hide the publish date,隐藏发布日期
+"No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.",任何地方都不在创作者名字旁显示日期，从个人主页或搜索打开的视频也一样。优先于始终显示发布日期.
+"Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.",照片或实况照片、CapCut 等特效和模板，以及查看翻译，即使它们在信息流中被隐藏.
+Live Photo,实况照片
+See translation,查看翻译
+Caption labels above comments,评论上方的描述标签
+Compact Share sheet,紧凑的分享表
+"Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.",隐藏各行上方包含标题、搜索和关闭按钮的栏。使用“后退”或向下滑动来关闭分享.
+Show the suggested search on paused videos,在暂停的视频上显示建议搜索
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.,视频暂停时，把 TikTok 建议搜索的词放在播放图标下方。点按即可搜索。即使隐藏了视频下方的搜索栏，它们也会显示.

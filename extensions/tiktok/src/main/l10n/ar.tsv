@@ -5062,7 +5062,7 @@ Remove my photo on this phone	إزالة صورتي على هذا الهاتف
 Your real profile photo shows again on this phone.	تظهر صورة ملفك الشخصي الحقيقية مجددًا على هذا الهاتف.
 Your real photo is back	عادت صورتك الحقيقية
 Keep a notification log	الاحتفاظ بسجل الإشعارات
-Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.	يحتفظ بوقت كل إشعار يعرضه TikTok وعنوانه ونصه، على هذا الهاتف فقط. يبقى الإعجاب أو طلب المتابعة الذي تم التراجع عنه في السجل بعد أن يزيل TikTok إشعاره. لا تُحفظ عمليات الرفع والبث المباشر LIVE والإشعارات الجارية الأخرى.
+Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.	يحتفظ بما يخبرك به TikTok مع وقته، على هذا الهاتف فقط: الإشعارات، والتنبيهات التي تظهر أثناء فتح TikTok، وما تعرضه قائمة النشاط. يبقى الإعجاب أو طلب المتابعة الذي تم التراجع عنه في السجل، إلا إذا تم التراجع عنه قبل أن يصل إلى هذا الهاتف.
 Show the notification log	عرض سجل الإشعارات
 Lists the notifications kept, newest first.	يعرض الإشعارات المحفوظة، الأحدث أولًا.
 The notification log is empty	سجل الإشعارات فارغ
@@ -5382,3 +5382,29 @@ Restart to use this account's settings	أعد التشغيل لاستخدام إ
 Restart to use the shared settings	أعد التشغيل لاستخدام الإعدادات المشتركة
 # context: Note under Sort loaded videos on profile grids in TikTok Lite, whose grid has no automatic loading or grid button
 Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.	يرتب الفيديوهات التي حمّلتها شبكة الملف الشخصي، مع الفيديوهات المثبتة أولا. الفيديوهات التي تُحمَّل أثناء التمرير تُرتَّب مع البقية.
+audio delay, audio drift, out of sync, lip sync	تأخر الصوت، انحراف الصوت، عدم التزامن، مزامنة الشفاه
+Start every launch muted	ابدأ كل تشغيل بدون صوت
+Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.	في كل مرة يبدأ فيها TikTok، تبدأ الخلاصة بدون صوت، حتى لو شغّلت الصوت في المرة السابقة.
+Taken back at %1$s	تم التراجع عنه في %1$s
+Heart for the likes count	قلب لعدد الإعجابات
+On a profile, a heart goes with the likes count instead of the word Likes.	في الملف الشخصي، يظهر قلب مع عدد الإعجابات بدلاً من كلمة الإعجابات.
+Keep a video zoomed	إبقاء الفيديو مكبّراً
+Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.	كبّر الفيديو بإصبعين فيبقى كذلك عند رفع أصابعك، حتى تصغّره مجدداً أو تنتقل إلى فيديو آخر. أعد تشغيل TikTok لتطبيق هذا.
+Hide age-restricted LIVEs	إخفاء بثوث LIVE المقيدة بالعمر
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.	يتخطى بثوث LIVE التي يضع عليها TikTok علامة للبالغين فقط. البث الذي لا يحمل العلامة يبقى في الخلاصة.
+Hide the PineDrama button	إخفاء زر PineDrama
+In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.	في قائمة حلقات المسلسل القصير، يعود زر الإضافة إلى المفضلة الخاص بـ TikTok بدلاً من الزر الذي يفتح تطبيق PineDrama.
+Hold Like to repost	اضغط مطولاً على الإعجاب لإعادة النشر
+Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.	اضغط مطولاً على الإعجاب لفتح لوحة إعادة النشر الخاصة بـ TikTok، التي يمنحها TikTok لبعض الحسابات فقط. الحسابات التي لديها زر إعادة نشر في العمود الأيمن تستمر في استخدامه.
+Move them on opened videos too	نقلها في مقاطع الفيديو المفتوحة أيضا
+A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.	الفيديو الذي تفتحه من ملف شخصي أو من المفضلة أو من رسالة تكون أزراره في نفس المكان كما في الخلاصة.
+Hide the publish date	إخفاء تاريخ النشر
+No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.	لا يظهر التاريخ بجانب اسم صانع المحتوى في أي مكان، حتى في مقاطع الفيديو المفتوحة من ملف شخصي أو من البحث. له الأولوية على إظهار تاريخ النشر دائما.
+Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.	صورة أو صورة حية، والتأثيرات والقوالب مثل CapCut، و«عرض الترجمة»، حتى عندما تكون مخفية في الخلاصة.
+Live Photo	صورة حية
+See translation	عرض الترجمة
+Caption labels above comments	تسميات الوصف فوق التعليقات
+Compact Share sheet	قائمة مشاركة مضغوطة
+Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.	يخفي الشريط الموجود فوق الصفوف، بما فيه العنوان والبحث وزر الإغلاق. استخدم رجوع أو اسحب لأسفل لإغلاق المشاركة.
+Show the suggested search on paused videos	إظهار البحث المقترح على الفيديوهات المتوقفة
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.	يضع الكلمات التي يقترح TikTok البحث عنها أسفل أيقونة التشغيل أثناء توقف الفيديو. انقر عليها للبحث. تظهر حتى عند إخفاء شريط البحث أسفل الفيديوهات.

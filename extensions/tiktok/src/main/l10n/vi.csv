@@ -4135,7 +4135,7 @@ Remove my photo on this phone,Xóa ảnh của tôi trên điện thoại này
 Your real profile photo shows again on this phone.,Ảnh hồ sơ thật của bạn hiện lại trên điện thoại này.
 Your real photo is back,Ảnh thật của bạn đã trở lại
 Keep a notification log,Lưu nhật ký thông báo
-"Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.","Lưu thời gian, tiêu đề và nội dung của mỗi thông báo TikTok hiển thị, chỉ trên điện thoại này. Lượt thích hoặc yêu cầu theo dõi bị rút lại vẫn còn trong nhật ký sau khi TikTok xóa thông báo. Không lưu tải lên, LIVE và các thông báo đang diễn ra khác."
+"Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.","Chỉ lưu trên điện thoại này những gì TikTok báo cho bạn, kèm thời gian: thông báo, cảnh báo trượt vào khi TikTok đang mở và những gì danh sách Hoạt động hiển thị. Lượt thích hoặc yêu cầu theo dõi bị rút lại vẫn còn trong nhật ký, trừ khi bị rút lại trước khi điện thoại này nhận được."
 Show the notification log,Xem nhật ký thông báo
 "Lists the notifications kept, newest first.","Liệt kê các thông báo đã lưu, mới nhất trước."
 The notification log is empty,Nhật ký thông báo trống
@@ -4347,3 +4347,29 @@ Restart to use @%1$s's settings,Khởi động lại để dùng cài đặt c�
 Restart to use this account's settings,Khởi động lại để dùng cài đặt của tài khoản này
 Restart to use the shared settings,Khởi động lại để dùng cài đặt chung
 "Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.","Sắp xếp các video mà lưới trang cá nhân đã tải, với các video được ghim ở đầu. Video tải thêm khi bạn cuộn cũng được sắp xếp cùng những video khác."
+"audio delay, audio drift, out of sync, lip sync","âm thanh bị trễ, lệch tiếng, không đồng bộ, khớp khẩu hình"
+Start every launch muted,Luôn bắt đầu ở chế độ tắt tiếng
+"Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.","Mỗi lần TikTok khởi động, bảng tin bắt đầu ở chế độ tắt tiếng, kể cả khi lần trước bạn đã bật âm thanh."
+Taken back at %1$s,Đã rút lại lúc %1$s
+Heart for the likes count,Trái tim cho số lượt thích
+"On a profile, a heart goes with the likes count instead of the word Likes.","Trên hồ sơ, số lượt thích đi kèm trái tim thay cho chữ Thích."
+Keep a video zoomed,Giữ video ở mức thu phóng
+"Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.","Chụm hai ngón để phóng to video và video giữ nguyên như vậy khi bạn thả tay, cho đến khi bạn thu nhỏ lại hoặc chuyển sang video khác. Khởi động lại TikTok để áp dụng."
+Hide age-restricted LIVEs,Ẩn LIVE giới hạn độ tuổi
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.,Bỏ qua các LIVE mà TikTok đánh dấu chỉ dành cho người lớn. LIVE không có dấu này vẫn ở trong bảng tin.
+Hide the PineDrama button,Ẩn nút PineDrama
+"In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.","Trong danh sách tập của phim ngắn, nút Thêm vào Yêu thích của riêng TikTok trở lại thay cho nút mở ứng dụng PineDrama."
+Hold Like to repost,Nhấn giữ Thích để đăng lại
+"Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.","Nhấn giữ Thích để mở bảng đăng lại của riêng TikTok, thứ TikTok chỉ cấp cho một số tài khoản. Tài khoản có nút Đăng lại ở cột bên phải vẫn dùng nút đó."
+Move them on opened videos too,Chuyển cả trên video đã mở
+"A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.","Video bạn mở từ trang cá nhân, mục yêu thích hoặc tin nhắn có các nút ở cùng vị trí như trên bảng tin."
+Hide the publish date,Ẩn ngày đăng
+"No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.","Không có ngày cạnh tên người sáng tạo ở bất cứ đâu, kể cả video mở từ trang cá nhân hoặc tìm kiếm. Được ưu tiên hơn Luôn hiển thị ngày đăng."
+"Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.","Ảnh hoặc Live Photo, hiệu ứng và mẫu như CapCut, cùng Xem bản dịch, kể cả khi chúng bị ẩn trên bảng tin."
+Live Photo,Live Photo
+See translation,Xem bản dịch
+Caption labels above comments,Nhãn của chú thích phía trên bình luận
+Compact Share sheet,Bảng chia sẻ nhỏ gọn
+"Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.","Ẩn thanh phía trên các hàng, gồm tiêu đề, tìm kiếm và nút đóng. Sử dụng nút Quay lại hoặc vuốt xuống để đóng Chia sẻ."
+Show the suggested search on paused videos,Hiển thị tìm kiếm gợi ý trên video đang tạm dừng
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.,Đặt các từ TikTok gợi ý tìm kiếm bên dưới biểu tượng phát khi video đang tạm dừng. Chạm vào để tìm kiếm. Chúng vẫn hiện ngay cả khi thanh tìm kiếm bên dưới video bị ẩn.

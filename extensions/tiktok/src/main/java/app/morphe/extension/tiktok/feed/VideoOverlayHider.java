@@ -39,6 +39,7 @@ import app.morphe.extension.shared.settings.BaseSettings;
 import app.morphe.extension.shared.settings.HushfeedPause;
 import app.morphe.extension.tiktok.blockauthor.FeedVisibility;
 import app.morphe.extension.tiktok.cleardisplay.RememberClearDisplayPatch;
+import app.morphe.extension.tiktok.interaction.PhotoDoubleTap;
 import app.morphe.extension.tiktok.interaction.VideoFit;
 import app.morphe.extension.tiktok.navigation.FrontWindow;
 import app.morphe.extension.tiktok.navigation.NavigationTabsFilter;
@@ -723,6 +724,8 @@ public final class VideoOverlayHider {
             return;
         }
         applyTo(activity);
+        PhotoPostBands.look(activity);
+        PhotoDoubleTap.sync(activity);
     }
 
     /** One pass over {@code activity}, the same one the layout listener runs. */
@@ -903,7 +906,9 @@ public final class VideoOverlayHider {
             boolean[] rail = TRAVERSAL.rail;
             updateRailButtonsWanted(rail);
             // Hidden over an opened video is TikTok's own place, Right column position included.
-            boolean bottomActions = !detailPager && !actionBar && !carry && !HushfeedPause.isPaused()
+            // Left and Below stop at the main feed too until their switch takes them along (#784).
+            boolean bottomActions = (!detailPager || Settings.VIDEO_BUTTONS_ON_OPENED.get())
+                    && !actionBar && !carry && !HushfeedPause.isPaused()
                     && !VIDEO_BUTTONS_RIGHT.equals(videoButtons()) && !VIDEO_BUTTONS_HIDDEN.equals(videoButtons());
             String colors = overlaysOn ? Settings.FEED_BUTTON_COLOR.get() : "default";
             boolean blackCounts = "black_counts".equals(colors);
@@ -1211,7 +1216,9 @@ public final class VideoOverlayHider {
                     // Over the bar by the height the pages end this pass with. Before the strip's
                     // room came back they were a bar shorter, and the row ended up on the bar's
                     // icons from the second video on (#781).
-                    BottomVideoActions.place(root, bottomTabs, pillLift, roomAbove);
+                    // An opened video has its comment bar down there instead of the tabs.
+                    BottomVideoActions.place(root, detailPager && BottomVideoActions.active()
+                            ? openedCommentBar(activity) : bottomTabs, pillLift, roomAbove);
                     BottomVideoActions.clear(root, clearLive && !fadedClear);
                     for (View row : BottomVideoActions.rows(root)) fadeControl(row);
                     // Both the LIVE picture and its caption need the final pager height.

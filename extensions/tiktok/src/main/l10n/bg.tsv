@@ -4778,7 +4778,7 @@ Remove my photo on this phone	Премахване на моята снимка 
 Your real profile photo shows again on this phone.	Истинската ви профилна снимка се показва отново на този телефон.
 Your real photo is back	Истинската ви снимка е обратно
 Keep a notification log	Запазване на дневник на известията
-Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.	Запазва часа, заглавието и текста на всяко известие, което TikTok показва, само на този телефон. Харесване или заявка за следване, които са оттеглени, остават в дневника, след като TikTok премахне известието. Качванията, LIVE излъчванията и другите текущи известия не се запазват.
+Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.	Запазва само на този телефон това, за което TikTok ви уведомява, с часа му: известия, съобщенията, които се плъзгат, докато TikTok е отворен, и показаното в списъка Активност. Харесване или заявка за следване, които са оттеглени, остават в дневника, освен ако не са оттеглени, преди телефонът да научи за тях.
 Show the notification log	Показване на дневника на известията
 Lists the notifications kept, newest first.	Показва запазените известия, най-новите първи.
 The notification log is empty	Дневникът на известията е празен
@@ -5034,3 +5034,29 @@ Restart to use this account's settings	Рестартирай, за да изп�
 Restart to use the shared settings	Рестартирай, за да използваш общите настройки
 # context: Note under Sort loaded videos on profile grids in TikTok Lite, whose grid has no automatic loading or grid button
 Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.	Подрежда видеата, които мрежата на профила е заредила, като закачените видеа са първи. Видеата, които се зареждат при превъртане, се подреждат заедно с останалите.
+audio delay, audio drift, out of sync, lip sync	закъснение на звука, разминаване на звука, несинхронизиран, синхрон на устните
+Start every launch muted	Всяко стартиране без звук
+Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.	При всяко стартиране на TikTok лентата започва без звук, дори ако последния път сте пуснали звука.
+Taken back at %1$s	Оттеглено на %1$s
+Heart for the likes count	Сърце за броя харесвания
+On a profile, a heart goes with the likes count instead of the word Likes.	В профил до броя харесвания стои сърце вместо думата Харесвания.
+Keep a video zoomed	Видеото остава увеличено
+Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.	Увеличи видео с два пръста и то остава така, когато ги вдигнеш, докато не го намалиш обратно или не минеш на друго. Рестартирай TikTok, за да се приложи това.
+Hide age-restricted LIVEs	Скриване на LIVE с възрастово ограничение
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.	Прескача LIVE, които TikTok отбелязва като само за възрастни. Тези без отметка остават в емисията.
+Hide the PineDrama button	Скриване на бутона PineDrama
+In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.	В списъка с епизоди на мини драма собственият бутон на TikTok за добавяне в „Любими“ се връща на мястото на бутона, който отваря приложението PineDrama.
+Hold Like to repost	Задържане на „Харесване“ за препубликуване
+Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.	Задръжте „Харесване“ за собствения панел на TikTok за препубликуване, който TikTok дава само на някои акаунти. Акаунтите с бутон за препубликуване в дясната колона продължават да ползват него.
+Move them on opened videos too	Преместване и при отворени видеа
+A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.	Бутоните на видео, което отваряш от профил, от любимите си или от съобщение, са на същото място като във фийда.
+Hide the publish date	Скриване на датата на публикуване
+No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.	Никъде няма дата до името на автора, включително при видеа, отворени от профил или търсене. Има предимство пред „Винаги показване на датата на публикуване“.
+Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.	Снимка или Live Photo, ефекти и шаблони като CapCut и „Виж превода“, дори когато са скрити в емисията.
+Live Photo	Live Photo
+See translation	Виж превода
+Caption labels above comments	Етикети на надписа над коментарите
+Compact Share sheet	Компактно меню за споделяне
+Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.	Скрива лентата над редовете със заглавието, търсенето и бутона за затваряне. Използвай „Назад“ или плъзни надолу, за да затвориш споделянето.
+Show the suggested search on paused videos	Показване на предложеното търсене върху спрени видеа
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.	Поставя думите, които TikTok предлага да търсиш, под иконата за пускане, докато видеото е спряно. Докосни ги, за да търсиш. Показват се дори когато лентата за търсене под видеата е скрита.

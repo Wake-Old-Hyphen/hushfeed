@@ -4775,7 +4775,7 @@ Remove my photo on this phone	Bu telefondaki fotoğrafımı kaldır
 Your real profile photo shows again on this phone.	Gerçek profil fotoğrafın bu telefonda yeniden görünür.
 Your real photo is back	Gerçek fotoğrafın geri geldi
 Keep a notification log	Bildirim kaydı tut
-Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.	TikTok'un gösterdiği her bildirimin saatini, başlığını ve metnini yalnızca bu telefonda saklar. Geri alınan bir beğeni veya takip isteği, TikTok bildirimini kaldırdıktan sonra da kayıtta kalır. Yüklemeler, LIVE'lar ve süren diğer bildirimler saklanmaz.
+Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.	TikTok'un sana bildirdiklerini saatiyle birlikte yalnızca bu telefonda saklar: bildirimler, TikTok açıkken kayarak gelen uyarılar ve Etkinlik listende görünenler. Geri alınan bir beğeni veya takip isteği, bu telefona ulaşmadan geri alınmadıysa kayıtta kalır.
 Show the notification log	Bildirim kaydını göster
 Lists the notifications kept, newest first.	Saklanan bildirimleri en yenisi önce olacak şekilde listeler.
 The notification log is empty	Bildirim kaydı boş
@@ -5031,3 +5031,29 @@ Restart to use this account's settings	Bu hesabın ayarlarını kullanmak için 
 Restart to use the shared settings	Ortak ayarları kullanmak için yeniden başlat
 # context: Note under Sort loaded videos on profile grids in TikTok Lite, whose grid has no automatic loading or grid button
 Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.	Bir profil ızgarasının yüklediği videoları sıralar, sabitlenen videolar başta kalır. Kaydırdıkça yüklenen videolar da diğerleriyle birlikte sıralanır.
+audio delay, audio drift, out of sync, lip sync	ses gecikmesi, ses kayması, senkron değil, dudak senkronu
+Start every launch muted	Her açılışta sessiz başlat
+Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.	TikTok her açıldığında akış sessiz başlar, son seferinde sesi açmış olsanız bile.
+Taken back at %1$s	Geri alındı: %1$s
+Heart for the likes count	Beğeni sayısı için kalp
+On a profile, a heart goes with the likes count instead of the word Likes.	Profilde beğeni sayısının yanında Beğeni sözcüğü yerine kalp görünür.
+Keep a video zoomed	Videoyu yakınlaştırılmış tut
+Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.	Bir videoyu iki parmakla büyütün; geri küçültene veya başka bir videoya geçene kadar bıraktığınızda öyle kalır. Uygulamak için TikTok'u yeniden başlat.
+Hide age-restricted LIVEs	Yaş sınırlı LIVE'ları gizle
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.	TikTok'un yalnızca yetişkinler için diye işaretlediği LIVE'ları atlar. İşareti olmayanlar akışta kalır.
+Hide the PineDrama button	PineDrama düğmesini gizle
+In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.	Bir mini dizinin bölüm listesinde, PineDrama uygulamasını açan düğmenin yerine TikTok'un kendi Favorilere ekle düğmesi geri gelir.
+Hold Like to repost	Yeniden paylaşmak için Beğen'i basılı tut
+Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.	TikTok'un yalnızca bazı hesaplara verdiği kendi yeniden paylaşma paneli için Beğen'i basılı tutun. Sağ sütunda Yeniden paylaş düğmesi olan hesaplar onu kullanmaya devam eder.
+Move them on opened videos too	Açılan videolarda da taşı
+A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.	Bir profilden, favorilerinden veya bir mesajdan açtığın videonun düğmeleri akıştakiyle aynı yerde olur.
+Hide the publish date	Yayın tarihini gizle
+No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.	Üreticinin adının yanında hiçbir yerde tarih olmaz, bir profilden veya aramadan açılan videolarda da. Yayın tarihini her zaman göster seçeneğinden önceliklidir.
+Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.	Fotoğraf veya Live Photo, CapCut gibi efektler ve şablonlar ile Çeviriyi gör, akışta gizli olsalar bile.
+Live Photo	Live Photo
+See translation	Çeviriyi gör
+Caption labels above comments	Yorumların üstünde açıklama etiketleri
+Compact Share sheet	Kompakt paylaşım menüsü
+Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.	Satırların üstündeki başlık, arama ve kapatma düğmesi olan çubuğu gizler. Paylaş'ı kapatmak için Geri'yi kullan veya aşağı kaydır.
+Show the suggested search on paused videos	Duraklatılan videolarda önerilen aramayı göster
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.	Video duraklatıldığında TikTok'un aramayı önerdiği kelimeleri oynatma simgesinin altına koyar. Aramak için onlara dokun. Videoların altındaki arama çubuğu gizliyken bile görünürler.

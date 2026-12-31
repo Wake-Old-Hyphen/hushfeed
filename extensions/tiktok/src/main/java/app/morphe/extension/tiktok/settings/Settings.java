@@ -475,6 +475,8 @@ public class Settings extends BaseSettings {
     /** A long press on Favorites plays at the hold speed instead of offering a new collection. */
     public static final BooleanSetting RAIL_HOLD_FAVORITES =
             new BooleanSetting("rail_hold_favorites", FALSE, RAIL_HOLD_POSSIBLE);
+    /** TikTok's own repost panel on a held Like, for accounts its test leaves out (#675). */
+    public static final BooleanSetting LIKE_HOLD_REPOST = new BooleanSetting("like_hold_repost", FALSE);
     /** A long press on a video from someone's profile opens For You's full menu (#120). */
     public static final BooleanSetting LONG_PRESS_FULL_MENU_ON_PROFILES =
             new BooleanSetting("long_press_full_menu_on_profiles", FALSE, new Setting.Availability() {
@@ -936,6 +938,8 @@ public class Settings extends BaseSettings {
      */
     public static final StringSetting SHARE_SHEET_HEIGHT =
             new StringSetting("share_sheet_height", "off", Setting.parentNot(SHARE_FULL_HEIGHT));
+    /** Share without the bar that holds its title, search and close button (#784). Read with each layout of the sheet. */
+    public static final BooleanSetting SHARE_COMPACT = new BooleanSetting("share_compact", FALSE);
     public static final BooleanSetting LONG_PRESS_FULL_HEIGHT = new BooleanSetting("long_press_full_height", FALSE);
     // Full height wins over both (ShareModelFilter.visibleActions), so the rows wait on it being off.
     public static final IntegerSetting SHARE_VISIBLE_ACTIONS = new IntegerSetting(
@@ -977,6 +981,13 @@ public class Settings extends BaseSettings {
     public static final StringSetting FEED_NAVIGATION_TABS = new StringSetting(
             "feed_navigation_tabs",
             NavigationTabOptions.defaultEnabledKeys(),
+            true,
+            Setting.parent(FEED_NAVIGATION)
+    );
+    /** Feed tabs to keep's tabs in the order picked for the strip (#867). Empty keeps TikTok's. */
+    public static final StringSetting FEED_TAB_ORDER = new StringSetting(
+            "feed_tab_order",
+            "",
             true,
             Setting.parent(FEED_NAVIGATION)
     );
@@ -1624,6 +1635,8 @@ public class Settings extends BaseSettings {
             new StringSetting("keep_for_you_list_hours", "48", false, Setting.parent(KEEP_FOR_YOU_LIST));
     public static final BooleanSetting OPEN_EXTERNAL_LINKS = new BooleanSetting("open_external_links", TRUE);
     public static final BooleanSetting ALWAYS_SHOW_PUBLISH_DATE = new BooleanSetting("always_show_publish_date", TRUE, true);
+    /** No date by the creator's name anywhere, the ones TikTok adds on opened videos included (#784). */
+    public static final BooleanSetting HIDE_PUBLISH_DATE = new BooleanSetting("hide_publish_date", FALSE);
     public static final BooleanSetting PUBLISH_DATE_EXACT_TIME = new BooleanSetting("publish_date_exact_time", FALSE);
     /** The time zone after the exact time (Discussion #147). On keeps the row as it always read. */
     public static final BooleanSetting PUBLISH_DATE_TIME_ZONE = new BooleanSetting(
@@ -1714,6 +1727,8 @@ public class Settings extends BaseSettings {
      * it turns once letting go locks stays (#587). Read as it shows.
      */
     public static final BooleanSetting SEE_THROUGH_LOCK_PROMPT = new BooleanSetting("see_through_lock_prompt", FALSE);
+    /** #732: a feed video stays at the size a pinch left it at, until you pinch back or move on. */
+    public static final BooleanSetting KEEP_VIDEO_ZOOM = new BooleanSetting("keep_video_zoom", FALSE, true);
     public static final BooleanSetting AUTO_ADVANCE = new BooleanSetting("auto_advance", FALSE, true);
     public static final IntegerSetting AUTO_ADVANCE_LIMIT = new IntegerSetting(
             "auto_advance_limit", 0, false, Setting.parent(AUTO_ADVANCE)).withRange(0, 1000);
@@ -1918,6 +1933,8 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting FEED_MUTED = new BooleanSetting("feed_muted", FALSE, false, false);
     public static final BooleanSetting FEED_MUTE_BUTTON = new BooleanSetting("feed_mute_button", FALSE);
+    /** Turns Mute feed videos back on as each launch makes its feed, whatever the button was left at. */
+    public static final BooleanSetting FEED_MUTED_AT_LAUNCH = new BooleanSetting("feed_muted_at_launch", FALSE);
     /** A save button on the video itself, so a save doesn't start with a long press or the share sheet (#299). */
     public static final BooleanSetting DOWNLOAD_BUTTON = new BooleanSetting("download_button", FALSE);
     /** How big Hushfeed's buttons on videos are, in dp (#433). */
@@ -1928,6 +1945,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting PAUSED_FIND_SONG = new BooleanSetting("paused_find_song", FALSE);
     /** Translate beside the play icon while a video is paused, and on the screen that crops its picture (#765). */
     public static final BooleanSetting PAUSED_TRANSLATE = new BooleanSetting("paused_translate", FALSE);
+    /** The words TikTok suggests searching for, under the play icon while a video is paused (#784). */
+    public static final BooleanSetting PAUSED_SEARCH_WORDS = new BooleanSetting("paused_search_words", FALSE);
     /** Holding TikTok's own save button in the right column downloads the video (#433). */
     public static final BooleanSetting HOLD_SAVE_TO_DOWNLOAD = new BooleanSetting("hold_save_to_download", FALSE);
     /**
@@ -2263,6 +2282,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting BOTTOM_VIDEO_ACTIONS = new BooleanSetting("bottom_video_actions", FALSE);
     /** Where the video's buttons go: "right" as TikTok has them, "left", "below" the caption or "hidden" (main feed only). */
     public static final StringSetting VIDEO_BUTTONS_PLACE = new StringSetting("video_buttons_place", "right");
+    /** Left and Below also on a video opened from a profile, a list or a link (#784). */
+    public static final BooleanSetting VIDEO_BUTTONS_ON_OPENED = new BooleanSetting("video_buttons_on_opened", FALSE);
     public static final BooleanSetting HIDE_RAIL_LIKE = new BooleanSetting("hide_rail_like", FALSE);
     public static final BooleanSetting HIDE_RAIL_COMMENTS = new BooleanSetting("hide_rail_comments", FALSE);
     public static final BooleanSetting HIDE_RAIL_FAVOURITE = new BooleanSetting("hide_rail_favourite", FALSE);
@@ -2537,6 +2558,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting HIDE_SERIES = new BooleanSetting("hide_series", FALSE, true);
     /** TikTok's short dramas and the cards that promote them (upstream #155). */
     public static final BooleanSetting HIDE_MINI_DRAMAS = new BooleanSetting("hide_mini_dramas", FALSE, true);
+    /** The button that opens the PineDrama app from a mini drama's episode list (#463). */
+    public static final BooleanSetting HIDE_PINEDRAMA_BUTTON = new BooleanSetting("hide_pinedrama_button", FALSE);
     public static final BooleanSetting HIDE_SEEN_VIDEOS = new BooleanSetting("hide_seen_videos", FALSE, true);
     public static final IntegerSetting SEEN_VIDEO_RETENTION_DAYS =
             new IntegerSetting("seen_video_retention_days", 30).withRange(0, 3650);
@@ -2571,6 +2594,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting LIVE_FEED_FILTER = new BooleanSetting("live_feed_filter", FALSE);
     public static final BooleanSetting LIVE_HIDE_BATTLES =
             new BooleanSetting("live_hide_battles", FALSE, false, Setting.parent(LIVE_FEED_FILTER));
+    public static final BooleanSetting LIVE_HIDE_AGE_RESTRICTED =
+            new BooleanSetting("live_hide_age_restricted", FALSE, false, Setting.parent(LIVE_FEED_FILTER));
     public static final BooleanSetting LIVE_HIDE_GAMING =
             new BooleanSetting("live_hide_gaming", FALSE, false, Setting.parent(LIVE_FEED_FILTER));
     public static final BooleanSetting LIVE_HIDE_SHOPPING =
@@ -2913,6 +2938,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting CAPTION_OPENS_COMMENTS = new BooleanSetting("caption_opens_comments", FALSE);
     /** Every video's comments open with its caption at the top. */
     public static final BooleanSetting CAPTION_ABOVE_COMMENTS = new BooleanSetting("caption_above_comments", FALSE);
+    /** Under that caption: Photo or Live Photo, the video's effects and templates, and See translation (#784). */
+    public static final BooleanSetting CAPTION_ROW_LABELS = new BooleanSetting("caption_row_labels", FALSE);
     public static final BooleanSetting HIDE_COMMENT_SEARCH_SUGGESTIONS =
             new BooleanSetting("hide_comment_search_suggestions", FALSE, true);
     public static final BooleanSetting COMPACT_COMMENT_HEADER =
@@ -3028,6 +3055,8 @@ public class Settings extends BaseSettings {
     public static final BooleanSetting SHOW_PROFILE_CHANGES = new BooleanSetting("show_profile_changes", FALSE);
     // Followers and Following counts in yellow on a profile that keeps that list private (#549).
     public static final BooleanSetting YELLOW_PRIVATE_LISTS = new BooleanSetting("yellow_private_lists", FALSE);
+    // A heart instead of the word Likes beside a profile's likes count (#732).
+    public static final BooleanSetting PROFILE_LIKES_HEART = new BooleanSetting("profile_likes_heart", FALSE);
     public static final BooleanSetting LOCAL_PROFILE_COUNTS = new BooleanSetting("local_profile_counts", FALSE, true);
     public static final BooleanSetting LOCAL_PROFILE_VERIFIED_BADGE = new BooleanSetting("local_profile_verified_badge", FALSE, true);
     public static final BooleanSetting HIDE_OWN_PROFILE_RESTRICTION_NOTICE = new BooleanSetting("hide_own_profile_restriction_notice", FALSE, true);

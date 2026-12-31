@@ -4137,7 +4137,7 @@ Remove my photo on this phone,Hapus foto saya di ponsel ini
 Your real profile photo shows again on this phone.,Foto profil aslimu tampil lagi di ponsel ini.
 Your real photo is back,Foto aslimu kembali
 Keep a notification log,Simpan log notifikasi
-"Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.","Menyimpan waktu, judul, dan teks setiap notifikasi yang ditampilkan TikTok, hanya di ponsel ini. Suka atau permintaan mengikuti yang ditarik tetap ada di log setelah TikTok menghapus notifikasinya. Unggahan, LIVE, dan notifikasi berjalan lainnya tidak disimpan."
+"Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.","Menyimpan hal yang diberitahukan TikTok beserta waktunya, hanya di ponsel ini: notifikasi, peringatan yang muncul saat TikTok terbuka, dan isi daftar Aktivitas. Suka atau permintaan mengikuti yang ditarik tetap ada di log, kecuali ditarik sebelum ponsel ini mengetahuinya."
 Show the notification log,Tampilkan log notifikasi
 "Lists the notifications kept, newest first.","Menampilkan notifikasi yang disimpan, terbaru lebih dulu."
 The notification log is empty,Log notifikasi kosong
@@ -4349,3 +4349,29 @@ Restart to use @%1$s's settings,Mulai ulang untuk memakai pengaturan @%1$s
 Restart to use this account's settings,Mulai ulang untuk memakai pengaturan akun ini
 Restart to use the shared settings,Mulai ulang untuk memakai pengaturan bersama
 "Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.","Mengurutkan video yang sudah dimuat di kisi profil, dan video yang disematkan tetap di depan. Video yang dimuat saat Anda menggulir ikut diurutkan bersama yang lain."
+"audio delay, audio drift, out of sync, lip sync","suara tertunda, suara bergeser, tidak sinkron, sinkron bibir"
+Start every launch muted,Selalu mulai tanpa suara
+"Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.","Setiap kali TikTok dibuka, feed dimulai tanpa suara, meskipun terakhir kali Anda menyalakan suara."
+Taken back at %1$s,Ditarik pada %1$s
+Heart for the likes count,Hati untuk jumlah suka
+"On a profile, a heart goes with the likes count instead of the word Likes.","Di profil, jumlah suka disertai hati, bukan kata Suka."
+Keep a video zoomed,Pertahankan video tetap diperbesar
+"Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.","Cubit video agar lebih besar dan ukurannya tetap begitu saat dilepas, sampai Anda mencubitnya kembali atau pindah ke video lain. Mulai ulang TikTok untuk menerapkannya."
+Hide age-restricted LIVEs,Sembunyikan LIVE dengan batasan usia
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.,Lewati LIVE yang ditandai TikTok hanya untuk orang dewasa. LIVE tanpa tanda itu tetap ada di feed.
+Hide the PineDrama button,Sembunyikan tombol PineDrama
+"In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.","Di daftar episode drama mini, tombol Tambahkan ke Favorit milik TikTok kembali menggantikan tombol yang membuka aplikasi PineDrama."
+Hold Like to repost,Tahan Suka untuk memposting ulang
+"Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.","Tekan dan tahan Suka untuk membuka panel posting ulang milik TikTok, yang hanya diberikan TikTok ke sebagian akun. Akun dengan tombol Posting ulang di kolom kanan tetap memakai tombol itu."
+Move them on opened videos too,Pindahkan juga pada video yang dibuka
+"A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.","Video yang kamu buka dari profil, favorit, atau pesan punya tombol di tempat yang sama seperti di feed."
+Hide the publish date,Sembunyikan tanggal unggah
+"No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.","Tidak ada tanggal di samping nama kreator di mana pun, termasuk pada video yang dibuka dari profil atau pencarian. Lebih diutamakan daripada Selalu tampilkan tanggal unggah."
+"Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.","Foto atau Live Photo, efek dan templat seperti CapCut, serta Lihat terjemahan, meski disembunyikan di feed."
+Live Photo,Live Photo
+See translation,Lihat terjemahan
+Caption labels above comments,Label keterangan di atas komentar
+Compact Share sheet,Menu bagikan ringkas
+"Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.","Menyembunyikan bilah di atas baris, berisi judul, pencarian, dan tombol tutup. Pakai Kembali atau geser ke bawah untuk menutup Bagikan."
+Show the suggested search on paused videos,Tampilkan pencarian yang disarankan di video yang dijeda
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.,Menaruh kata yang disarankan TikTok untuk dicari di bawah ikon putar saat video dijeda. Ketuk untuk mencari. Kata itu tetap muncul meski bilah pencarian di bawah video disembunyikan.

@@ -165,6 +165,12 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     new String[]{VideoOverlayHider.VIDEO_BUTTONS_RIGHT, VideoOverlayHider.VIDEO_BUTTONS_LEFT,
                             VideoOverlayHider.VIDEO_BUTTONS_BELOW, VideoOverlayHider.VIDEO_BUTTONS_HIDDEN})
                     .withNote("Where the video buttons sit on the main feed."));
+            addPreference(new TogglePreference(
+                    context,
+                    "Move them on opened videos too",
+                    "A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.",
+                    Settings.VIDEO_BUTTONS_ON_OPENED
+            ));
             // Nothing past 1.25x. The right column has no room between its slots, so a glyph
             // grown by more than a quarter lands on the count under it or the button above it
             // (S22, 2026-09-17); 1.5x and 2x were offered before that was measured. Smaller ones
@@ -384,6 +390,10 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "Add a Translate button beside the play icon while a video is paused, and one on the screen where you crop its picture. "
                             + "The picture opens in Google Translate or Google Lens, so it goes to Google.",
                     Settings.PAUSED_TRANSLATE));
+            addPreference(new TogglePreference(context, "Show the suggested search on paused videos",
+                    "Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. "
+                            + "They show even with the search bar below videos hidden.",
+                    Settings.PAUSED_SEARCH_WORDS));
         }
         // #433: how big this card's buttons are, and where they stand.
         addPreference(new ChoicePreference(context, "Size of the buttons on videos", Settings.VIDEO_BUTTON_SIZE,
@@ -441,6 +451,15 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "Always show the publish date in video author information. Restart TikTok to apply this.",
                     Settings.ALWAYS_SHOW_PUBLISH_DATE
             ));
+            // Lite writes its date in a row of its own, which has no place to leave it out.
+            if (SettingsStatus.publishDateGridsEnabled) {
+                addPreference(new TogglePreference(
+                        context,
+                        "Hide the publish date",
+                        "No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.",
+                        Settings.HIDE_PUBLISH_DATE
+                ));
+            }
             addPreference(new TogglePreference(
                     context,
                     "Show the time to the second",
@@ -1521,6 +1540,10 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "A long press on Favorites plays the video at the hold speed instead of offering a new collection. "
                             + "It needs Long press on TikTok default and Seek from the edges off.",
                     Settings.RAIL_HOLD_FAVORITES));
+            addPreference(new TogglePreference(context, "Hold Like to repost",
+                    "Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. "
+                            + "Accounts with a Repost button in the right column keep using that.",
+                    Settings.LIKE_HOLD_REPOST));
             // #433: TikTok's own long press on Favorites, which the hook above can skip.
             if (SettingsStatus.advancedDownloadsEnabled) {
                 addPreference(new TogglePreference(context, "Hold TikTok's Favorites button to download",

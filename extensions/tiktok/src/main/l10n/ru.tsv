@@ -4988,7 +4988,7 @@ Remove my photo on this phone	Убрать моё фото на этом тел�
 Your real profile photo shows again on this phone.	На этом телефоне снова видно ваше настоящее фото профиля.
 Your real photo is back	Настоящее фото вернулось
 Keep a notification log	Вести журнал уведомлений
-Keeps the time, title and text of each notification TikTok shows, on this phone only. A like or follow request that's taken back stays in the log after TikTok removes its notification. Uploads, LIVEs and other ongoing ones are left out.	Сохраняет время, заголовок и текст каждого уведомления TikTok, только на этом телефоне. Отменённый лайк или запрос на подписку остаётся в журнале, даже когда TikTok убирает уведомление. Загрузки, LIVE и другие текущие уведомления не сохраняются.
+Keeps what TikTok tells you about on this phone only, with its time: notifications, the alerts that slide in while TikTok is open, and what your Activity list shows. A like or follow request that's taken back stays in the log, unless it was taken back before this phone heard of it.	Сохраняет только на этом телефоне то, о чём сообщает TikTok, вместе со временем: уведомления, оповещения, которые появляются при открытом TikTok, и содержимое списка «Активность». Отменённый лайк или запрос на подписку остаётся в журнале, если его не отменили до того, как о нём узнал этот телефон.
 Show the notification log	Показать журнал уведомлений
 Lists the notifications kept, newest first.	Показывает сохранённые уведомления, сначала новые.
 The notification log is empty	Журнал уведомлений пуст
@@ -5292,3 +5292,29 @@ Restart to use this account's settings	Перезапустите, чтобы и
 Restart to use the shared settings	Перезапустите, чтобы использовать общие настройки
 # context: Note under Sort loaded videos on profile grids in TikTok Lite, whose grid has no automatic loading or grid button
 Sorts the videos a profile grid has loaded, with pinned videos first. Videos that load as you scroll are sorted in with the rest.	Сортирует загруженные видео в сетке профиля, закреплённые видео остаются первыми. Видео, которые подгружаются при прокрутке, сортируются вместе с остальными.
+audio delay, audio drift, out of sync, lip sync	задержка звука, рассинхрон звука, не синхронно, синхронизация губ
+Start every launch muted	Запускать всегда без звука
+Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.	При каждом запуске TikTok лента начинается без звука, даже если в прошлый раз вы включили звук.
+Taken back at %1$s	Отменено %1$s
+Heart for the likes count	Сердечко для числа лайков
+On a profile, a heart goes with the likes count instead of the word Likes.	В профиле рядом с числом лайков стоит сердечко вместо слова «Лайки».
+Keep a video zoomed	Оставлять видео увеличенным
+Pinch a video bigger and it stays that way when you let go, until you pinch it back or move to another one. Restart TikTok to apply this.	Увеличьте видео двумя пальцами, и оно останется таким, когда вы их уберёте, пока вы не уменьшите его обратно или не перейдёте к другому. Перезапустите TikTok, чтобы применить.
+Hide age-restricted LIVEs	Скрывать LIVE с возрастным ограничением
+Skip LIVEs TikTok marks as only for adults. One without the mark stays in the feed.	Пропускает LIVE, которые TikTok отмечает как только для взрослых. LIVE без отметки остаются в ленте.
+Hide the PineDrama button	Скрывать кнопку PineDrama
+In a mini drama's episode list, TikTok's own Add to Favorites comes back in place of the button that opens the PineDrama app.	В списке серий мини-драмы вместо кнопки, открывающей приложение PineDrama, возвращается собственная кнопка TikTok «Добавить в Избранное».
+Hold Like to repost	Удерживайте «Нравится» для репоста
+Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. Accounts with a Repost button in the right column keep using that.	Удерживайте «Нравится», чтобы открыть собственную панель репоста TikTok, которую TikTok даёт только некоторым аккаунтам. Аккаунты с кнопкой репоста в правой колонке продолжают пользоваться ею.
+Move them on opened videos too	Переносить и в открытых видео
+A video you open from a profile, your favorites or a message has its buttons in the same place as on the feed.	У видео, открытого из профиля, избранного или сообщения, кнопки на том же месте, что и в ленте.
+Hide the publish date	Скрыть дату публикации
+No date by the creator's name anywhere, also on videos opened from a profile or search. Wins over Always show publish date.	Рядом с именем автора нигде нет даты, в том числе в видео, открытых из профиля или поиска. Важнее, чем «Всегда показывать дату публикации».
+Photo or Live Photo, effects and templates like CapCut, and See translation, even when they're hidden on the feed.	Фото или Live Photo, эффекты и шаблоны, например CapCut, и «Показать перевод», даже если в ленте они скрыты.
+Live Photo	Live Photo
+See translation	Показать перевод
+Caption labels above comments	Метки подписи над комментариями
+Compact Share sheet	Компактное меню «Поделиться»
+Hides the bar above the rows, with the title, the search and the close button. Use Back or swipe down to close Share.	Скрывает панель над рядами с заголовком, поиском и кнопкой закрытия. Чтобы закрыть «Поделиться», нажмите «Назад» или проведите вниз.
+Show the suggested search on paused videos	Показывать предложенный поиск на видео на паузе
+Put the words TikTok suggests searching for under the play icon while a video is paused. Tap them to search. They show even with the search bar below videos hidden.	Помещает слова, которые TikTok предлагает искать, под значок воспроизведения, пока видео на паузе. Нажмите на них, чтобы искать. Они видны, даже если строка поиска под видео скрыта.

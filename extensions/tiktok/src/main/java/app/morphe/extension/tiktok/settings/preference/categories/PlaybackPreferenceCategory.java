@@ -588,6 +588,11 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
             addPreference(stretch);
             addPreference(blend);
             if (middle != null) addPreference(middle);
+            // #732: TikTok's own pinch springs back as the fingers lift.
+            addPreference(new TogglePreference(context, "Keep a video zoomed",
+                    "Pinch a video bigger and it stays that way when you let go, until you pinch it "
+                            + "back or move to another one. Restart TikTok to apply this.",
+                    Settings.KEEP_VIDEO_ZOOM));
             // #796: TikTok gives a 9:16 video's gap to one side, and a photo post's to both.
             addPreference(new TogglePreference(context, "Center tall videos",
                     "TikTok moves most tall videos up to the top of their space, or down to the bottom "
@@ -612,6 +617,9 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                             + "from another app keeps playing while it's on. DMs, stories and LIVE "
                             + "keep their sound.",
                     Settings.FEED_MUTED));
+            addPreference(new TogglePreference(context, "Start every launch muted",
+                    "Each time TikTok starts, the feed starts muted, even if you turned the sound on last time.",
+                    Settings.FEED_MUTED_AT_LAUNCH));
             addPreference(new TogglePreference(context, "Let other apps play until a video starts",
                     "Opening TikTok or your messages no longer pauses music from another app. "
                             + "TikTok takes the sound while a video plays and gives it back when you leave the video.",
