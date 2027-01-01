@@ -28,6 +28,7 @@ import app.morphe.extension.tiktok.settings.preference.FollowHistoryPreference;
 import app.morphe.extension.tiktok.settings.preference.FollowListExportPreference;
 import app.morphe.extension.tiktok.settings.preference.FollowerSearchPreference;
 import app.morphe.extension.tiktok.settings.preference.DefaultProfilePhotoPreference;
+import app.morphe.extension.tiktok.settings.preference.MyProfileNamesPreference;
 import app.morphe.extension.tiktok.settings.preference.MyProfilePhotoPreference;
 import app.morphe.extension.tiktok.settings.preference.NumberInputPreference;
 import app.morphe.extension.tiktok.settings.preference.OwnVideoStatsPreference;
@@ -473,6 +474,7 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
                     Settings.HIDE_MY_PROFILE_PHOTO));
             addPreference(new MyProfilePhotoPreference(context, false));
             addPreference(new MyProfilePhotoPreference(context, true));
+            addPreference(new MyProfileNamesPreference(context));
             addPreference(new TogglePreference(context, "Hide the + on my profile photo",
                     "Take the small blue plus button off your picture on your own profile.",
                     Settings.HIDE_PROFILE_PHOTO_PLUS));
@@ -705,7 +707,8 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
                 addPreference(new TogglePreference(
                         context,
                         "Hide tips on your profile",
-                        "Hide the Add bio and Add college prompts, the post ideas above your videos and the tip "
+                        "Hide the Add bio and Add college prompts, the post ideas above your videos, the "
+                                + "pop-up by the bottom bar that asks for a photo, name or bio, and the tip "
                                 + "bubbles TikTok points at things on your own profile. You can still add a bio "
                                 + "or college from Edit profile.",
                         Settings.HIDE_ADD_BIO

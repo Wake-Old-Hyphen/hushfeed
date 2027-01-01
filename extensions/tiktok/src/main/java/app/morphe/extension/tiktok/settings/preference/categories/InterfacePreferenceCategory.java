@@ -27,6 +27,7 @@ import app.morphe.extension.tiktok.settings.Settings;
 import app.morphe.extension.tiktok.settings.SettingsStatus;
 import app.morphe.extension.tiktok.settings.preference.BottomBarEditorPreference;
 import app.morphe.extension.tiktok.settings.preference.ChoicePreference;
+import app.morphe.extension.tiktok.settings.preference.ColorPickPreference;
 import app.morphe.extension.tiktok.settings.preference.CountHistoryExportPreference;
 import app.morphe.extension.tiktok.settings.preference.InputTextPreference;
 import app.morphe.extension.tiktok.settings.preference.NumberInputPreference;
@@ -122,7 +123,10 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Avatar and follow button"), Settings.HIDE_RAIL_FOLLOW));
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Like"), Settings.HIDE_RAIL_LIKE));
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Comments"), Settings.HIDE_RAIL_COMMENTS));
-        hides.add(new SwitchListPreference.Item(L10n.t(context, "Favorites"), Settings.HIDE_RAIL_FAVOURITE));
+        // TikTok Lite puts Save there for some accounts, and one switch takes either (#860).
+        hides.add(new SwitchListPreference.Item(L10n.t(context,
+                SettingsStatus.liteFeedOverlaysEnabled && !SettingsStatus.videoOverlaysEnabled
+                        ? "Favorites or Save" : "Favorites"), Settings.HIDE_RAIL_FAVOURITE));
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Share"), Settings.HIDE_RAIL_SHARE));
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Music disc"), Settings.HIDE_RAIL_MUSIC));
         hides.add(new SwitchListPreference.Item(L10n.t(context, "Counts under the buttons"), Settings.HIDE_RAIL_COUNTS));
@@ -147,6 +151,14 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
         // other rows.
         if (SettingsStatus.liteFeedOverlaysEnabled && !SettingsStatus.videoOverlaysEnabled) {
             addRightColumnHides(context);
+        }
+        if (SettingsStatus.liteFeedOverlaysEnabled) {
+            addPreference(new TogglePreference(
+                    context,
+                    "Favorites in place of Save",
+                    "TikTok Lite gives some accounts a Save button in the right column, for watching offline, where others have Favorites. With this on you get Favorites there, and Save moves to the share menu. Restart TikTok to see the change.",
+                    Settings.LITE_FAVORITES_FOR_SAVE
+            ));
         }
         if (SettingsStatus.videoOverlaysEnabled) {
             addRightColumnHides(context);
@@ -210,6 +222,31 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "Draw Like, Comments, Favorites and Share as outlines. A video you've liked or saved "
                             + "fills its button in with the usual color. Works with Right column colors.",
                     Settings.OUTLINE_FEED_BUTTONS));
+            // A color each, before Right column colors where both are picked (#732).
+            addPreference(ColorPickPreference.own(context, "Like button color",
+                    "Colors this button beside a video. A video you've liked or saved keeps its usual color.",
+                    Settings.COLOR_LIKE_BUTTON));
+            addPreference(ColorPickPreference.own(context, "Comments button color",
+                    "Colors this button beside a video. A video you've liked or saved keeps its usual color.",
+                    Settings.COLOR_COMMENTS_BUTTON));
+            addPreference(ColorPickPreference.own(context, "Favorites button color",
+                    "Colors this button beside a video. A video you've liked or saved keeps its usual color.",
+                    Settings.COLOR_SAVE_BUTTON));
+            addPreference(ColorPickPreference.own(context, "Share button color",
+                    "Colors this button beside a video. A video you've liked or saved keeps its usual color.",
+                    Settings.COLOR_SHARE_BUTTON));
+            addPreference(ColorPickPreference.own(context, "Like count color",
+                    "Colors the number under this button.", Settings.COLOR_LIKE_COUNT));
+            addPreference(ColorPickPreference.own(context, "Comment count color",
+                    "Colors the number under this button.", Settings.COLOR_COMMENTS_COUNT));
+            addPreference(ColorPickPreference.own(context, "Favorites count color",
+                    "Colors the number under this button.", Settings.COLOR_SAVE_COUNT));
+            addPreference(ColorPickPreference.own(context, "Share count color",
+                    "Colors the number under this button.", Settings.COLOR_SHARE_COUNT));
+            addPreference(new TogglePreference(context, "Glass behind the video buttons",
+                    "Puts a strip of glass behind the buttons beside a video, so they stand out on a bright one. "
+                            + "Glass opacity sets how dark it is. Android 12 and up blurs the video behind it.",
+                    Settings.GLASS_VIDEO_BUTTONS));
         }
         // TikTok 47.1.4 holds the disc still by default (#68); these answer the setting that does.
         if (SettingsStatus.musicDiscSpinEnabled) {
@@ -501,7 +538,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                 addPreference(new TogglePreference(
                         context,
                         "Use this date format everywhere",
-                        "Writes the dates on comments, the date headers in chats and the dates on search results the way the three rows above write the date by the creator's name.",
+                        "Writes the dates on comments, reposts, your Activity, search results and chat headers the way the rows above write the date by the creator's name. Show the time to the second adds the time there too.",
                         Settings.PUBLISH_DATE_EVERYWHERE
                 ));
             }
@@ -804,13 +841,15 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new TogglePreference(
                     context,
                     "Hide the LIVE button",
-                    "Hide the LIVE button in the top left corner of the feed.",
+                    "Hide the LIVE button at the top of the feed.",
                     Settings.HIDE_LIVE_ENTRANCE
             ));
         }
         if (SettingsStatus.videoOverlaysEnabled) {
             addPreference(new TogglePreference(context, "Black LIVE button",
                     "Use black for the LIVE icon above the feed.", Settings.BLACK_LIVE_BUTTON));
+            addPreference(ColorPickPreference.own(context, "LIVE button color",
+                    "Colors the LIVE icon above the feed.", Settings.COLOR_LIVE_BUTTON));
         }
         // TikTok builds the side menu button in code with no view id, so only the LIVE patch's
         // toolbar check can take it away; the video overlay hider has nothing to find it by.
@@ -941,7 +980,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                         Settings.HIDE_FOLLOWING_STORY_COUNT));
             }
             addPreference(new TogglePreference(context, "Glass feed tabs",
-                    "Show glass behind Following, For You and the other tabs at the top of the feed.",
+                    "Show glass behind Following, For You and the other tabs at the top of the feed, and round glass behind LIVE and Search.",
                     Settings.GLASS_FEED_TABS));
             addPreference(new TogglePreference(
                     context,
@@ -997,6 +1036,15 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     context,
                     "Hide the comment bar on opened videos",
                     "Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments.",
+                    Settings.HIDE_DETAIL_COMMENT_BAR
+            ));
+        }
+        // TikTok Lite's bar sits in a strip of its own under the video, which stays (#860).
+        if (SettingsStatus.liteFeedOverlaysEnabled && !SettingsStatus.videoOverlaysEnabled) {
+            addPreference(new TogglePreference(
+                    context,
+                    "Hide the comment bar on opened videos",
+                    "Hide the Add comment bar under videos you open from a profile, its reposts or a chat. The video keeps its size, so the strip under it stays empty. The comment button on the right still opens comments.",
                     Settings.HIDE_DETAIL_COMMENT_BAR
             ));
         }
@@ -1337,6 +1385,18 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             ));
             addPreference(new TogglePreference(
                     context,
+                    "No dimming behind glass",
+                    "Keep the screen behind a glass sheet, menu or dialog as bright as it was. The blur stays. Needs Glass sheets and menus.",
+                    Settings.GLASS_NO_DIM
+            ));
+            addPreference(new TogglePreference(
+                    context,
+                    "Smoother glass blur",
+                    "Draw the blur in glass bars, buttons and sheets finer, with the colors behind the glass a little stronger. Needs Android 12 or newer and uses a bit more power.",
+                    Settings.GLASS_BLUR_SMOOTH
+            ));
+            addPreference(new TogglePreference(
+                    context,
                     "See-through status bar",
                     "Let the video reach the top of the screen, with the clock and status icons over it. Works on the main feed and on videos you open from search, a profile or your Liked and Favorites. The tabs at the top stay where they are.",
                     Settings.SEE_THROUGH_STATUS_BAR
@@ -1541,8 +1601,8 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                             + "It needs Long press on TikTok default and Seek from the edges off.",
                     Settings.RAIL_HOLD_FAVORITES));
             addPreference(new TogglePreference(context, "Hold Like to repost",
-                    "Press and hold Like for TikTok's own repost panel, which TikTok gives only some accounts. "
-                            + "Accounts with a Repost button in the right column keep using that.",
+                    "Press and hold Like and TikTok reposts the video without asking, as it does for some accounts. "
+                            + "Let go early to stop it. Accounts with a Repost button in the right column keep using that.",
                     Settings.LIKE_HOLD_REPOST));
             // #433: TikTok's own long press on Favorites, which the hook above can skip.
             if (SettingsStatus.advancedDownloadsEnabled) {

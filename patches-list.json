@@ -987,7 +987,7 @@
     },
     {
       "name": "Always show publish date",
-      "description": "Shows the date a video was posted next to the creator's name, so you can tell how old it is. It can also show the exact time, dates and lengths on profile grids, hide the view counts there, sort the videos a grid has loaded, start your Liked grid at a year or month you pick, or add a drag handle and jump buttons to long grids. Its date options can cover the dates on comments, chats and search results too. On by default. Turn it off in Hushfeed settings > Feed screen.",
+      "description": "Shows the date a video was posted next to the creator's name, so you can tell how old it is. It can also show the exact time, dates and lengths on profile grids, hide the view counts there, sort the videos a grid has loaded, start your Liked grid at a year or month you pick, or add a drag handle and jump buttons to long grids. Its date options can cover the dates on comments, reposts, your Activity, chats and search results too. On by default. Turn it off in Hushfeed settings > Feed screen.",
       "category": "Feed",
       "use": true,
       "dependencies": [
@@ -1054,6 +1054,15 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": true,
+          "values": null
+        },
+        {
+          "key": "hide_publish_date",
+          "title": "Default: hide publish date",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         },
         {
@@ -1352,7 +1361,7 @@
     },
     {
       "name": "App lock",
-      "description": "Asks for your fingerprint, face or PIN before TikTok opens, and again when you come back after a time you pick, so nobody else can open it on your phone. Starts off. Turn it on in Hushfeed settings > Privacy.",
+      "description": "Asks for your fingerprint, face or PIN before TikTok opens, and again when you come back after a time you pick, so nobody else can open it on your phone. It can cover only the Inbox and chats instead. Starts off. Turn it on in Hushfeed settings > Privacy.",
       "category": "Privacy",
       "use": true,
       "dependencies": [
@@ -1404,6 +1413,15 @@
           "required": false,
           "type": "kotlin.String",
           "default": "0",
+          "values": null
+        },
+        {
+          "key": "app_lock_inbox_only",
+          "title": "Default: app lock inbox only",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         }
       ]
@@ -2518,6 +2536,15 @@
       ],
       "options": [
         {
+          "key": "color_comment_text",
+          "title": "Default: color comment text",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
           "key": "pause_on_comments",
           "title": "Default: pause on comments",
           "description": null,
@@ -2569,6 +2596,15 @@
           "required": false,
           "type": "kotlin.String",
           "default": "",
+          "values": null
+        },
+        {
+          "key": "open_all_replies",
+          "title": "Default: open all replies",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         },
         {
@@ -2880,6 +2916,15 @@
         {
           "key": "caption_above_comments",
           "title": "Default: caption above comments",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "caption_row_labels",
+          "title": "Default: caption row labels",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -5447,6 +5492,15 @@
           "values": null
         },
         {
+          "key": "hide_pinedrama_button",
+          "title": "Default: hide pinedrama button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hide_playlist_bar",
           "title": "Default: hide playlist bar",
           "description": null,
@@ -5503,6 +5557,15 @@
         {
           "key": "live_feed_filter",
           "title": "Default: live feed filter",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "live_hide_age_restricted",
+          "title": "Default: live hide age restricted",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -5612,7 +5675,7 @@
     },
     {
       "name": "Feed tab navigation",
-      "description": "Lets you hide feed and bottom tabs you don't use, put Discover, Community or Shop in the bottom bar and Friends in the top tabs, rename the bottom tabs, pick the bottom bar's icons and height, choose the tab TikTok opens on, stop For You reloading when you tap Home and hold Profile to open your Watch history. In TikTok Lite, it can hide feed and bottom tabs. Starts off, except holding Home to open Hushfeed settings. Find it in Hushfeed settings > Feed tabs.",
+      "description": "Lets you hide feed and bottom tabs you don't use, put Discover, Community or Shop in the bottom bar and Friends, Community, Shop, STEM or Nearby in the top tabs, rename the bottom tabs, pick the bottom bar's icons and height, choose the tab TikTok opens on, stop For You reloading when you tap Home and hold Profile to open your Watch history. In TikTok Lite, it can hide feed and bottom tabs and put Search in place of Explore. Starts off, except holding Home to open Hushfeed settings. Find it in Hushfeed settings > Feed tabs.",
       "category": "Settings",
       "use": true,
       "dependencies": [
@@ -5691,6 +5754,15 @@
           "values": null
         },
         {
+          "key": "feed_tab_order",
+          "title": "Default: feed tab order",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "",
+          "values": null
+        },
+        {
           "key": "feed_navigation_block_new_tabs",
           "title": "Default: feed navigation block new tabs",
           "description": null,
@@ -5727,6 +5799,15 @@
           "values": null
         },
         {
+          "key": "lite_search_tab",
+          "title": "Default: lite search tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "discover_bottom_tab",
           "title": "Default: discover bottom tab",
           "description": null,
@@ -5756,6 +5837,51 @@
         {
           "key": "shop_bottom_tab",
           "title": "Default: shop bottom tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "community_top_tab",
+          "title": "Default: community top tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "shop_top_tab",
+          "title": "Default: shop top tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "stem_top_tab",
+          "title": "Default: stem top tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "series_top_tab",
+          "title": "Default: series top tab",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "nearby_top_tab",
+          "title": "Default: nearby top tab",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -5814,6 +5940,15 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": false,
+          "values": null
+        },
+        {
+          "key": "color_bottom_bar",
+          "title": "Default: color bottom bar",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
           "values": null
         },
         {
@@ -6247,6 +6382,7 @@
       "category": "Interface",
       "use": true,
       "dependencies": [
+        "BytecodePatch",
         "Patch",
         "Settings"
       ],
@@ -6481,6 +6617,15 @@
         {
           "key": "wide_video_backdrop",
           "title": "Default: wide video backdrop",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "keep_video_zoom",
+          "title": "Default: keep video zoom",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -7417,7 +7562,7 @@
     },
     {
       "name": "Hide feed LIVE button",
-      "description": "Removes the LIVE button and the side menu button from the top left of the feed, for a cleaner screen, and can stop a right swipe on For You from opening the side menu. Each has its own switch, and all start off. Turn them on in Hushfeed settings > Feed screen.",
+      "description": "Removes the LIVE button and the side menu button from the top left of the feed, for a cleaner screen, and can stop a right swipe on For You from opening the side menu. Each has its own switch, and all start off. In TikTok Lite, it hides the LIVE button. Turn them on in Hushfeed settings > Feed screen.",
       "category": "Feed",
       "use": true,
       "dependencies": [
@@ -7427,6 +7572,9 @@
       "compatiblePackages": {
         "com.zhiliaoapp.musically": [
           "48.4.2"
+        ],
+        "com.zhiliaoapp.musically.go": [
+          "47.8.2"
         ]
       },
       "compatibility": [
@@ -7447,6 +7595,27 @@
                 "ARMEABI_V7A": 2024804020,
                 "X86": 2024804020,
                 "X86_64": 2024804020
+              }
+            }
+          ]
+        },
+        {
+          "name": "TikTok Lite",
+          "packageName": "com.zhiliaoapp.musically.go",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "d7811ec4166fea6cc720ba66699dc84b584ac9e6986613a76d4e43d8cbe32b27"
+          ],
+          "targets": [
+            {
+              "version": "47.8.2",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 470802,
+                "ARMEABI_V7A": 470802,
+                "X86": 470802,
+                "X86_64": 470802
               }
             }
           ]
@@ -8150,6 +8319,42 @@
           "values": null
         },
         {
+          "key": "hide_chat_time_lines",
+          "title": "Default: hide chat time lines",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hide_chat_forward_button",
+          "title": "Default: hide chat forward button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "glass_chat_bars",
+          "title": "Default: glass chat bars",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "story_ring_visit_profile",
+          "title": "Default: story ring visit profile",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "show_seen_times",
           "title": "Default: show seen times",
           "description": null,
@@ -8757,7 +8962,7 @@
     },
     {
       "name": "Hide video overlays",
-      "description": "Lets you hide clutter over videos, like the caption, the music line, buttons on the right, surveys and location labels, so you see more of the video. It can also make the music disc spin again or keep it still. Each has its own switch. In TikTok Lite, it can hide the buttons on the right, their counts, the caption and the search suggestion under a video. Starts off. Turn it on in Hushfeed settings > Feed screen.",
+      "description": "Lets you hide clutter over videos, like the caption, the music line, buttons on the right, surveys and location labels, so you see more of the video. It can also make the music disc spin again or keep it still. Each has its own switch. In TikTok Lite, it can hide the buttons on the right, their counts, the caption, the search suggestion under a video and the comment bar on opened videos, and put Favorites where Save is. Starts off. Turn it on in Hushfeed settings > Feed screen.",
       "category": "Feed",
       "use": true,
       "dependencies": [
@@ -9196,6 +9401,15 @@
           "values": null
         },
         {
+          "key": "glass_no_dim",
+          "title": "Default: glass no dim",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "comment_sheet_opacity",
           "title": "Default: comment sheet opacity",
           "description": null,
@@ -9268,12 +9482,30 @@
           "values": null
         },
         {
+          "key": "glass_bar_shrink",
+          "title": "Default: glass bar shrink",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "glass_blur_strength",
           "title": "Default: glass blur strength",
           "description": null,
           "required": false,
           "type": "kotlin.String",
           "default": "standard",
+          "values": null
+        },
+        {
+          "key": "glass_blur_smooth",
+          "title": "Default: glass blur smooth",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         },
         {
@@ -9403,6 +9635,15 @@
           "values": null
         },
         {
+          "key": "video_buttons_on_opened",
+          "title": "Default: video buttons on opened",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "video_buttons_place",
           "title": "Default: video buttons place",
           "description": null,
@@ -9432,6 +9673,15 @@
         {
           "key": "hide_rail_favourite",
           "title": "Default: hide rail favourite",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "lite_favorites_for_save",
+          "title": "Default: lite favorites for save",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -9700,6 +9950,105 @@
           "values": null
         },
         {
+          "key": "color_like_button",
+          "title": "Default: color like button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_comments_button",
+          "title": "Default: color comments button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_save_button",
+          "title": "Default: color save button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_share_button",
+          "title": "Default: color share button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_like_count",
+          "title": "Default: color like count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_comments_count",
+          "title": "Default: color comments count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_save_count",
+          "title": "Default: color save count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_share_count",
+          "title": "Default: color share count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "glass_video_buttons",
+          "title": "Default: glass video buttons",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "color_live_button",
+          "title": "Default: color live button",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "color_feed_tabs",
+          "title": "Default: color feed tabs",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
           "key": "fade_top_tabs_opacity",
           "title": "Default: fade top tabs opacity",
           "description": null,
@@ -9904,6 +10253,15 @@
           "required": false,
           "type": "kotlin.String",
           "default": "",
+          "values": null
+        },
+        {
+          "key": "auto_streak_everyone",
+          "title": "Default: auto streak everyone",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
           "values": null
         },
         {
@@ -11035,6 +11393,24 @@
           "values": null
         },
         {
+          "key": "preview_gifts",
+          "title": "Default: preview gifts",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "hide_coin_balance",
+          "title": "Default: hide coin balance",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "live_auto_tap",
           "title": "Default: live auto tap",
           "description": null,
@@ -11424,6 +11800,15 @@
           "values": null
         },
         {
+          "key": "like_hold_repost",
+          "title": "Default: like hold repost",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "hold_save_to_download",
           "title": "Default: hold save to download",
           "description": null,
@@ -11588,6 +11973,15 @@
         {
           "key": "feed_muted",
           "title": "Default: feed muted",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "feed_muted_at_launch",
+          "title": "Default: feed muted at launch",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -12153,6 +12547,15 @@
         {
           "key": "paused_find_song",
           "title": "Default: paused find song",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "paused_search_words",
+          "title": "Default: paused search words",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -13947,6 +14350,7 @@
       "category": "Settings",
       "use": true,
       "dependencies": [
+        "BytecodePatch",
         "Patch"
       ],
       "compatiblePackages": {
@@ -14281,7 +14685,7 @@
     },
     {
       "name": "Share sheet tools",
-      "description": "Lets you hide people, apps and buttons you don't use from the share sheet, add apps you do use, and copy a video's link with one press on Share. Starts off. Turn it on in Hushfeed settings > Share sheet.",
+      "description": "Lets you hide people, apps and buttons you don't use from the share sheet, add apps you do use, copy a video's link with one press on Share, and repeat a section of a video from its hold menu. Starts off. Turn it on in Hushfeed settings > Share sheet.",
       "category": "Interaction",
       "use": true,
       "dependencies": [
@@ -14381,6 +14785,15 @@
           "values": null
         },
         {
+          "key": "share_compact",
+          "title": "Default: share compact",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "share_sheet_height",
           "title": "Default: share sheet height",
           "description": null,
@@ -14446,6 +14859,15 @@
         {
           "key": "feed_tab_in_hold_menu",
           "title": "Default: feed tab in hold menu",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "repeat_in_hold_menu",
+          "title": "Default: repeat in hold menu",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -14828,6 +15250,15 @@
           "type": "kotlin.Boolean",
           "default": false,
           "values": null
+        },
+        {
+          "key": "color_comment_names",
+          "title": "Default: color comment names",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
         }
       ]
     },
@@ -14944,6 +15375,7 @@
       "category": "Interaction",
       "use": true,
       "dependencies": [
+        "BytecodePatch",
         "Patch",
         "Settings"
       ],
@@ -15058,6 +15490,15 @@
           "values": null
         },
         {
+          "key": "profile_likes_heart",
+          "title": "Default: profile likes heart",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
           "key": "yellow_private_lists",
           "title": "Default: yellow private lists",
           "description": null,
@@ -15132,6 +15573,15 @@
         {
           "key": "local_other_profile_values",
           "title": "Default: local other profile values",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "",
+          "values": null
+        },
+        {
+          "key": "my_profile_names",
+          "title": "Default: my profile names",
           "description": null,
           "required": false,
           "type": "kotlin.String",
@@ -15268,6 +15718,24 @@
         {
           "key": "seekbar_big_handle",
           "title": "Default: seekbar big handle",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "color_progress_bar",
+          "title": "Default: color progress bar",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "off",
+          "values": null
+        },
+        {
+          "key": "glass_seekbar",
+          "title": "Default: glass seekbar",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",
@@ -16124,6 +16592,24 @@
         {
           "key": "story_like_count",
           "title": "Default: story like count",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "story_clear_display",
+          "title": "Default: story clear display",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "story_hide_reply",
+          "title": "Default: story hide reply",
           "description": null,
           "required": false,
           "type": "kotlin.Boolean",

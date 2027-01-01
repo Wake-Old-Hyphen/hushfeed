@@ -118,7 +118,8 @@
     ],
     "App lock": [
       "app_lock",
-      "app_lock_timeout"
+      "app_lock_timeout",
+      "app_lock_inbox_only"
     ],
     "Automatic video advance": [
       "auto_advance",
@@ -189,12 +190,14 @@
       "comment_sort_by_likes"
     ],
     "Comment tools": [
+      "color_comment_text",
       "pause_on_comments",
       "comment_keyword_filter",
       "comment_blocked_keywords",
       "comment_blocked_users",
       "find_commenter",
       "highlighted_commenters",
+      "open_all_replies",
       "block_from_comment",
       "block_from_comment_menu",
       "country_from_comment_menu",
@@ -457,16 +460,23 @@
       "bottom_navigation",
       "bottom_navigation_tabs",
       "bottom_navigation_block_new_tabs",
+      "lite_search_tab",
       "discover_bottom_tab",
       "friends_top_tab",
       "community_bottom_tab",
       "shop_bottom_tab",
+      "community_top_tab",
+      "shop_top_tab",
+      "stem_top_tab",
+      "series_top_tab",
+      "nearby_top_tab",
       "bottom_tab_icon_style",
       "bottom_bar_height",
       "hide_tab_badges",
       "hide_inbox_bubble",
       "badge_hidden_kinds",
       "hide_bottom_tab_labels",
+      "color_bottom_bar",
       "bottom_tab_name_home",
       "bottom_tab_name_friends",
       "bottom_tab_name_inbox",
@@ -654,6 +664,10 @@
       "pin_more_chats",
       "unread_count_edits",
       "show_message_times",
+      "hide_chat_time_lines",
+      "hide_chat_forward_button",
+      "glass_chat_bars",
+      "story_ring_visit_profile",
       "show_seen_times",
       "say_when_blocked",
       "keep_chat_place"
@@ -741,6 +755,7 @@
       "liquid_glass_bottom_bar",
       "glass_tab_lens",
       "glass_sheets",
+      "glass_no_dim",
       "comment_sheet_opacity",
       "comment_sheet_blur",
       "share_sheet_opacity",
@@ -749,7 +764,9 @@
       "glass_refraction",
       "glass_edge_light",
       "glass_bar_motion",
+      "glass_bar_shrink",
       "glass_blur_strength",
+      "glass_blur_smooth",
       "glass_opacity",
       "glass_bar_height",
       "glass_bar_width",
@@ -769,6 +786,7 @@
       "hide_rail_like",
       "hide_rail_comments",
       "hide_rail_favourite",
+      "lite_favorites_for_save",
       "hide_rail_music",
       "hide_rail_share",
       "hide_rail_counts",
@@ -798,6 +816,17 @@
       "black_live_button",
       "feed_button_color",
       "outline_feed_buttons",
+      "color_like_button",
+      "color_comments_button",
+      "color_save_button",
+      "color_share_button",
+      "color_like_count",
+      "color_comments_count",
+      "color_save_count",
+      "color_share_count",
+      "glass_video_buttons",
+      "color_live_button",
+      "color_feed_tabs",
       "fade_top_tabs_opacity",
       "fade_bottom_bar_opacity"
     ],
@@ -811,6 +840,7 @@
     "Keep a streak going": [
       "auto_streak",
       "auto_streak_recipient",
+      "auto_streak_everyone",
       "auto_streak_minute",
       "auto_streak_random",
       "auto_streak_latest_minute",
@@ -905,6 +935,8 @@
       "auto_record_live",
       "live_record_quality",
       "live_record_source",
+      "preview_gifts",
+      "hide_coin_balance",
       "live_auto_tap",
       "live_auto_tap_rate",
       "live_buttons_in_menu",
@@ -1137,6 +1169,7 @@
       "share_block_author",
       "profile_in_hold_menu",
       "feed_tab_in_hold_menu",
+      "repeat_in_hold_menu",
       "hide_share_contacts",
       "share_tap_copies_link",
       "hide_share_new_group",
@@ -1168,7 +1201,8 @@
       "region_code_keep_two",
       "show_commenter_handle",
       "show_commenter_region",
-      "color_commenter_names"
+      "color_commenter_names",
+      "color_comment_names"
     ],
     "Show engagement rate": [
       "show_engagement_rate"
@@ -1197,6 +1231,7 @@
       "follow_history",
       "local_profile_count_values",
       "local_other_profile_values",
+      "my_profile_names",
       "hide_my_profile_photo",
       "hide_profile_photo_plus",
       "default_profile_photo_row"
@@ -1207,6 +1242,8 @@
       "seekbar_time_placement",
       "seekbar_full_width",
       "seekbar_big_handle",
+      "color_progress_bar",
+      "glass_seekbar",
       "seekbar_smooth",
       "story_seekbar",
       "sound_seekbar"
@@ -1262,7 +1299,9 @@
     "Story controls": [
       "story_loop",
       "story_photo_hold",
-      "story_like_count"
+      "story_like_count",
+      "story_clear_display",
+      "story_hide_reply"
     ],
     "Subtitle tools": [
       "download_subtitles",
@@ -1517,6 +1556,12 @@
       "type": "boolean",
       "default": false
     },
+    "app_lock_inbox_only": {
+      "field": "APP_LOCK_INBOX_ONLY",
+      "key": "app_lock_inbox_only",
+      "type": "boolean",
+      "default": false
+    },
     "app_lock_timeout": {
       "field": "APP_LOCK_TIMEOUT",
       "key": "app_lock_timeout",
@@ -1608,6 +1653,12 @@
     "auto_streak_built_in": {
       "field": "AUTO_STREAK_BUILT_IN",
       "key": "auto_streak_built_in",
+      "type": "boolean",
+      "default": false
+    },
+    "auto_streak_everyone": {
+      "field": "AUTO_STREAK_EVERYONE",
+      "key": "auto_streak_everyone",
       "type": "boolean",
       "default": false
     },
@@ -2137,11 +2188,95 @@
       "type": "boolean",
       "default": false
     },
+    "color_bottom_bar": {
+      "field": "COLOR_BOTTOM_BAR",
+      "key": "color_bottom_bar",
+      "type": "string",
+      "default": "off"
+    },
+    "color_comment_names": {
+      "field": "COLOR_COMMENT_NAMES",
+      "key": "color_comment_names",
+      "type": "string",
+      "default": "off"
+    },
+    "color_comment_text": {
+      "field": "COLOR_COMMENT_TEXT",
+      "key": "color_comment_text",
+      "type": "string",
+      "default": "off"
+    },
     "color_commenter_names": {
       "field": "COLOR_COMMENTER_NAMES",
       "key": "color_commenter_names",
       "type": "boolean",
       "default": false
+    },
+    "color_comments_button": {
+      "field": "COLOR_COMMENTS_BUTTON",
+      "key": "color_comments_button",
+      "type": "string",
+      "default": "off"
+    },
+    "color_comments_count": {
+      "field": "COLOR_COMMENTS_COUNT",
+      "key": "color_comments_count",
+      "type": "string",
+      "default": "off"
+    },
+    "color_feed_tabs": {
+      "field": "COLOR_FEED_TABS",
+      "key": "color_feed_tabs",
+      "type": "string",
+      "default": "off"
+    },
+    "color_like_button": {
+      "field": "COLOR_LIKE_BUTTON",
+      "key": "color_like_button",
+      "type": "string",
+      "default": "off"
+    },
+    "color_like_count": {
+      "field": "COLOR_LIKE_COUNT",
+      "key": "color_like_count",
+      "type": "string",
+      "default": "off"
+    },
+    "color_live_button": {
+      "field": "COLOR_LIVE_BUTTON",
+      "key": "color_live_button",
+      "type": "string",
+      "default": "off"
+    },
+    "color_progress_bar": {
+      "field": "COLOR_PROGRESS_BAR",
+      "key": "color_progress_bar",
+      "type": "string",
+      "default": "off"
+    },
+    "color_save_button": {
+      "field": "COLOR_SAVE_BUTTON",
+      "key": "color_save_button",
+      "type": "string",
+      "default": "off"
+    },
+    "color_save_count": {
+      "field": "COLOR_SAVE_COUNT",
+      "key": "color_save_count",
+      "type": "string",
+      "default": "off"
+    },
+    "color_share_button": {
+      "field": "COLOR_SHARE_BUTTON",
+      "key": "color_share_button",
+      "type": "string",
+      "default": "off"
+    },
+    "color_share_count": {
+      "field": "COLOR_SHARE_COUNT",
+      "key": "color_share_count",
+      "type": "string",
+      "default": "off"
     },
     "comment_batch_translation": {
       "field": "COMMENT_BATCH_TRANSLATION",
@@ -2318,6 +2453,12 @@
     "community_bottom_tab": {
       "field": "COMMUNITY_BOTTOM_TAB",
       "key": "community_bottom_tab",
+      "type": "boolean",
+      "default": false
+    },
+    "community_top_tab": {
+      "field": "COMMUNITY_TOP_TAB",
+      "key": "community_top_tab",
       "type": "boolean",
       "default": false
     },
@@ -3423,17 +3564,35 @@
       "type": "boolean",
       "default": false
     },
+    "glass_bar_shrink": {
+      "field": "GLASS_BAR_SHRINK",
+      "key": "glass_bar_shrink",
+      "type": "boolean",
+      "default": false
+    },
     "glass_bar_width": {
       "field": "GLASS_BAR_WIDTH",
       "key": "glass_bar_width",
       "type": "string",
       "default": "standard"
     },
+    "glass_blur_smooth": {
+      "field": "GLASS_BLUR_SMOOTH",
+      "key": "glass_blur_smooth",
+      "type": "boolean",
+      "default": false
+    },
     "glass_blur_strength": {
       "field": "GLASS_BLUR_STRENGTH",
       "key": "glass_blur_strength",
       "type": "string",
       "default": "standard"
+    },
+    "glass_chat_bars": {
+      "field": "GLASS_CHAT_BARS",
+      "key": "glass_chat_bars",
+      "type": "boolean",
+      "default": false
     },
     "glass_corners": {
       "field": "GLASS_CORNERS",
@@ -3471,6 +3630,12 @@
       "type": "boolean",
       "default": false
     },
+    "glass_no_dim": {
+      "field": "GLASS_NO_DIM",
+      "key": "glass_no_dim",
+      "type": "boolean",
+      "default": false
+    },
     "glass_opacity": {
       "field": "GLASS_OPACITY",
       "key": "glass_opacity",
@@ -3480,6 +3645,12 @@
     "glass_refraction": {
       "field": "GLASS_REFRACTION",
       "key": "glass_refraction",
+      "type": "boolean",
+      "default": false
+    },
+    "glass_seekbar": {
+      "field": "GLASS_SEEKBAR",
+      "key": "glass_seekbar",
       "type": "boolean",
       "default": false
     },
@@ -3510,6 +3681,12 @@
     "glass_video_blur": {
       "field": "GLASS_VIDEO_BLUR",
       "key": "glass_video_blur",
+      "type": "boolean",
+      "default": false
+    },
+    "glass_video_buttons": {
+      "field": "GLASS_VIDEO_BUTTONS",
+      "key": "glass_video_buttons",
       "type": "boolean",
       "default": false
     },
@@ -3655,6 +3832,12 @@
       "type": "boolean",
       "default": false
     },
+    "hide_chat_forward_button": {
+      "field": "HIDE_CHAT_FORWARD_BUTTON",
+      "key": "hide_chat_forward_button",
+      "type": "boolean",
+      "default": false
+    },
     "hide_chat_gallery": {
       "field": "HIDE_CHAT_GALLERY",
       "key": "hide_chat_gallery",
@@ -3670,6 +3853,12 @@
     "hide_chat_sticker_banner": {
       "field": "HIDE_CHAT_STICKER_BANNER",
       "key": "hide_chat_sticker_banner",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_chat_time_lines": {
+      "field": "HIDE_CHAT_TIME_LINES",
+      "key": "hide_chat_time_lines",
       "type": "boolean",
       "default": false
     },
@@ -3700,6 +3889,12 @@
     "hide_clear_display_controls": {
       "field": "HIDE_CLEAR_DISPLAY_CONTROLS",
       "key": "hide_clear_display_controls",
+      "type": "boolean",
+      "default": false
+    },
+    "hide_coin_balance": {
+      "field": "HIDE_COIN_BALANCE",
+      "key": "hide_coin_balance",
       "type": "boolean",
       "default": false
     },
@@ -5267,6 +5462,18 @@
       "type": "boolean",
       "default": false
     },
+    "lite_favorites_for_save": {
+      "field": "LITE_FAVORITES_FOR_SAVE",
+      "key": "lite_favorites_for_save",
+      "type": "boolean",
+      "default": false
+    },
+    "lite_search_tab": {
+      "field": "LITE_SEARCH_TAB",
+      "key": "lite_search_tab",
+      "type": "boolean",
+      "default": false
+    },
     "live_audio_only": {
       "field": "LIVE_AUDIO_ONLY",
       "key": "live_audio_only",
@@ -5857,6 +6064,18 @@
       "type": "boolean",
       "default": true
     },
+    "my_profile_names": {
+      "field": "MY_PROFILE_NAMES",
+      "key": "my_profile_names",
+      "type": "string",
+      "default": ""
+    },
+    "nearby_top_tab": {
+      "field": "NEARBY_TOP_TAB",
+      "key": "nearby_top_tab",
+      "type": "boolean",
+      "default": false
+    },
     "network_proxy": {
       "field": "NETWORK_PROXY",
       "key": "network_proxy",
@@ -5974,6 +6193,12 @@
     "open_all_collections": {
       "field": "OPEN_ALL_COLLECTIONS",
       "key": "open_all_collections",
+      "type": "boolean",
+      "default": false
+    },
+    "open_all_replies": {
+      "field": "OPEN_ALL_REPLIES",
+      "key": "open_all_replies",
       "type": "boolean",
       "default": false
     },
@@ -6134,6 +6359,12 @@
     "preserve_upload_fps": {
       "field": "PRESERVE_UPLOAD_FPS",
       "key": "preserve_upload_fps",
+      "type": "boolean",
+      "default": false
+    },
+    "preview_gifts": {
+      "field": "PREVIEW_GIFTS",
+      "key": "preview_gifts",
       "type": "boolean",
       "default": false
     },
@@ -6423,6 +6654,12 @@
       "type": "boolean",
       "default": true
     },
+    "repeat_in_hold_menu": {
+      "field": "REPEAT_IN_HOLD_MENU",
+      "key": "repeat_in_hold_menu",
+      "type": "boolean",
+      "default": false
+    },
     "reply_only_from_reply_button": {
       "field": "REPLY_ONLY_FROM_REPLY_BUTTON",
       "key": "reply_only_from_reply_button",
@@ -6634,6 +6871,12 @@
     "separate_chat_posts": {
       "field": "SEPARATE_CHAT_POSTS",
       "key": "separate_chat_posts",
+      "type": "boolean",
+      "default": false
+    },
+    "series_top_tab": {
+      "field": "SERIES_TOP_TAB",
+      "key": "series_top_tab",
       "type": "boolean",
       "default": false
     },
@@ -6868,6 +7111,12 @@
     "shop_bottom_tab": {
       "field": "SHOP_BOTTOM_TAB",
       "key": "shop_bottom_tab",
+      "type": "boolean",
+      "default": false
+    },
+    "shop_top_tab": {
+      "field": "SHOP_TOP_TAB",
+      "key": "shop_top_tab",
       "type": "boolean",
       "default": false
     },
@@ -7197,6 +7446,12 @@
       "type": "boolean",
       "default": false
     },
+    "stem_top_tab": {
+      "field": "STEM_TOP_TAB",
+      "key": "stem_top_tab",
+      "type": "boolean",
+      "default": false
+    },
     "stop_ai_profiling": {
       "field": "STOP_AI_PROFILING",
       "key": "stop_ai_profiling",
@@ -7263,6 +7518,18 @@
       "type": "string",
       "default": "tiktok"
     },
+    "story_clear_display": {
+      "field": "STORY_CLEAR_DISPLAY",
+      "key": "story_clear_display",
+      "type": "boolean",
+      "default": false
+    },
+    "story_hide_reply": {
+      "field": "STORY_HIDE_REPLY",
+      "key": "story_hide_reply",
+      "type": "boolean",
+      "default": false
+    },
     "story_highlights": {
       "field": "STORY_HIGHLIGHTS",
       "key": "story_highlights",
@@ -7292,6 +7559,12 @@
       "key": "story_ring_color",
       "type": "string",
       "default": "stock"
+    },
+    "story_ring_visit_profile": {
+      "field": "STORY_RING_VISIT_PROFILE",
+      "key": "story_ring_visit_profile",
+      "type": "boolean",
+      "default": false
     },
     "story_seekbar": {
       "field": "STORY_SEEKBAR",

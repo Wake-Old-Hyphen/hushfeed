@@ -3421,9 +3421,9 @@ assertEquals(View.LAYOUT_DIRECTION_RTL, configuration.getLayoutDirection());
 
     /**
      * #629: TikTok Lite's Feed tabs page has the two tab filters and their pickers, with the
-     * summary that says For You stays, and none of TikTok's other rows.
+     * summary that says For You stays, Lite's own Search tab (#860), and none of TikTok's other rows.
      */
-    @Test public void liteFeedTabsPageHasOnlyTheTwoTabFilters() throws Exception {
+    @Test public void liteFeedTabsPageHasOnlyTheTwoTabFiltersAndSearch() throws Exception {
         for (Field field : statuses.keySet()) field.setBoolean(null, false);
         SettingsStatus.liteFeedTabsEnabled = true;
         try (var owner = Robolectric.buildActivity(PageActivity.class).setup().visible()) {
@@ -3444,6 +3444,9 @@ assertEquals(View.LAYOUT_DIRECTION_RTL, configuration.getLayoutDirection());
             assertNotNull("the bottom tab picker", page.findPreference(Settings.BOTTOM_NAVIGATION_TABS.key));
             assertNotNull(findPreference(screen, "Block new feed tabs"));
             assertNotNull(findPreference(screen, "Block new bottom tabs"));
+            Preference search = findPreference(screen, "Search in place of Explore");
+            assertNotNull("Lite's Search tab is not on the page", search);
+            assertEquals(Settings.LITE_SEARCH_TAB.key, search.getKey());
             for (String tikTokOnly : new String[]{"Open TikTok on", "Hide the tab names above the feed",
                     "Keep For You on a Home tap", "Long-press Home for Hushfeed settings"}) {
                 assertNull(tikTokOnly + " is TikTok's only", findPreference(screen, tikTokOnly));
@@ -3515,7 +3518,8 @@ assertEquals(View.LAYOUT_DIRECTION_RTL, configuration.getLayoutDirection());
             assertNotNull(page.findPreference(Settings.SHOW_SEEKBAR.key));
             assertNotNull(page.findPreference(Settings.SEEKBAR_TIME.key));
             for (String tikTokOnly : new String[]{Settings.SEEKBAR_TIME_PLACEMENT.key,
-                    Settings.SEEKBAR_FULL_WIDTH.key, Settings.SEEKBAR_BIG_HANDLE.key}) {
+                    Settings.SEEKBAR_FULL_WIDTH.key, Settings.SEEKBAR_BIG_HANDLE.key,
+                    Settings.GLASS_SEEKBAR.key}) {
                 assertNull(tikTokOnly + " is TikTok's only", page.findPreference(tikTokOnly));
             }
         }
