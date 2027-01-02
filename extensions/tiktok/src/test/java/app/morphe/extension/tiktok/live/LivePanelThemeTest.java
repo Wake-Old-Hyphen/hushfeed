@@ -1,5 +1,6 @@
 package app.morphe.extension.tiktok.live;
 
+import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertNotSame;
@@ -1123,6 +1124,10 @@ public class LivePanelThemeTest {
         assertTrue("another Spark page reads dark", !LivePanelTheme.sparkKeepsStock(new SparkPage(), live));
         assertTrue("no page", !LivePanelTheme.sparkKeepsStock(null, live));
         assertTrue("another room the switch never darkened", !LivePanelTheme.sparkKeepsStock(buyers, room()));
+
+        SparkPage questions = new SparkPage();
+        questions.fullUrl = "aweme://lynxview?url=https%3A%2F%2Fexample%2Fpages%2Franking-rules%2Ftemplate.js";
+        assertTrue("a page with no dark look still gets told dark", !LivePanelTheme.sparkKeepsStock(questions, live));
 
         // The schema's parsed query wins; the page's URLs answer when it has none.
         SparkPage parsed = ranking(false);
@@ -2249,6 +2254,69 @@ public class LivePanelThemeTest {
         assertEquals("text on a see-through pill of its own keeps its ink", 0xFF161823, onPill.getCurrentTextColor());
     }
 
+    /** The Gaming ranking's picked chip is black text on a thin black wash over the dark sheet (#871). */
+    @Test public void textOnASeeThroughDarkChipOverADarkFillTurnsLight() {
+        FrameLayout root = new FrameLayout(dark);
+        root.setBackground(new ColorDrawable(Color.WHITE));
+        FrameLayout chip = new FrameLayout(dark);
+        GradientDrawable wash = new GradientDrawable();
+        wash.setColor(0x0D000000);
+        chip.setBackground(wash);
+        TextView label = text(dark, Color.BLACK);
+        chip.addView(label);
+        root.addView(chip);
+
+        LivePanelTheme.darkFills(root, new ArrayList<>());
+
+        assertEquals(Color.WHITE, label.getCurrentTextColor());
+    }
+
+    /** The Popular LIVE ticker's strip is dark already while its two ends fade to white (#871). */
+    @Test public void aFadeToWhiteTakesTheColorOfTheDarkStripBehindIt() {
+        FrameLayout root = new FrameLayout(dark);
+        FrameLayout strip = new FrameLayout(dark);
+        strip.setBackground(new ColorDrawable(0xFF1F1F1F));
+        TextView ticker = text(dark, Color.BLACK);
+        strip.addView(ticker);
+        View end = new View(dark);
+        end.setBackground(new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
+                new int[] {Color.WHITE, 0x00FFFFFF}));
+        strip.addView(end);
+        root.addView(strip);
+
+        for (int pass = 0; pass < 2; pass++) {
+            LivePanelTheme.darkFills(root, new ArrayList<>());
+            assertArrayEquals(new int[] {0xFF1F1F1F, 0x001F1F1F}, ((GradientDrawable) end.getBackground()).getColors());
+            assertEquals("the strip's text", Color.WHITE, ticker.getCurrentTextColor());
+        }
+    }
+
+    /** TikTok's image loader: one drawable that stays in the view while the picture in it changes. */
+    private static final class LoadedImage extends ColorDrawable {
+        LoadedImage(int placeholder) {
+            super(placeholder);
+        }
+    }
+
+    /** The daily ranking's pink LIVE badges were judged on their gray placeholder (#871). */
+    @Test @org.robolectric.annotation.GraphicsMode(org.robolectric.annotation.GraphicsMode.Mode.NATIVE)
+    public void aLoadedPictureIsJudgedAgainOnceItReplacesItsPlaceholder() {
+        android.widget.ImageView badge = new android.widget.ImageView(dark);
+        badge.setScaleType(android.widget.ImageView.ScaleType.FIT_XY);
+        badge.setPadding(10, 10, 10, 10);
+        LoadedImage picture = new LoadedImage(0xFF303030);
+        badge.setImageDrawable(picture);
+        badge.layout(0, 0, 40, 40);
+
+        LivePanelTheme.lightInk(badge);
+        assertNotNull("the dark placeholder reads as an icon", badge.getColorFilter());
+
+        picture.setColor(0xFFFE2C55);
+        android.os.SystemClock.setCurrentTimeMillis(android.os.SystemClock.uptimeMillis() + 300);
+        LivePanelTheme.lightInk(badge);
+        assertNull("the pink badge shows as drawn", badge.getColorFilter());
+    }
+
     /**
      * #362: the guest panel a room's guest button opens sits on a fixed white sheet as wide as its
      * window while its title and the line under it follow the dark theme, so they read light on
@@ -2395,7 +2463,7 @@ public class LivePanelThemeTest {
         Settings.DARK_LIVE_PANELS.save(true);
         java.lang.ref.WeakReference<Object> panel = darkenPanelItsRoomHolds();
         // The tries settle makes for a panel with no views yet.
-        shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofSeconds(1));
+        shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofSeconds(4));
         for (int attempt = 0; attempt < 20 && panel.get() != null; attempt++) {
             System.gc();
             System.runFinalization();
@@ -2531,6 +2599,30 @@ public class LivePanelThemeTest {
                 textColor(LivePanelTheme.darkLivePanel(hourly, tiktok).getContext()));
         LayoutInflater day = LayoutInflater.from(light);
         assertSame("light mode", day, LivePanelTheme.darkLivePanel(daily, day));
+    }
+
+    /**
+     * On a tablet the ranking stands in a window wider than it, and the first one opened can take
+     * more than half a second to get its view. Its sheet still goes black.
+     */
+    @Test public void aSlowRankingNarrowerThanItsWindowStillGetsItsBlackSheet() {
+        Settings.DARK_LIVE_PANELS.save(true);
+        FrameLayout root = new FrameLayout(dark);
+        android.widget.LinearLayout sheet = new android.widget.LinearLayout(dark);
+        RankListDialog daily = ranking(root, sheet);
+        sheet.setLayoutParams(new FrameLayout.LayoutParams(600, ViewGroup.LayoutParams.MATCH_PARENT));
+        root.measure(View.MeasureSpec.makeMeasureSpec(1000, View.MeasureSpec.EXACTLY),
+                View.MeasureSpec.makeMeasureSpec(800, View.MeasureSpec.EXACTLY));
+        root.layout(0, 0, 1000, 800);
+        assertSame("found by the panel's width", sheet, LivePanelTheme.sheet(daily, root));
+
+        daily.view = null;
+        LivePanelTheme.settle(daily);
+        shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofSeconds(1));
+        daily.view = root;
+        shadowOf(Looper.getMainLooper()).idleFor(java.time.Duration.ofSeconds(1));
+        assertEquals(LivePanelTheme.SHEET_FILL,
+                ((GradientDrawable) sheet.getBackground()).getColor().getDefaultColor());
     }
 
     @Test public void theDailyRankingGoesDarkEvenWhenTikTokHasNoOverlayForIt() {

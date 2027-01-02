@@ -16,6 +16,7 @@ import app.morphe.extension.tiktok.settings.Settings;
 import app.morphe.extension.tiktok.settings.L10n;
 import app.morphe.extension.tiktok.settings.SettingsStatus;
 import app.morphe.extension.tiktok.settings.preference.ChoicePreference;
+import app.morphe.extension.tiktok.settings.preference.ClearCreatorSpeedsPreference;
 import app.morphe.extension.tiktok.settings.preference.ColorPickPreference;
 import app.morphe.extension.tiktok.settings.preference.SectionHeadingPreference;
 import app.morphe.extension.tiktok.settings.preference.TogglePreference;
@@ -635,6 +636,13 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                             + "darkened picture of it. It's one tiny still per video, taken as the "
                             + "video starts, so it doesn't move and costs next to no battery.",
                     Settings.WIDE_VIDEO_BACKDROP));
+            // #883: the same bars, lit by the video while it plays.
+            addPreference(new TogglePreference(context, "Ambient light around videos",
+                    "Light up the black bars around a video with its own colors, like YouTube does. "
+                            + "The light follows the picture and fades out toward the edge of the "
+                            + "screen. It works on tall videos too, and it takes the place of the "
+                            + "blurred backdrop above. Uses a little more battery.",
+                    Settings.AMBIENT_LIGHT));
         }
         if (SettingsStatus.feedMuteEnabled) {
             addPreference(new TogglePreference(context, "Mute feed videos",
@@ -729,6 +737,11 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                     "Keep the speed you chose for the next video. Off, each new video "
                             + "starts at 1x and a manual choice lasts for that video only.",
                     Settings.REMEMBER_SPEED));
+            addPreference(new TogglePreference(context, "Remember a speed for each creator",
+                    "A speed you pick on someone's video comes back on their next one. Everyone else's "
+                            + "start at 1x, or at your default. While this is on, Remember the last speed does nothing.",
+                    Settings.SPEED_PER_CREATOR));
+            addPreference(new ClearCreatorSpeedsPreference(context));
             addPreference(new TogglePreference(context, "Use a default playback speed",
                     "Start each new video at your default. A manual choice lasts until the video changes.",
                     Settings.DEFAULT_SPEED_ENABLED));
@@ -871,10 +884,9 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                     Settings.PLAY_SDR));
             if (SdrPlayback.windowToneMaps()) {
                 addPreference(new TogglePreference(context, "Draw videos inside TikTok",
-                        "Draws videos inside TikTok instead of on a layer of their own, so a video "
-                                + "with no standard version (Dolby Vision, HDR10+) stays at normal "
-                                + "brightness too. That takes more work and a little more battery, so "
-                                + "turn it off if the feed feels choppy. Needs Play SDR instead of HDR.",
+                        "Try this if an HDR video still lights up the screen. TikTok then "
+                                + "draws every video itself, which takes more work and a little more "
+                                + "battery. Needs Play SDR instead of HDR.",
                         Settings.PLAY_SDR_IN_WINDOW));
             }
         }
